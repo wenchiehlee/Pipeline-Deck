@@ -1,9 +1,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **106 個活躍儲存庫**（排除已封存庫），其中 **75 個儲存庫** 具備自動化工作流，累計運行 **232 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **77 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-01 13:02:56 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **106 個活躍儲存庫**（排除已封存庫），其中 **75 個儲存庫** 具備自動化工作流，累計運行 **232 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **77 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-01 14:16:22 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`232 / 75 / 3 / 1`**（**232** 個工作流程 YAML · **75** 個活躍 Actions 庫 · **3** 個嚴重警報 · **1** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`232 / 75 / 1 / 1`**（**232** 個工作流程 YAML · **75** 個活躍 Actions 庫 · **1** 個嚴重警報 · **1** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -23,9 +23,9 @@
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
 - **常態排程監測總數**：`64` 個工作流程
-- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`3` 個
+- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`1` 個
 - **⚠️ 異常警告（連續失敗 1~3 次）**：`1` 個
-- **🟢 正常運行（最新一次執行成功）**：`60` 個
+- **🟢 正常運行（最新一次執行成功）**：`62` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
 #### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
@@ -33,8 +33,6 @@
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
 | 1 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **27 次** | `❌❌❌❌` | `2026-12-01T11:28:37` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/46636785562) |
-| 2 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | Update Washer History README | `update-washer-readme.yml` | **7 次** | `❌❌❌❌` | `2026-12-01T08:37:34` | [Run ↗](https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46608660238) |
-| 3 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | Update Xiaomi Miot Snapshot in README | `update-xiaomi-miot-readme.yml` | **5 次** | `❌❌❌❌` | `2026-12-01T08:37:38` | [Run ↗](https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46608668897) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
@@ -44,12 +42,12 @@
 
 #### ⚙️ Runner 環境告警（如 Node.js 版本棄用通知）
 
-- **常態排程最新一次執行中偵測到的 Runner 告警**：`60` 筆，影響 `26` 個排程工作流程
+- **常態排程最新一次執行中偵測到的 Runner 告警**：`58` 筆，影響 `24` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
 | 1 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 12 | 9 |
-| 2 | 🔴 failure | Process completed with exit code 1. | 7 | 5 |
+| 2 | 🔴 failure | Process completed with exit code 1. | 5 | 4 |
 | 3 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 4 | 3 |
 | 4 | ℹ️ notice | "The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748" | 3 | 2 |
 | 5 | 🔴 failure | Nothing was fetched | 3 | 1 |
