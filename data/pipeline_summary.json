@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-30T05:04:25.435690+00:00",
+  "generated_at": "2026-12-01T13:00:47.777507+00:00",
   "total_repos": 106,
   "total_repos_with_actions": 75,
   "total_workflows": 232,
   "scheduled_telemetry": {
     "total_monitored_schedules": 64,
-    "critical_consecutive_4_count": 2,
-    "warning_consecutive_1_to_3_count": 3,
-    "healthy_count": 59,
+    "critical_consecutive_4_count": 3,
+    "warning_consecutive_1_to_3_count": 1,
+    "healthy_count": 60,
     "critical_alerts": [
       {
         "repo": "ZhongZheng782/YoutubeAudio.Fetch",
         "workflow_name": "Daily channel fetch",
         "file": "daily-channel-fetch.yml",
         "path": ".github/workflows/daily-channel-fetch.yml",
-        "consecutive_failures": 21,
+        "consecutive_failures": 27,
         "recent_4_icons": "❌❌❌❌",
         "latest_conclusion": "failure",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T00:01:55Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/46326474323",
+        "latest_run_at": "2026-12-01T11:28:37Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/46636785562",
         "annotations": [
           {
             "level": "failure",
@@ -30,38 +30,16 @@
         ]
       },
       {
-        "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Check Data Health",
-        "file": "check-data-health.yml",
-        "path": ".github/workflows/check-data-health.yml",
-        "consecutive_failures": 5,
-        "recent_4_icons": "❌❌❌❌",
-        "latest_conclusion": "failure",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T12:20:02Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46261709731",
-        "annotations": [
-          {
-            "level": "failure",
-            "title": "",
-            "message": "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
-            "job_name": "check"
-          }
-        ]
-      }
-    ],
-    "warning_alerts": [
-      {
         "repo": "ZhongZheng782/HomeAssistant",
         "workflow_name": "Update Washer History README",
         "file": "update-washer-readme.yml",
         "path": ".github/workflows/update-washer-readme.yml",
-        "consecutive_failures": 3,
-        "recent_4_icons": "❌❌❌✅",
+        "consecutive_failures": 7,
+        "recent_4_icons": "❌❌❌❌",
         "latest_conclusion": "failure",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T23:30:49Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46323716363",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-01T08:37:34Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46608660238",
         "annotations": [
           {
             "level": "failure",
@@ -76,12 +54,12 @@
         "workflow_name": "Update Xiaomi Miot Snapshot in README",
         "file": "update-xiaomi-miot-readme.yml",
         "path": ".github/workflows/update-xiaomi-miot-readme.yml",
-        "consecutive_failures": 2,
-        "recent_4_icons": "❌❌✅✅",
+        "consecutive_failures": 5,
+        "recent_4_icons": "❌❌❌❌",
         "latest_conclusion": "failure",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T23:41:23Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46324666953",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-01T08:37:38Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46608668897",
         "annotations": [
           {
             "level": "failure",
@@ -90,23 +68,25 @@
             "job_name": "update-readme"
           }
         ]
-      },
+      }
+    ],
+    "warning_alerts": [
       {
-        "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Update Cycle Indices",
-        "file": "update_indices.yml",
-        "path": ".github/workflows/update_indices.yml",
+        "repo": "ZhongZheng782/Llm-Cli-APIServer",
+        "workflow_name": "Update README Server Status",
+        "file": "update-stats.yml",
+        "path": ".github/workflows/update-stats.yml",
         "consecutive_failures": 1,
-        "recent_4_icons": "❌",
+        "recent_4_icons": "❌✅✅✅",
         "latest_conclusion": "failure",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-23T10:16:53Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/45154643866",
+        "latest_run_at": "2026-12-01T11:53:54Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/actions/runs/46640850916",
         "annotations": [
           {
             "level": "failure",
             "title": "",
-            "message": "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
+            "message": "Process completed with exit code 1.",
             "job_name": "update"
           }
         ]
@@ -122,8 +102,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T04:43:14Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/AI-Usage/actions/runs/46355026811",
+        "latest_run_at": "2026-12-01T12:31:51Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/AI-Usage/actions/runs/46647044301",
         "annotations": []
       },
       {
@@ -135,8 +115,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T17:14:29Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/FamilyHealthyCheck/actions/runs/46288484058",
+        "latest_run_at": "2026-11-30T21:43:53Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/FamilyHealthyCheck/actions/runs/46519782495",
         "annotations": []
       },
       {
@@ -148,8 +128,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T16:20:24Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/GoogleAnalytics/actions/runs/46283445584",
+        "latest_run_at": "2026-11-30T20:19:32Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/GoogleAnalytics/actions/runs/46504868750",
         "annotations": []
       },
       {
@@ -161,21 +141,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T04:40:24Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46354738782",
-        "annotations": []
-      },
-      {
-        "repo": "ZhongZheng782/Llm-Cli-APIServer",
-        "workflow_name": "Update README Server Status",
-        "file": "update-stats.yml",
-        "path": ".github/workflows/update-stats.yml",
-        "consecutive_failures": 0,
-        "recent_4_icons": "✅✅✅✅",
-        "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T00:22:28Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/actions/runs/46328506731",
+        "latest_run_at": "2026-12-01T07:57:16Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46602646798",
         "annotations": []
       },
       {
@@ -184,11 +151,11 @@
         "file": "health-mlx-api.yml",
         "path": ".github/workflows/health-mlx-api.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅",
+        "recent_4_icons": "✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T23:43:38Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/46324864944",
+        "latest_run_at": "2026-12-01T01:10:57Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/46551262312",
         "annotations": []
       },
       {
@@ -200,8 +167,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T04:03:52Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/46350862470",
+        "latest_run_at": "2026-12-01T06:10:45Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/46588443452",
         "annotations": []
       },
       {
@@ -213,8 +180,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T21:22:52Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46311824161",
+        "latest_run_at": "2026-12-01T04:02:43Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46572889125",
         "annotations": [
           {
             "level": "warning",
@@ -233,9 +200,57 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "push",
-        "latest_run_at": "2026-11-30T01:02:54Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46332501389",
+        "latest_run_at": "2026-12-01T08:49:20Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46610469175",
         "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "sync-to-market-cost-distribution"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-2454.md not found",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-3034.md not found",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-2480.md not found",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-8299.md not found",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-2382.md not found",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-2412.md not found",
+            "job_name": "sync-to-money"
+          },
           {
             "level": "warning",
             "title": "",
@@ -289,54 +304,6 @@
             "title": "",
             "message": "Source reports/dividends-report not found",
             "job_name": "sync-to-investment"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-2454.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-3034.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-2480.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-8299.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-2382.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-2412.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "sync-to-market-cost-distribution"
           }
         ]
       },
@@ -349,8 +316,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T01:26:50Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46334937040",
+        "latest_run_at": "2026-11-30T23:40:12Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46538654463",
         "annotations": [
           {
             "level": "warning",
@@ -369,8 +336,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-23T23:38:28Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/45290566295",
+        "latest_run_at": "2026-12-01T01:32:56Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46554209756",
         "annotations": []
       },
       {
@@ -382,8 +349,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T07:48:43Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46239688209",
+        "latest_run_at": "2026-11-30T08:49:24Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46384989806",
         "annotations": [
           {
             "level": "warning",
@@ -414,8 +381,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T01:31:23Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46335381616",
+        "latest_run_at": "2026-12-01T09:01:34Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46612413213",
         "annotations": [
           {
             "level": "warning",
@@ -440,8 +407,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T23:42:44Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46324787435",
+        "latest_run_at": "2026-12-01T08:20:27Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46606031751",
         "annotations": []
       },
       {
@@ -453,8 +420,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T02:43:51Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/andy/actions/runs/46342674329",
+        "latest_run_at": "2026-12-01T03:24:10Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/andy/actions/runs/46568247254",
         "annotations": []
       },
       {
@@ -466,8 +433,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T03:15:32Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46345925477",
+        "latest_run_at": "2026-12-01T06:38:02Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46591958432",
         "annotations": []
       },
       {
@@ -479,8 +446,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T09:45:15Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46248942101",
+        "latest_run_at": "2026-11-30T10:56:19Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46404612958",
         "annotations": []
       },
       {
@@ -492,8 +459,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T23:42:07Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46324731085",
+        "latest_run_at": "2026-12-01T01:05:25Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46550513664",
         "annotations": []
       },
       {
@@ -505,8 +472,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T08:31:01Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager/actions/runs/46242973655",
+        "latest_run_at": "2026-11-30T09:40:41Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager/actions/runs/46392795796",
         "annotations": []
       },
       {
@@ -518,8 +485,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T05:08:56Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46227862455",
+        "latest_run_at": "2026-11-30T05:46:27Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46361823222",
         "annotations": []
       },
       {
@@ -530,9 +497,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "push",
-        "latest_run_at": "2026-11-29T16:54:55Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46286647895",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-01T10:48:43Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46630289654",
         "annotations": [
           {
             "level": "warning",
@@ -564,16 +531,9 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-23T08:23:36Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/Gemini-CLI/actions/runs/45138243582",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "extract-events"
-          }
-        ]
+        "latest_run_at": "2026-11-30T09:13:00Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/Gemini-CLI/actions/runs/46388436086",
+        "annotations": []
       },
       {
         "repo": "wenchiehlee-investment/InvestorEvents",
@@ -584,8 +544,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-23T09:29:34Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/InvestorEvents/actions/runs/45147497096",
+        "latest_run_at": "2026-11-30T10:15:36Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/InvestorEvents/actions/runs/46398304407",
         "annotations": []
       },
       {
@@ -597,8 +557,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T08:18:49Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/InvestorEvents/actions/runs/46241997212",
+        "latest_run_at": "2026-11-30T09:27:15Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/InvestorEvents/actions/runs/46390652694",
         "annotations": []
       },
       {
@@ -610,8 +570,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T09:40:35Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46248572184",
+        "latest_run_at": "2026-11-30T11:22:27Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46408726831",
         "annotations": []
       },
       {
@@ -623,8 +583,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T12:22:57Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46261968575",
+        "latest_run_at": "2026-11-30T14:13:07Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46436502975",
         "annotations": []
       },
       {
@@ -636,8 +596,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T23:49:33Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46325385038",
+        "latest_run_at": "2026-12-01T10:28:46Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46626969363",
         "annotations": [
           {
             "level": "warning",
@@ -656,8 +616,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T16:49:06Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/46286117842",
+        "latest_run_at": "2026-11-30T20:58:40Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/46511779450",
         "annotations": []
       },
       {
@@ -669,8 +629,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T17:20:50Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/46289082736",
+        "latest_run_at": "2026-11-30T21:50:31Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/46520931154",
         "annotations": [
           {
             "level": "warning",
@@ -689,8 +649,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T02:47:24Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/46343038470",
+        "latest_run_at": "2026-12-01T09:59:54Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/46622116649",
         "annotations": [
           {
             "level": "warning",
@@ -774,8 +734,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T16:45:55Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/poorstock/actions/runs/46285833504",
+        "latest_run_at": "2026-11-30T20:53:25Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/poorstock/actions/runs/46510871382",
         "annotations": []
       },
       {
@@ -787,8 +747,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T08:36:46Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/actions/runs/46243433232",
+        "latest_run_at": "2026-11-30T09:44:05Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/actions/runs/46393331266",
         "annotations": []
       },
       {
@@ -800,8 +760,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T22:16:54Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46316903130",
+        "latest_run_at": "2026-12-01T12:50:44Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46650205334",
         "annotations": [
           {
             "level": "warning",
@@ -820,8 +780,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T01:11:42Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46333398124",
+        "latest_run_at": "2026-12-01T05:36:47Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46584227828",
         "annotations": [
           {
             "level": "failure",
@@ -846,8 +806,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T09:46:16Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/46249029272",
+        "latest_run_at": "2026-11-30T10:57:20Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/46404767294",
         "annotations": [
           {
             "level": "warning",
@@ -866,8 +826,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T02:01:03Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/46338264590",
+        "latest_run_at": "2026-12-01T09:25:35Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/46616316334",
         "annotations": []
       },
       {
@@ -876,12 +836,19 @@
         "file": "daily_update.yml",
         "path": ".github/workflows/daily_update.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅✅✅✅",
+        "recent_4_icons": "✅✅❌✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T03:52:41Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/46349759698",
-        "annotations": []
+        "latest_run_at": "2026-12-01T11:25:17Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/46636255847",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "update"
+          }
+        ]
       },
       {
         "repo": "wenchiehlee-money/VIX",
@@ -892,14 +859,84 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T21:30:42Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/46312536721",
+        "latest_run_at": "2026-12-01T04:20:32Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/46575035860",
         "annotations": [
           {
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
             "job_name": "update-data"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/biztrends.TW",
+        "workflow_name": "Check Data Health",
+        "file": "check-data-health.yml",
+        "path": ".github/workflows/check-data-health.yml",
+        "consecutive_failures": 0,
+        "recent_4_icons": "✅❌❌❌",
+        "latest_conclusion": "success",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-01T08:09:52Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46604449009",
+        "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "check"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "CSV timestamp health warning: stale=6, broken=0",
+            "job_name": "check"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "check"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "missing chart health artifact: output/valuation_artifacts_health.csv",
+            "job_name": "check"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 128.",
+            "job_name": "check"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/biztrends.TW",
+        "workflow_name": "Update Cycle Indices",
+        "file": "update_indices.yml",
+        "path": ".github/workflows/update_indices.yml",
+        "consecutive_failures": 0,
+        "recent_4_icons": "✅❌",
+        "latest_conclusion": "success",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-01T08:24:59Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46606719602",
+        "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "update"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
+            "job_name": "update"
           }
         ]
       },
@@ -912,8 +949,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T23:45:24Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/46325021346",
+        "latest_run_at": "2026-12-01T01:16:25Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/46552013429",
         "annotations": []
       },
       {
@@ -925,8 +962,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T23:42:48Z",
-        "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/46324792768",
+        "latest_run_at": "2026-12-01T08:20:19Z",
+        "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/46606011458",
         "annotations": []
       },
       {
@@ -938,8 +975,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T01:02:21Z",
-        "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/46332451117",
+        "latest_run_at": "2026-12-01T08:48:38Z",
+        "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/46610361221",
         "annotations": [
           {
             "level": "warning",
@@ -958,8 +995,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T04:35:07Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/46225450281",
+        "latest_run_at": "2026-11-30T05:04:18Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/46357161075",
         "annotations": []
       },
       {
@@ -971,8 +1008,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T01:29:20Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46335175828",
+        "latest_run_at": "2026-12-01T09:00:11Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46612176646",
         "annotations": [
           {
             "level": "warning",
@@ -991,8 +1028,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T13:37:56Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46268482926",
+        "latest_run_at": "2026-11-30T15:53:15Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46455462327",
         "annotations": [
           {
             "level": "warning",
@@ -1011,8 +1048,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T10:14:33Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAI/actions/runs/46251337555",
+        "latest_run_at": "2026-11-30T11:28:15Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAI/actions/runs/46409622021",
         "annotations": []
       },
       {
@@ -1024,8 +1061,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T15:53:37Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/actions/runs/46280938004",
+        "latest_run_at": "2026-11-30T19:45:56Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/actions/runs/46498789936",
         "annotations": []
       },
       {
@@ -1037,8 +1074,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T16:06:13Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.PER/actions/runs/46282104370",
+        "latest_run_at": "2026-11-30T20:04:07Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.PER/actions/runs/46502060030",
         "annotations": []
       },
       {
@@ -1050,8 +1087,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T21:40:32Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/actions/runs/46313462639",
+        "latest_run_at": "2026-12-01T04:37:21Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/actions/runs/46577049655",
         "annotations": []
       },
       {
@@ -1063,8 +1100,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T15:58:13Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/46281342271",
+        "latest_run_at": "2026-11-30T19:54:09Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/46500272415",
         "annotations": []
       },
       {
@@ -1076,8 +1113,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T03:31:48Z",
-        "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/46347642568",
+        "latest_run_at": "2026-12-01T07:01:23Z",
+        "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/46595011067",
         "annotations": []
       },
       {
@@ -1089,8 +1126,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T02:56:30Z",
-        "latest_run_url": "https://github.com/wenchiehlee/llm/actions/runs/46343934294",
+        "latest_run_at": "2026-12-01T05:04:16Z",
+        "latest_run_url": "https://github.com/wenchiehlee/llm/actions/runs/46580276256",
         "annotations": []
       },
       {
@@ -1102,8 +1139,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T23:54:27Z",
-        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/46325817572",
+        "latest_run_at": "2026-12-01T10:34:37Z",
+        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/46627957544",
         "annotations": [
           {
             "level": "warning",
@@ -1164,8 +1201,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T02:33:40Z",
-        "latest_run_url": "https://github.com/wenchiehlee/skills/actions/runs/46341634526",
+        "latest_run_at": "2026-12-01T09:47:22Z",
+        "latest_run_url": "https://github.com/wenchiehlee/skills/actions/runs/46620017548",
         "annotations": []
       },
       {
@@ -1177,8 +1214,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-30T01:49:41Z",
-        "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/46337170563",
+        "latest_run_at": "2026-12-01T01:05:06Z",
+        "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/46550469189",
         "annotations": []
       },
       {
@@ -1190,8 +1227,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-11-29T23:55:06Z",
-        "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/46325872821",
+        "latest_run_at": "2026-12-01T10:35:09Z",
+        "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/46628044652",
         "annotations": []
       }
     ]
@@ -1477,8 +1514,8 @@
     ]
   },
   "runner_telemetry": {
-    "total_annotation_count": 54,
-    "affected_schedule_count": 25,
+    "total_annotation_count": 60,
+    "affected_schedule_count": 26,
     "message_groups": [
       {
         "level": "warning",
@@ -1499,10 +1536,13 @@
       {
         "level": "failure",
         "message": "Process completed with exit code 1.",
-        "count": 4,
+        "count": 7,
         "repos": [
           "ZhongZheng782/HomeAssistant",
-          "wenchiehlee-money/GoogleAlertManager"
+          "ZhongZheng782/Llm-Cli-APIServer",
+          "wenchiehlee-money/GoogleAlertManager",
+          "wenchiehlee-money/My-TW-Coverage",
+          "wenchiehlee-money/biztrends.TW"
         ]
       },
       {
@@ -1533,19 +1573,19 @@
         ]
       },
       {
-        "level": "failure",
-        "message": "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
-        "count": 2,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
-        ]
-      },
-      {
         "level": "warning",
         "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
         "count": 2,
         "repos": [
           "ZhongZheng782/Yahoo.Finance"
+        ]
+      },
+      {
+        "level": "warning",
+        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "count": 2,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
         ]
       },
       {
@@ -1559,6 +1599,54 @@
       {
         "level": "warning",
         "message": "CDP scrape skipped or yielded empty payload. Skipping downstream extraction gracefully.",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
+        ]
+      },
+      {
+        "level": "warning",
+        "message": "Source reports/dividends-report/dividends-report-2454.md not found",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
+        ]
+      },
+      {
+        "level": "warning",
+        "message": "Source reports/dividends-report/dividends-report-3034.md not found",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
+        ]
+      },
+      {
+        "level": "warning",
+        "message": "Source reports/dividends-report/dividends-report-2480.md not found",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
+        ]
+      },
+      {
+        "level": "warning",
+        "message": "Source reports/dividends-report/dividends-report-8299.md not found",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
+        ]
+      },
+      {
+        "level": "warning",
+        "message": "Source reports/dividends-report/dividends-report-2382.md not found",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
+        ]
+      },
+      {
+        "level": "warning",
+        "message": "Source reports/dividends-report/dividends-report-2412.md not found",
         "count": 1,
         "repos": [
           "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
@@ -1630,54 +1718,6 @@
       },
       {
         "level": "warning",
-        "message": "Source reports/dividends-report/dividends-report-2454.md not found",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "Source reports/dividends-report/dividends-report-3034.md not found",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "Source reports/dividends-report/dividends-report-2480.md not found",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "Source reports/dividends-report/dividends-report-8299.md not found",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "Source reports/dividends-report/dividends-report-2382.md not found",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "Source reports/dividends-report/dividends-report-2412.md not found",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
-        ]
-      },
-      {
-        "level": "warning",
         "message": "The `python-version` input is not set.  The version of Python currently in `PATH` will be used.",
         "count": 1,
         "repos": [
@@ -1694,10 +1734,34 @@
       },
       {
         "level": "warning",
-        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "message": "CSV timestamp health warning: stale=6, broken=0",
         "count": 1,
         "repos": [
-          "wenchiehlee-investment/Gemini-CLI"
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "failure",
+        "message": "missing chart health artifact: output/valuation_artifacts_health.csv",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "failure",
+        "message": "Process completed with exit code 128.",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "warning",
+        "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
         ]
       },
       {
@@ -1746,7 +1810,7 @@
         "repo": "ZhongZheng782/YoutubeAudio.Fetch",
         "workflow_name": "Daily channel fetch",
         "file": "daily-channel-fetch.yml",
-        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/46326474323",
+        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/46636785562",
         "annotations": [
           {
             "level": "failure",
@@ -1757,24 +1821,10 @@
         ]
       },
       {
-        "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Check Data Health",
-        "file": "check-data-health.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46261709731",
-        "annotations": [
-          {
-            "level": "failure",
-            "title": "",
-            "message": "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
-            "job_name": "check"
-          }
-        ]
-      },
-      {
         "repo": "ZhongZheng782/HomeAssistant",
         "workflow_name": "Update Washer History README",
         "file": "update-washer-readme.yml",
-        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46323716363",
+        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46608660238",
         "annotations": [
           {
             "level": "failure",
@@ -1788,7 +1838,7 @@
         "repo": "ZhongZheng782/HomeAssistant",
         "workflow_name": "Update Xiaomi Miot Snapshot in README",
         "file": "update-xiaomi-miot-readme.yml",
-        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46324666953",
+        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46608668897",
         "annotations": [
           {
             "level": "failure",
@@ -1799,15 +1849,15 @@
         ]
       },
       {
-        "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Update Cycle Indices",
-        "file": "update_indices.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/45154643866",
+        "repo": "ZhongZheng782/Llm-Cli-APIServer",
+        "workflow_name": "Update README Server Status",
+        "file": "update-stats.yml",
+        "latest_run_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/actions/runs/46640850916",
         "annotations": [
           {
             "level": "failure",
             "title": "",
-            "message": "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
+            "message": "Process completed with exit code 1.",
             "job_name": "update"
           }
         ]
@@ -1816,7 +1866,7 @@
         "repo": "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
         "workflow_name": "Hybrid Scrape & Stage1 Extraction (main)",
         "file": "hybrid-fetch-and-analyze.yml",
-        "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46311824161",
+        "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46572889125",
         "annotations": [
           {
             "level": "warning",
@@ -1830,8 +1880,56 @@
         "repo": "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
         "workflow_name": "Sync Analyzer Data to Downstream Repositories",
         "file": "sync.yaml",
-        "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46332501389",
+        "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46610469175",
         "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "sync-to-market-cost-distribution"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-2454.md not found",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-3034.md not found",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-2480.md not found",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-8299.md not found",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-2382.md not found",
+            "job_name": "sync-to-money"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Source reports/dividends-report/dividends-report-2412.md not found",
+            "job_name": "sync-to-money"
+          },
           {
             "level": "warning",
             "title": "",
@@ -1885,54 +1983,6 @@
             "title": "",
             "message": "Source reports/dividends-report not found",
             "job_name": "sync-to-investment"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-2454.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-3034.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-2480.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-8299.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-2382.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source reports/dividends-report/dividends-report-2412.md not found",
-            "job_name": "sync-to-money"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "sync-to-market-cost-distribution"
           }
         ]
       },
@@ -1940,7 +1990,7 @@
         "repo": "ZhongZheng782/Win11",
         "workflow_name": "Action Runner",
         "file": "action-runner.yml",
-        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46334937040",
+        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46538654463",
         "annotations": [
           {
             "level": "warning",
@@ -1954,7 +2004,7 @@
         "repo": "ZhongZheng782/Yahoo.Finance",
         "workflow_name": "Daily Yahoo Finance Wayback Fetch",
         "file": "Actions-fetch-wayback.yaml",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46239688209",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46384989806",
         "annotations": [
           {
             "level": "warning",
@@ -1980,7 +2030,7 @@
         "repo": "ZhongZheng782/Yahoo.Finance",
         "workflow_name": "Daily Yahoo Finance Fetch",
         "file": "Actions-fetch.yaml",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46335381616",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46612413213",
         "annotations": [
           {
             "level": "warning",
@@ -2000,7 +2050,7 @@
         "repo": "wenchiehlee-investment/ConceptStocks",
         "workflow_name": "Update Concept Stocks",
         "file": "update_conceptstocks.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46286647895",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46630289654",
         "annotations": [
           {
             "level": "warning",
@@ -2011,24 +2061,10 @@
         ]
       },
       {
-        "repo": "wenchiehlee-investment/Gemini-CLI",
-        "workflow_name": "Weekly Stock Events Extraction",
-        "file": "stock_events.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/Gemini-CLI/actions/runs/45138243582",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "extract-events"
-          }
-        ]
-      },
-      {
         "repo": "wenchiehlee-investment/MOPS",
         "workflow_name": "Sync to Downstream",
         "file": "sync-to-Downstream.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46325385038",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46626969363",
         "annotations": [
           {
             "level": "warning",
@@ -2042,7 +2078,7 @@
         "repo": "wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo",
         "workflow_name": "Sync to Analyzer",
         "file": "sync-to-Analyzer.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/46289082736",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/46520931154",
         "annotations": [
           {
             "level": "warning",
@@ -2056,7 +2092,7 @@
         "repo": "wenchiehlee-investment/TAIFEX",
         "workflow_name": "Fetch TAIFEX Data",
         "file": "fetch-taifex.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/46343038470",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/46622116649",
         "annotations": [
           {
             "level": "warning",
@@ -2110,7 +2146,7 @@
         "repo": "wenchiehlee-money/GoogleAlertManager",
         "workflow_name": "Analyze Alerts",
         "file": "analyze.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46316903130",
+        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46650205334",
         "annotations": [
           {
             "level": "warning",
@@ -2124,7 +2160,7 @@
         "repo": "wenchiehlee-money/GoogleAlertManager",
         "workflow_name": "Fetch Alerts",
         "file": "fetch.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46333398124",
+        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46584227828",
         "annotations": [
           {
             "level": "failure",
@@ -2144,7 +2180,7 @@
         "repo": "wenchiehlee-money/InvestorConference",
         "workflow_name": "Daily Auto-Ingest from TODO",
         "file": "daily-ingest.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/46249029272",
+        "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/46404767294",
         "annotations": [
           {
             "level": "warning",
@@ -2155,10 +2191,24 @@
         ]
       },
       {
+        "repo": "wenchiehlee-money/My-TW-Coverage",
+        "workflow_name": "Daily Update Financials & Valuation",
+        "file": "daily_update.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/46636255847",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "update"
+          }
+        ]
+      },
+      {
         "repo": "wenchiehlee-money/VIX",
         "workflow_name": "Update VIX Data Daily",
         "file": "update-vix-data.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/46312536721",
+        "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/46575035860",
         "annotations": [
           {
             "level": "warning",
@@ -2169,10 +2219,68 @@
         ]
       },
       {
+        "repo": "wenchiehlee-money/biztrends.TW",
+        "workflow_name": "Check Data Health",
+        "file": "check-data-health.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46604449009",
+        "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "check"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "CSV timestamp health warning: stale=6, broken=0",
+            "job_name": "check"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "check"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "missing chart health artifact: output/valuation_artifacts_health.csv",
+            "job_name": "check"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 128.",
+            "job_name": "check"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/biztrends.TW",
+        "workflow_name": "Update Cycle Indices",
+        "file": "update_indices.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46606719602",
+        "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "update"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
+            "job_name": "update"
+          }
+        ]
+      },
+      {
         "repo": "wenchiehlee/GoogleSearch.Factset",
         "workflow_name": "Sync to Analyzer",
         "file": "sync-to-Analyzer.yml",
-        "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/46332451117",
+        "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/46610361221",
         "annotations": [
           {
             "level": "warning",
@@ -2186,7 +2294,7 @@
         "repo": "wenchiehlee/Python-Actions.FinMind",
         "workflow_name": "Daily FinMind status",
         "file": "daily-finmind-status.yml",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46335175828",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46612176646",
         "annotations": [
           {
             "level": "warning",
@@ -2200,7 +2308,7 @@
         "repo": "wenchiehlee/Python-Actions.FinMind",
         "workflow_name": "Sync to biztrends.TW",
         "file": "sync-to-biztrends.yml",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46268482926",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46455462327",
         "annotations": [
           {
             "level": "warning",
@@ -2214,7 +2322,7 @@
         "repo": "wenchiehlee/rss2md",
         "workflow_name": "RSS to MD",
         "file": "rss2md.yml",
-        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/46325817572",
+        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/46627957544",
         "annotations": [
           {
             "level": "warning",
@@ -2363,11 +2471,11 @@
               "file": "health-mlx-api.yml",
               "path": ".github/workflows/health-mlx-api.yml",
               "consecutive_failures": 0,
-              "recent_4_icons": "✅",
+              "recent_4_icons": "✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T23:43:38Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/46324864944",
+              "latest_run_at": "2026-12-01T01:10:57Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/46551262312",
               "annotations": []
             }
           ],
@@ -2434,8 +2542,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T02:43:51Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/andy/actions/runs/46342674329",
+              "latest_run_at": "2026-12-01T03:24:10Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/andy/actions/runs/46568247254",
               "annotations": []
             }
           ],
@@ -2495,28 +2603,15 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/HomeAssistant",
-              "workflow_name": "Update UptimeRobot Status in README",
-              "file": "update-uptimerobot-readme.yml",
-              "path": ".github/workflows/update-uptimerobot-readme.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T04:40:24Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46354738782",
-              "annotations": []
-            },
-            {
-              "repo": "ZhongZheng782/HomeAssistant",
               "workflow_name": "Update Xiaomi Miot Snapshot in README",
               "file": "update-xiaomi-miot-readme.yml",
               "path": ".github/workflows/update-xiaomi-miot-readme.yml",
-              "consecutive_failures": 2,
-              "recent_4_icons": "❌❌✅✅",
+              "consecutive_failures": 5,
+              "recent_4_icons": "❌❌❌❌",
               "latest_conclusion": "failure",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T23:41:23Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46324666953",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-01T08:37:38Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46608668897",
               "annotations": [
                 {
                   "level": "failure",
@@ -2531,12 +2626,12 @@
               "workflow_name": "Update Washer History README",
               "file": "update-washer-readme.yml",
               "path": ".github/workflows/update-washer-readme.yml",
-              "consecutive_failures": 3,
-              "recent_4_icons": "❌❌❌✅",
+              "consecutive_failures": 7,
+              "recent_4_icons": "❌❌❌❌",
               "latest_conclusion": "failure",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T23:30:49Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46323716363",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-01T08:37:34Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46608660238",
               "annotations": [
                 {
                   "level": "failure",
@@ -2545,6 +2640,19 @@
                   "job_name": "update-readme"
                 }
               ]
+            },
+            {
+              "repo": "ZhongZheng782/HomeAssistant",
+              "workflow_name": "Update UptimeRobot Status in README",
+              "file": "update-uptimerobot-readme.yml",
+              "path": ".github/workflows/update-uptimerobot-readme.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-01T07:57:16Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46602646798",
+              "annotations": []
             }
           ],
           "pages": {
@@ -2608,8 +2716,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T03:15:32Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46345925477",
+              "latest_run_at": "2026-12-01T06:38:02Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46591958432",
               "annotations": []
             },
             {
@@ -2621,8 +2729,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T23:42:07Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46324731085",
+              "latest_run_at": "2026-12-01T01:05:25Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46550513664",
               "annotations": []
             },
             {
@@ -2634,8 +2742,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T09:45:15Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46248942101",
+              "latest_run_at": "2026-11-30T10:56:19Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46404612958",
               "annotations": []
             }
           ],
@@ -2693,13 +2801,20 @@
               "workflow_name": "Update README Server Status",
               "file": "update-stats.yml",
               "path": ".github/workflows/update-stats.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
+              "consecutive_failures": 1,
+              "recent_4_icons": "❌✅✅✅",
+              "latest_conclusion": "failure",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T00:22:28Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/actions/runs/46328506731",
-              "annotations": []
+              "latest_run_at": "2026-12-01T11:53:54Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/actions/runs/46640850916",
+              "annotations": [
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Process completed with exit code 1.",
+                  "job_name": "update"
+                }
+              ]
             }
           ],
           "pages": {
@@ -2809,8 +2924,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T08:31:01Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager/actions/runs/46242973655",
+              "latest_run_at": "2026-11-30T09:40:41Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager/actions/runs/46392795796",
               "annotations": []
             }
           ],
@@ -2868,12 +2983,12 @@
               "workflow_name": "Daily channel fetch",
               "file": "daily-channel-fetch.yml",
               "path": ".github/workflows/daily-channel-fetch.yml",
-              "consecutive_failures": 21,
+              "consecutive_failures": 27,
               "recent_4_icons": "❌❌❌❌",
               "latest_conclusion": "failure",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T00:01:55Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/46326474323",
+              "latest_run_at": "2026-12-01T11:28:37Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/46636785562",
               "annotations": [
                 {
                   "level": "failure",
@@ -2941,8 +3056,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T01:31:23Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46335381616",
+              "latest_run_at": "2026-12-01T09:01:34Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46612413213",
               "annotations": [
                 {
                   "level": "warning",
@@ -2967,8 +3082,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T23:42:44Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46324787435",
+              "latest_run_at": "2026-12-01T08:20:27Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46606031751",
               "annotations": []
             },
             {
@@ -2980,8 +3095,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T07:48:43Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46239688209",
+              "latest_run_at": "2026-11-30T08:49:24Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46384989806",
               "annotations": [
                 {
                   "level": "warning",
@@ -3106,9 +3221,57 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "push",
-              "latest_run_at": "2026-11-30T01:02:54Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46332501389",
+              "latest_run_at": "2026-12-01T08:49:20Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46610469175",
               "annotations": [
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+                  "job_name": "sync-to-market-cost-distribution"
+                },
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+                  "job_name": "sync-to-money"
+                },
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Source reports/dividends-report/dividends-report-2454.md not found",
+                  "job_name": "sync-to-money"
+                },
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Source reports/dividends-report/dividends-report-3034.md not found",
+                  "job_name": "sync-to-money"
+                },
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Source reports/dividends-report/dividends-report-2480.md not found",
+                  "job_name": "sync-to-money"
+                },
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Source reports/dividends-report/dividends-report-8299.md not found",
+                  "job_name": "sync-to-money"
+                },
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Source reports/dividends-report/dividends-report-2382.md not found",
+                  "job_name": "sync-to-money"
+                },
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Source reports/dividends-report/dividends-report-2412.md not found",
+                  "job_name": "sync-to-money"
+                },
                 {
                   "level": "warning",
                   "title": "",
@@ -3162,54 +3325,6 @@
                   "title": "",
                   "message": "Source reports/dividends-report not found",
                   "job_name": "sync-to-investment"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "sync-to-money"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Source reports/dividends-report/dividends-report-2454.md not found",
-                  "job_name": "sync-to-money"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Source reports/dividends-report/dividends-report-3034.md not found",
-                  "job_name": "sync-to-money"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Source reports/dividends-report/dividends-report-2480.md not found",
-                  "job_name": "sync-to-money"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Source reports/dividends-report/dividends-report-8299.md not found",
-                  "job_name": "sync-to-money"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Source reports/dividends-report/dividends-report-2382.md not found",
-                  "job_name": "sync-to-money"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Source reports/dividends-report/dividends-report-2412.md not found",
-                  "job_name": "sync-to-money"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "sync-to-market-cost-distribution"
                 }
               ]
             },
@@ -3222,8 +3337,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T21:22:52Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46311824161",
+              "latest_run_at": "2026-12-01T04:02:43Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/46572889125",
               "annotations": [
                 {
                   "level": "warning",
@@ -3282,6 +3397,19 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/Win11",
+              "workflow_name": "Powershell",
+              "file": "powershell.yml",
+              "path": ".github/workflows/powershell.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-01T01:32:56Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46554209756",
+              "annotations": []
+            },
+            {
+              "repo": "ZhongZheng782/Win11",
               "workflow_name": "Action Runner",
               "file": "action-runner.yml",
               "path": ".github/workflows/action-runner.yml",
@@ -3289,8 +3417,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T01:26:50Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46334937040",
+              "latest_run_at": "2026-11-30T23:40:12Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46538654463",
               "annotations": [
                 {
                   "level": "warning",
@@ -3299,19 +3427,6 @@
                   "job_name": "Update Action Runner Status"
                 }
               ]
-            },
-            {
-              "repo": "ZhongZheng782/Win11",
-              "workflow_name": "Powershell",
-              "file": "powershell.yml",
-              "path": ".github/workflows/powershell.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-11-23T23:38:28Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/45290566295",
-              "annotations": []
             }
           ],
           "pages": {
@@ -3368,8 +3483,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T04:43:14Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/AI-Usage/actions/runs/46355026811",
+              "latest_run_at": "2026-12-01T12:31:51Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/AI-Usage/actions/runs/46647044301",
               "annotations": []
             }
           ],
@@ -3427,8 +3542,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T17:14:29Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/FamilyHealthyCheck/actions/runs/46288484058",
+              "latest_run_at": "2026-11-30T21:43:53Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/FamilyHealthyCheck/actions/runs/46519782495",
               "annotations": []
             }
           ],
@@ -3486,8 +3601,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T16:20:24Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/GoogleAnalytics/actions/runs/46283445584",
+              "latest_run_at": "2026-11-30T20:19:32Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/GoogleAnalytics/actions/runs/46504868750",
               "annotations": []
             }
           ],
@@ -3590,8 +3705,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T04:03:52Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/46350862470",
+              "latest_run_at": "2026-12-01T06:10:45Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/46588443452",
               "annotations": []
             }
           ],
@@ -4225,8 +4340,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T01:02:21Z",
-              "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/46332451117",
+              "latest_run_at": "2026-12-01T08:48:38Z",
+              "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/46610361221",
               "annotations": [
                 {
                   "level": "warning",
@@ -4245,8 +4360,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T23:42:48Z",
-              "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/46324792768",
+              "latest_run_at": "2026-12-01T08:20:19Z",
+              "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/46606011458",
               "annotations": []
             }
           ],
@@ -4543,8 +4658,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T01:29:20Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46335175828",
+              "latest_run_at": "2026-12-01T09:00:11Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46612176646",
               "annotations": [
                 {
                   "level": "warning",
@@ -4563,8 +4678,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T13:37:56Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46268482926",
+              "latest_run_at": "2026-11-30T15:53:15Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46455462327",
               "annotations": [
                 {
                   "level": "warning",
@@ -4631,8 +4746,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T10:14:33Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAI/actions/runs/46251337555",
+              "latest_run_at": "2026-11-30T11:28:15Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAI/actions/runs/46409622021",
               "annotations": []
             }
           ],
@@ -4692,8 +4807,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T15:53:37Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/actions/runs/46280938004",
+              "latest_run_at": "2026-11-30T19:45:56Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/actions/runs/46498789936",
               "annotations": []
             }
           ],
@@ -4753,8 +4868,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T16:06:13Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.PER/actions/runs/46282104370",
+              "latest_run_at": "2026-11-30T20:04:07Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.PER/actions/runs/46502060030",
               "annotations": []
             }
           ],
@@ -4814,8 +4929,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T23:54:27Z",
-              "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/46325817572",
+              "latest_run_at": "2026-12-01T10:34:37Z",
+              "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/46627957544",
               "annotations": [
                 {
                   "level": "warning",
@@ -4924,8 +5039,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T21:40:32Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/actions/runs/46313462639",
+              "latest_run_at": "2026-12-01T04:37:21Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/actions/runs/46577049655",
               "annotations": []
             }
           ],
@@ -4985,8 +5100,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T15:58:13Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/46281342271",
+              "latest_run_at": "2026-11-30T19:54:09Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/46500272415",
               "annotations": []
             }
           ],
@@ -5046,8 +5161,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T02:33:40Z",
-              "latest_run_url": "https://github.com/wenchiehlee/skills/actions/runs/46341634526",
+              "latest_run_at": "2026-12-01T09:47:22Z",
+              "latest_run_url": "https://github.com/wenchiehlee/skills/actions/runs/46620017548",
               "annotations": []
             }
           ],
@@ -5199,8 +5314,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T02:56:30Z",
-              "latest_run_url": "https://github.com/wenchiehlee/llm/actions/runs/46343934294",
+              "latest_run_at": "2026-12-01T05:04:16Z",
+              "latest_run_url": "https://github.com/wenchiehlee/llm/actions/runs/46580276256",
               "annotations": []
             }
           ],
@@ -5344,19 +5459,6 @@
           "schedules": [
             {
               "repo": "wenchiehlee/wjlee-barco",
-              "workflow_name": "Latest WP activity",
-              "file": "WP-post-workflow.yml",
-              "path": ".github/workflows/WP-post-workflow.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T01:49:41Z",
-              "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/46337170563",
-              "annotations": []
-            },
-            {
-              "repo": "wenchiehlee/wjlee-barco",
               "workflow_name": "Latest blog post workflow",
               "file": "blog-post-workflow.yml",
               "path": ".github/workflows/blog-post-workflow.yml",
@@ -5364,8 +5466,21 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T23:55:06Z",
-              "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/46325872821",
+              "latest_run_at": "2026-12-01T10:35:09Z",
+              "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/46628044652",
+              "annotations": []
+            },
+            {
+              "repo": "wenchiehlee/wjlee-barco",
+              "workflow_name": "Latest WP activity",
+              "file": "WP-post-workflow.yml",
+              "path": ".github/workflows/WP-post-workflow.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-01T01:05:06Z",
+              "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/46550469189",
               "annotations": []
             }
           ],
@@ -5468,8 +5583,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T23:45:24Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/46325021346",
+              "latest_run_at": "2026-12-01T01:16:25Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/46552013429",
               "annotations": []
             }
           ],
@@ -5572,8 +5687,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T03:31:48Z",
-              "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/46347642568",
+              "latest_run_at": "2026-12-01T07:01:23Z",
+              "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/46595011067",
               "annotations": []
             }
           ],
@@ -5676,8 +5791,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T04:35:07Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/46225450281",
+              "latest_run_at": "2026-11-30T05:04:18Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/46357161075",
               "annotations": []
             }
           ],
@@ -6007,41 +6122,71 @@
           "schedules": [
             {
               "repo": "wenchiehlee-money/biztrends.TW",
-              "workflow_name": "Check Data Health",
-              "file": "check-data-health.yml",
-              "path": ".github/workflows/check-data-health.yml",
-              "consecutive_failures": 5,
-              "recent_4_icons": "❌❌❌❌",
-              "latest_conclusion": "failure",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T12:20:02Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46261709731",
+              "workflow_name": "Update Cycle Indices",
+              "file": "update_indices.yml",
+              "path": ".github/workflows/update_indices.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅❌",
+              "latest_conclusion": "success",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-01T08:24:59Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46606719602",
               "annotations": [
                 {
-                  "level": "failure",
+                  "level": "warning",
                   "title": "",
-                  "message": "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
-                  "job_name": "check"
+                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+                  "job_name": "update"
+                },
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
+                  "job_name": "update"
                 }
               ]
             },
             {
               "repo": "wenchiehlee-money/biztrends.TW",
-              "workflow_name": "Update Cycle Indices",
-              "file": "update_indices.yml",
-              "path": ".github/workflows/update_indices.yml",
-              "consecutive_failures": 1,
-              "recent_4_icons": "❌",
-              "latest_conclusion": "failure",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-11-23T10:16:53Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/45154643866",
+              "workflow_name": "Check Data Health",
+              "file": "check-data-health.yml",
+              "path": ".github/workflows/check-data-health.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅❌❌❌",
+              "latest_conclusion": "success",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-01T08:09:52Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46604449009",
               "annotations": [
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+                  "job_name": "check"
+                },
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "CSV timestamp health warning: stale=6, broken=0",
+                  "job_name": "check"
+                },
                 {
                   "level": "failure",
                   "title": "",
-                  "message": "The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings",
-                  "job_name": "update"
+                  "message": "Process completed with exit code 1.",
+                  "job_name": "check"
+                },
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "missing chart health artifact: output/valuation_artifacts_health.csv",
+                  "job_name": "check"
+                },
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Process completed with exit code 128.",
+                  "job_name": "check"
                 }
               ]
             }
@@ -6106,8 +6251,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T02:01:03Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/46338264590",
+              "latest_run_at": "2026-12-01T09:25:35Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/46616316334",
               "annotations": []
             },
             {
@@ -6119,8 +6264,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T09:46:16Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/46249029272",
+              "latest_run_at": "2026-11-30T10:57:20Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/46404767294",
               "annotations": [
                 {
                   "level": "warning",
@@ -6189,8 +6334,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T22:16:54Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46316903130",
+              "latest_run_at": "2026-12-01T12:50:44Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46650205334",
               "annotations": [
                 {
                   "level": "warning",
@@ -6209,8 +6354,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T01:11:42Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46333398124",
+              "latest_run_at": "2026-12-01T05:36:47Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46584227828",
               "annotations": [
                 {
                   "level": "failure",
@@ -6284,8 +6429,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T08:36:46Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/actions/runs/46243433232",
+              "latest_run_at": "2026-11-30T09:44:05Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/actions/runs/46393331266",
               "annotations": []
             }
           ],
@@ -6389,12 +6534,19 @@
               "file": "daily_update.yml",
               "path": ".github/workflows/daily_update.yml",
               "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
+              "recent_4_icons": "✅✅❌✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T03:52:41Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/46349759698",
-              "annotations": []
+              "latest_run_at": "2026-12-01T11:25:17Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/46636255847",
+              "annotations": [
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Process completed with exit code 1.",
+                  "job_name": "update"
+                }
+              ]
             }
           ],
           "pages": {
@@ -6452,8 +6604,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T21:30:42Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/46312536721",
+              "latest_run_at": "2026-12-01T04:20:32Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/46575035860",
               "annotations": [
                 {
                   "level": "warning",
@@ -7304,19 +7456,6 @@
           "schedules": [
             {
               "repo": "wenchiehlee-investment/InvestorEvents",
-              "workflow_name": "Daily Earnings & 法說會 Fetch",
-              "file": "weekly-earnings.yml",
-              "path": ".github/workflows/weekly-earnings.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T08:18:49Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/InvestorEvents/actions/runs/46241997212",
-              "annotations": []
-            },
-            {
-              "repo": "wenchiehlee-investment/InvestorEvents",
               "workflow_name": "Weekly Dividend Announcement Fetch",
               "file": "weekly-dividends.yml",
               "path": ".github/workflows/weekly-dividends.yml",
@@ -7324,8 +7463,21 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-23T09:29:34Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/InvestorEvents/actions/runs/45147497096",
+              "latest_run_at": "2026-11-30T10:15:36Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/InvestorEvents/actions/runs/46398304407",
+              "annotations": []
+            },
+            {
+              "repo": "wenchiehlee-investment/InvestorEvents",
+              "workflow_name": "Daily Earnings & 法說會 Fetch",
+              "file": "weekly-earnings.yml",
+              "path": ".github/workflows/weekly-earnings.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-11-30T09:27:15Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/InvestorEvents/actions/runs/46390652694",
               "annotations": []
             }
           ],
@@ -7385,9 +7537,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "push",
-              "latest_run_at": "2026-11-29T16:54:55Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46286647895",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-01T10:48:43Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46630289654",
               "annotations": [
                 {
                   "level": "warning",
@@ -7406,8 +7558,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T05:08:56Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46227862455",
+              "latest_run_at": "2026-11-30T05:46:27Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46361823222",
               "annotations": []
             }
           ],
@@ -7468,6 +7620,19 @@
           "schedules": [
             {
               "repo": "wenchiehlee-investment/Gemini-CLI",
+              "workflow_name": "Weekly Stock Events Extraction",
+              "file": "stock_events.yml",
+              "path": ".github/workflows/stock_events.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-11-30T09:13:00Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/Gemini-CLI/actions/runs/46388436086",
+              "annotations": []
+            },
+            {
+              "repo": "wenchiehlee-investment/Gemini-CLI",
               "workflow_name": "Weekly Quota Check",
               "file": "check_quota.yml",
               "path": ".github/workflows/check_quota.yml",
@@ -7478,26 +7643,6 @@
               "latest_run_at": "2026-11-30T04:39:43Z",
               "latest_run_url": "https://github.com/wenchiehlee-investment/Gemini-CLI/actions/runs/46354665013",
               "annotations": []
-            },
-            {
-              "repo": "wenchiehlee-investment/Gemini-CLI",
-              "workflow_name": "Weekly Stock Events Extraction",
-              "file": "stock_events.yml",
-              "path": ".github/workflows/stock_events.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-11-23T08:23:36Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/Gemini-CLI/actions/runs/45138243582",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "extract-events"
-                }
-              ]
             }
           ],
           "pages": {
@@ -7617,8 +7762,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T23:49:33Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46325385038",
+              "latest_run_at": "2026-12-01T10:28:46Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46626969363",
               "annotations": [
                 {
                   "level": "warning",
@@ -7637,8 +7782,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T12:22:57Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46261968575",
+              "latest_run_at": "2026-11-30T14:13:07Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46436502975",
               "annotations": []
             },
             {
@@ -7650,8 +7795,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T09:40:35Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46248572184",
+              "latest_run_at": "2026-11-30T11:22:27Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/46408726831",
               "annotations": []
             }
           ],
@@ -7711,8 +7856,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T17:20:50Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/46289082736",
+              "latest_run_at": "2026-11-30T21:50:31Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/46520931154",
               "annotations": [
                 {
                   "level": "warning",
@@ -7731,8 +7876,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T16:49:06Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/46286117842",
+              "latest_run_at": "2026-11-30T20:58:40Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/46511779450",
               "annotations": []
             }
           ],
@@ -7956,8 +8101,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-29T16:45:55Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/poorstock/actions/runs/46285833504",
+              "latest_run_at": "2026-11-30T20:53:25Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/poorstock/actions/runs/46510871382",
               "annotations": []
             }
           ],
@@ -8015,8 +8160,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-11-30T02:47:24Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/46343038470",
+              "latest_run_at": "2026-12-01T09:59:54Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/46622116649",
               "annotations": [
                 {
                   "level": "warning",

@@ -1,9 +1,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **106 個活躍儲存庫**（排除已封存庫），其中 **75 個儲存庫** 具備自動化工作流，累計運行 **232 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **77 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-11-30 05:05:33 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **106 個活躍儲存庫**（排除已封存庫），其中 **75 個儲存庫** 具備自動化工作流，累計運行 **232 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **77 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-01 13:02:56 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`232 / 75 / 2 / 3`**（**232** 個工作流程 YAML · **75** 個活躍 Actions 庫 · **2** 個嚴重警報 · **3** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`232 / 75 / 3 / 1`**（**232** 個工作流程 YAML · **75** 個活躍 Actions 庫 · **3** 個嚴重警報 · **1** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -23,63 +23,65 @@
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
 - **常態排程監測總數**：`64` 個工作流程
-- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`2` 個
-- **⚠️ 異常警告（連續失敗 1~3 次）**：`3` 個
-- **🟢 正常運行（最新一次執行成功）**：`59` 個
+- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`3` 個
+- **⚠️ 異常警告（連續失敗 1~3 次）**：`1` 個
+- **🟢 正常運行（最新一次執行成功）**：`60` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
 #### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **21 次** | `❌❌❌❌` | `2026-11-30T00:01:55` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/46326474323) |
-| 2 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **5 次** | `❌❌❌❌` | `2026-11-29T12:20:02` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46261709731) |
+| 1 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **27 次** | `❌❌❌❌` | `2026-12-01T11:28:37` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/46636785562) |
+| 2 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | Update Washer History README | `update-washer-readme.yml` | **7 次** | `❌❌❌❌` | `2026-12-01T08:37:34` | [Run ↗](https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46608660238) |
+| 3 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | Update Xiaomi Miot Snapshot in README | `update-xiaomi-miot-readme.yml` | **5 次** | `❌❌❌❌` | `2026-12-01T08:37:38` | [Run ↗](https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46608668897) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | Update Washer History README | `update-washer-readme.yml` | **3 次** | `❌❌❌✅` | `2026-11-29T23:30:49` | [Run ↗](https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46323716363) |
-| 2 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | Update Xiaomi Miot Snapshot in README | `update-xiaomi-miot-readme.yml` | **2 次** | `❌❌✅✅` | `2026-11-29T23:41:23` | [Run ↗](https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46324666953) |
-| 3 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Update Cycle Indices | `update_indices.yml` | **1 次** | `❌` | `2026-11-23T10:16:53` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/45154643866) |
+| 1 | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | Update README Server Status | `update-stats.yml` | **1 次** | `❌✅✅✅` | `2026-12-01T11:53:54` | [Run ↗](https://github.com/ZhongZheng782/Llm-Cli-APIServer/actions/runs/46640850916) |
 
 #### ⚙️ Runner 環境告警（如 Node.js 版本棄用通知）
 
-- **常態排程最新一次執行中偵測到的 Runner 告警**：`54` 筆，影響 `25` 個排程工作流程
+- **常態排程最新一次執行中偵測到的 Runner 告警**：`60` 筆，影響 `26` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
 | 1 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 12 | 9 |
-| 2 | 🔴 failure | Process completed with exit code 1. | 4 | 2 |
+| 2 | 🔴 failure | Process completed with exit code 1. | 7 | 5 |
 | 3 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 4 | 3 |
 | 4 | ℹ️ notice | "The ubuntu-latest label will migrate to Ubuntu 26 beginning October 19, 2026. For more information, see https://github.com/actions/runner-images/issues/14748" | 3 | 2 |
 | 5 | 🔴 failure | Nothing was fetched | 3 | 1 |
-| 6 | 🔴 failure | The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings | 2 | 1 |
-| 7 | ⚠️ warning | Source data/reports/wayback_yahoo_finance_consensus.csv not found | 2 | 1 |
+| 6 | ⚠️ warning | Source data/reports/wayback_yahoo_finance_consensus.csv not found | 2 | 1 |
+| 7 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 2 | 1 |
 | 8 | 🔴 failure | The action 'Fetch each tracked channel' has timed out after 60 minutes. | 1 | 1 |
 | 9 | ⚠️ warning | CDP scrape skipped or yielded empty payload. Skipping downstream extraction gracefully. | 1 | 1 |
-| 10 | ⚠️ warning | Source reports/market-analysis-pe-forward-return-report-tr-all.md not found | 1 | 1 |
-| 11 | ⚠️ warning | Source reports/market-analysis-pe-forward-return-report not found | 1 | 1 |
-| 12 | ⚠️ warning | Source reports/market-analysis-drawdown-report-all.md not found | 1 | 1 |
-| 13 | ⚠️ warning | Source reports/market-analysis-drawdown-report not found | 1 | 1 |
-| 14 | ⚠️ warning | Source reports/roa-roe-report-all.md not found | 1 | 1 |
-| 15 | ⚠️ warning | Source reports/roa-roe-report not found | 1 | 1 |
-| 16 | ⚠️ warning | Source reports/dividends-report-all.md not found | 1 | 1 |
-| 17 | ⚠️ warning | Source reports/dividends-report not found | 1 | 1 |
-| 18 | ⚠️ warning | Source reports/dividends-report/dividends-report-2454.md not found | 1 | 1 |
-| 19 | ⚠️ warning | Source reports/dividends-report/dividends-report-3034.md not found | 1 | 1 |
-| 20 | ⚠️ warning | Source reports/dividends-report/dividends-report-2480.md not found | 1 | 1 |
-| 21 | ⚠️ warning | Source reports/dividends-report/dividends-report-8299.md not found | 1 | 1 |
-| 22 | ⚠️ warning | Source reports/dividends-report/dividends-report-2382.md not found | 1 | 1 |
-| 23 | ⚠️ warning | Source reports/dividends-report/dividends-report-2412.md not found | 1 | 1 |
+| 10 | ⚠️ warning | Source reports/dividends-report/dividends-report-2454.md not found | 1 | 1 |
+| 11 | ⚠️ warning | Source reports/dividends-report/dividends-report-3034.md not found | 1 | 1 |
+| 12 | ⚠️ warning | Source reports/dividends-report/dividends-report-2480.md not found | 1 | 1 |
+| 13 | ⚠️ warning | Source reports/dividends-report/dividends-report-8299.md not found | 1 | 1 |
+| 14 | ⚠️ warning | Source reports/dividends-report/dividends-report-2382.md not found | 1 | 1 |
+| 15 | ⚠️ warning | Source reports/dividends-report/dividends-report-2412.md not found | 1 | 1 |
+| 16 | ⚠️ warning | Source reports/market-analysis-pe-forward-return-report-tr-all.md not found | 1 | 1 |
+| 17 | ⚠️ warning | Source reports/market-analysis-pe-forward-return-report not found | 1 | 1 |
+| 18 | ⚠️ warning | Source reports/market-analysis-drawdown-report-all.md not found | 1 | 1 |
+| 19 | ⚠️ warning | Source reports/market-analysis-drawdown-report not found | 1 | 1 |
+| 20 | ⚠️ warning | Source reports/roa-roe-report-all.md not found | 1 | 1 |
+| 21 | ⚠️ warning | Source reports/roa-roe-report not found | 1 | 1 |
+| 22 | ⚠️ warning | Source reports/dividends-report-all.md not found | 1 | 1 |
+| 23 | ⚠️ warning | Source reports/dividends-report not found | 1 | 1 |
 | 24 | ⚠️ warning | The `python-version` input is not set.  The version of Python currently in `PATH` will be used. | 1 | 1 |
 | 25 | ⚠️ warning | Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell | 1 | 1 |
-| 26 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
-| 27 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
-| 28 | 🔴 failure | [feed 1/1] max retry count exceeded. Abort. | 1 | 1 |
-| 29 | 🔴 failure | [feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms | 1 | 1 |
-| 30 | 🔴 failure | [feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms | 1 | 1 |
-| 31 | 🔴 failure | [feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms | 1 | 1 |
+| 26 | ⚠️ warning | CSV timestamp health warning: stale=6, broken=0 | 1 | 1 |
+| 27 | 🔴 failure | missing chart health artifact: output/valuation_artifacts_health.csv | 1 | 1 |
+| 28 | 🔴 failure | Process completed with exit code 128. | 1 | 1 |
+| 29 | ⚠️ warning | No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly. | 1 | 1 |
+| 30 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
+| 31 | 🔴 failure | [feed 1/1] max retry count exceeded. Abort. | 1 | 1 |
+| 32 | 🔴 failure | [feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms | 1 | 1 |
+| 33 | 🔴 failure | [feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms | 1 | 1 |
+| 34 | 🔴 failure | [feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms | 1 | 1 |
 
 ---
 
