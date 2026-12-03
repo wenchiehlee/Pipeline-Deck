@@ -18,6 +18,7 @@ Outputs:
 import os
 import sys
 import json
+import base64
 import shutil
 import subprocess
 from datetime import datetime, timezone
@@ -297,10 +298,20 @@ def scan_single_repo(session: requests.Session, org: str, repo_basic: dict) -> d
             return val.get("status", "disabled")
         return "disabled"
 
+    dep_updates_status = parse_sec("dependabot_security_updates")
+    # On free Private repos GitHub omits security_and_analysis; query the dedicated endpoint directly.
+    if dep_updates_status != "enabled":
+        try:
+            asf_resp = session.get(f"{repo_url}/automated-security-fixes", timeout=15)
+            if asf_resp.status_code == 200 and (asf_resp.json() or {}).get("enabled"):
+                dep_updates_status = "enabled"
+        except Exception:
+            pass
+
     security_info = {
         "secret_scanning": parse_sec("secret_scanning"),
         "push_protection": parse_sec("secret_scanning_push_protection"),
-        "dependabot_updates": parse_sec("dependabot_security_updates")
+        "dependabot_updates": dep_updates_status
     }
 
     # 4. Dependabot alerts
@@ -526,7 +537,8 @@ def scan_ecosystem():
             "total_malware_alerts": 0,
             "repos_with_alerts": [],
             "repos_without_secret_scanning": [],
-            "public_repos_without_dependabot_updates": []
+            "public_repos_without_dependabot_updates": [],
+            "private_self_hosted_scan": {}
         },
         "runner_telemetry": {
             "total_annotation_count": 0,
@@ -714,6 +726,28 @@ def scan_ecosystem():
     summary_data["security_telemetry"]["public_repos_without_dependabot_updates"].sort(
         key=lambda x: x["repo"].lower()
     )
+
+    # Fetch sanitized private-repo Gitleaks + Trivy summary from wenchiehlee/SecureRepoGuard
+    try:
+        srg_resp = session.get(
+            "https://api.github.com/repos/wenchiehlee/SecureRepoGuard/contents/data/private_security_summary.json",
+            timeout=20,
+        )
+        if srg_resp.status_code == 200:
+            raw_b64 = (srg_resp.json() or {}).get("content", "")
+            if raw_b64:
+                srg_data = json.loads(base64.b64decode(raw_b64).decode("utf-8"))
+                summary_data["security_telemetry"]["private_self_hosted_scan"] = srg_data
+                srg_repos = srg_data.get("repos") or {}
+                for item in summary_data["security_telemetry"]["repos_without_secret_scanning"]:
+                    if item["repo"] in srg_repos:
+                        item["self_hosted_scan"] = srg_repos[item["repo"]]
+                print(
+                    f"[*] Loaded SecureRepoGuard private scan summary: "
+                    f"{srg_data.get('scanned_count', 0)}/{srg_data.get('total_private_repos', 0)} private repos"
+                )
+    except Exception as exc:
+        print(f"Warning: Could not load SecureRepoGuard private scan summary: {exc}", file=sys.stderr)
 
     # Process schedule health data
     all_schedules.sort(key=lambda x: (-x["consecutive_failures"], x["repo"], x["file"]))
@@ -996,7 +1030,14 @@ def generate_markdown(data) -> str:
     lines.append("")
     lines.append(f"- **秘密掃描防護 (Secret Scanning)**：`{pub_ss} / {pub_cnt}` Public 庫啟用（總計 `{sec.get('secret_scanning_enabled_count', 0)}` 庫；另 `{priv_cnt}` 個 Private 庫需 GHAS 付費授權）")
     lines.append(f"- **阻擋推送防護 (Push Protection)**：`{sec.get('push_protection_enabled_count', 0)}` 個儲存庫啟用")
-    lines.append(f"- **Dependabot 自動安全修正**：`{pub_dep_upd} / {pub_cnt}` Public 庫啟用（總計 `{sec.get('dependabot_updates_enabled_count', 0)}` 庫）")
+    lines.append(f"- **Dependabot 自動安全修正**：`{sec.get('dependabot_updates_enabled_count', 0)}` 個儲存庫啟用（Public `{pub_dep_upd} / {pub_cnt}` · Private `{sec.get('dependabot_updates_enabled_count', 0) - pub_dep_upd} / {priv_cnt}`）")
+    srg = sec.get("private_self_hosted_scan") or {}
+    if srg.get("scanned_count"):
+        lines.append(
+            f"- **Private 庫自建掃描 (SecureRepoGuard · {' + '.join(srg.get('scanners', ['gitleaks', 'trivy']))})**："
+            f"`{srg.get('scanned_count', 0)} / {srg.get('total_private_repos', priv_cnt)}` Private 庫已覆蓋"
+            f"（秘密外洩 `{srg.get('total_secret_findings', 0)}` 處 · Trivy 高/危漏洞 `{srg.get('total_trivy_vuln_critical', 0)}` Crit / `{srg.get('total_trivy_vuln_high', 0)}` High · 設定風險 `{srg.get('total_trivy_misconfig_high_crit', 0)}` 處）"
+        )
     lines.append(f"- **Dependabot 待修復警報**：`{sec.get('total_open_dependabot_alerts', 0)}` 處（🔴 {dep_bd.get('critical', 0)} 嚴重 · 🟠 {dep_bd.get('high', 0)} 高度 · 🟡 {dep_bd.get('medium', 0)} 中度 · 🔵 {dep_bd.get('low', 0)} 低度）")
     lines.append(f"- **CodeQL 代碼品質與安全漏洞**：`{sec.get('total_open_codeql_alerts', 0)}` 處（🔴 {code_bd.get('critical', 0)} 嚴重 · 🟠 {code_bd.get('high', 0)} 高度 · 🟡 {code_bd.get('medium', 0)} 中度 · 🔵 {code_bd.get('low', 0)} 低度）")
     lines.append(f"- **惡意代碼與外洩警報 (Malware / Leaks)**：`{sec.get('total_malware_alerts', 0)}` 處")

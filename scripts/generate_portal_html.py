@@ -156,6 +156,22 @@ def generate_portal_html(data: dict, index_html_path: Path):
     priv_missing_ss = [x for x in repos_without_ss if x.get("is_private")]
     pub_sec_gap_count = len({x["repo"] for x in pub_missing_ss} | {x["repo"] for x in pub_without_dep_upd})
 
+    srg = sec.get("private_self_hosted_scan") or {}
+    srg_repos = srg.get("repos") or {}
+    priv_scanned_count = 0
+    priv_secret_findings = 0
+    priv_trivy_hc_vulns = 0
+    priv_trivy_hc_misconf = 0
+    for x in priv_missing_ss:
+        scan_info = x.get("self_hosted_scan") or srg_repos.get(x["repo"])
+        if scan_info and scan_info.get("status") in ("clean", "findings"):
+            priv_scanned_count += 1
+            priv_secret_findings += scan_info.get("secret_findings_total", 0)
+            tv = scan_info.get("trivy_vuln") or {}
+            tm = scan_info.get("trivy_misconfig") or {}
+            priv_trivy_hc_vulns += tv.get("critical", 0) + tv.get("high", 0)
+            priv_trivy_hc_misconf += tm.get("critical", 0) + tm.get("high", 0)
+
     dep_bd = sec.get("dependabot_breakdown", {})
     code_bd = sec.get("codeql_breakdown", {})
 
@@ -549,13 +565,15 @@ def generate_portal_html(data: dict, index_html_path: Path):
             "note": "Public 庫已開秘密掃描，尚可免費啟用 Dependabot 自動安全更新",
         })
     for x in priv_missing_ss:
+        scan_info = x.get("self_hosted_scan") or srg_repos.get(x["repo"])
         sec_unenabled_entries.append({
             "repo": x["repo"],
             "is_private": True,
             "ss": x.get("secret_scanning", "disabled"),
             "pp": x.get("push_protection", "disabled"),
             "du": x.get("dependabot_updates", "disabled"),
-            "note": "Private 庫需 GitHub Secret Protection / GHAS 付費授權",
+            "scan": scan_info,
+            "note": "Private 庫由 SecureRepoGuard (Gitleaks + Trivy) 替代免費掃描" if scan_info else "Private 庫需 GHAS 付費授權，建議由 SecureRepoGuard 替代掃描",
         })
 
     sec_unenabled_rows = ""
@@ -566,18 +584,39 @@ def generate_portal_html(data: dict, index_html_path: Path):
             else '<span class="badge-sev high">🌐 Public 遺漏</span>'
         )
         ss_lbl = "✅ 啟用" if item["ss"] == "enabled" else "⚪ 未啟用"
-        pp_lbl = "✅ 啟用" if item["pp"] == "enabled" else "⚪ 未啟用"
         du_lbl = "✅ 啟用" if item["du"] == "enabled" else "⚪ 未啟用"
-        settings_link = f'<a href="https://github.com/{item["repo"]}/settings/security_analysis" target="_blank" rel="noopener noreferrer" class="btn-table-action">設定 ↗</a>'
+        scan = item.get("scan")
+        if scan and scan.get("status") in ("clean", "findings"):
+            sc = scan.get("secret_findings_total", 0)
+            tv = scan.get("trivy_vuln") or {}
+            tm = scan.get("trivy_misconfig") or {}
+            vc, vh = tv.get("critical", 0), tv.get("high", 0)
+            mc = tm.get("critical", 0) + tm.get("high", 0)
+            if sc == 0 and vc == 0 and vh == 0 and mc == 0:
+                alt_scan_lbl = '<span class="badge-sev" style="background:#ecfdf5; color:#059669; border-color:#a7f3d0;">✅ Clean (0 秘密 · 0 高危)</span>'
+            else:
+                parts = []
+                if sc > 0:
+                    parts.append(f"🔑 {sc} 疑似秘密")
+                if vc + vh > 0:
+                    parts.append(f"📦 {vc}C/{vh}H 漏洞")
+                if mc > 0:
+                    parts.append(f"⚙️ {mc} 設定")
+                sev_cls = "crit" if sc > 0 or vc > 0 else "high"
+                alt_scan_lbl = f'<span class="badge-sev {sev_cls}">⚠️ {" · ".join(parts)}</span>'
+            action_link = '<a href="https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md" target="_blank" rel="noopener noreferrer" class="btn-table-action">私庫報告 ↗</a>'
+        else:
+            alt_scan_lbl = '<span style="color:#94a3b8;">⚪ 尚未掃描</span>'
+            action_link = f'<a href="https://github.com/{item["repo"]}/settings/security_analysis" target="_blank" rel="noopener noreferrer" class="btn-table-action">設定 ↗</a>'
         sec_unenabled_rows += f"""                <tr>
                   <td>{idx}</td>
                   <td><a href="https://github.com/{item['repo']}" target="_blank" rel="noopener noreferrer" class="repo-inline-link"><strong>{item['repo']}</strong></a></td>
                   <td style="text-align: center;">{vis_badge}</td>
                   <td style="text-align: center;">{ss_lbl}</td>
-                  <td style="text-align: center;">{pp_lbl}</td>
                   <td style="text-align: center;">{du_lbl}</td>
+                  <td style="text-align: center;">{alt_scan_lbl}</td>
                   <td style="font-size: 0.8rem; color: #475569;">{item['note']}</td>
-                  <td style="text-align: center;">{settings_link}</td>
+                  <td style="text-align: center;">{action_link}</td>
                 </tr>
 """
 
@@ -2142,15 +2181,16 @@ def generate_portal_html(data: dict, index_html_path: Path):
           <h2 class="section-heading">🛡️ 全域資安防護、Dependabot 與代碼品質觀測 (Security & Quality Posture)</h2>
         </div>
         <div class="health-summary-pill-group">
-          <span class="health-pill {'pill-ok' if len(pub_missing_ss) == 0 else 'pill-warn'}">🛡️ 防護啟用：<strong>{pub_sec_repos} / {pub_total}</strong> Public（另 <strong>{priv_total}</strong> Private）</span>
-          <span class="health-pill {'pill-ok' if len(pub_without_dep_upd) == 0 else 'pill-warn'}">🤖 Dependabot 自動更新：<strong>{pub_dep_upd_repos} / {pub_total}</strong> Public</span>
+          <span class="health-pill {'pill-ok' if len(pub_missing_ss) == 0 else 'pill-warn'}">🛡️ GitHub 防護：<strong>{pub_sec_repos} / {pub_total}</strong> Public</span>
+          <span class="health-pill {'pill-ok' if priv_scanned_count >= priv_total and priv_secret_findings == 0 else 'pill-warn'}">🔬 自建掃描 (Gitleaks+Trivy)：<strong>{priv_scanned_count} / {priv_total}</strong> Private{f'（{priv_secret_findings} 秘密）' if priv_secret_findings > 0 else ''}</span>
+          <span class="health-pill {'pill-ok' if dep_upd_repos >= data['total_repos'] else 'pill-warn'}">🤖 Dependabot 自動更新：<strong>{dep_upd_repos} / {data['total_repos']}</strong> 全庫</span>
           <span class="health-pill pill-warn">📦 Dependabot 警報：<strong>{dep_alerts_total}</strong> 處</span>
           <span class="health-pill pill-crit">🔍 CodeQL 漏洞：<strong>{codeql_alerts_total}</strong> 處</span>
           <span class="health-pill pill-ok">☣️ 惡意代碼：<strong>{malware_alerts_total}</strong> 處</span>
         </div>
       </div>
       <p class="section-desc">
-        全面觀測 GitHub 秘密掃描 (Secret Scanning)、阻擋推送保護 (Push Protection)、Dependabot 自動安全更新與 CodeQL 靜態代碼分析 (SAST) 之落實情況。
+        全面觀測 GitHub 秘密掃描 (Secret Scanning)、阻擋推送保護 (Push Protection)、Dependabot 自動安全更新與 CodeQL 靜態代碼分析 (SAST) 之落實情況；Private 庫另由 <code>SecureRepoGuard</code>（Gitleaks + Trivy）每日集中掃描並回報脫敏摘要。
       </p>
 
       <div class="table-card">
@@ -2178,10 +2218,10 @@ def generate_portal_html(data: dict, index_html_path: Path):
         </div>
       </div>
 
-      <details class="table-card" style="margin-top: 18px;"{' open' if pub_sec_gap_count > 0 else ''}>
+      <details class="table-card" style="margin-top: 18px;"{' open' if pub_sec_gap_count > 0 or priv_secret_findings > 0 else ''}>
         <summary class="table-card-head" style="cursor: pointer; list-style: none;">
-          <div class="table-card-title">📋 未啟用資安防護儲存庫明細（Public 遺漏 {pub_sec_gap_count} 庫 · Private {len(priv_missing_ss)} 庫）</div>
-          <span class="table-hint">點擊展開 / 收合完整清單（GitHub 免費方案僅對 Public 庫免費提供 Secret Scanning）</span>
+          <div class="table-card-title">📋 未啟用 GitHub 原生秘密掃描儲存庫明細（Public 遺漏 {pub_sec_gap_count} 庫 · Private {len(priv_missing_ss)} 庫 · 自建掃描覆蓋 {priv_scanned_count}/{len(priv_missing_ss)}）</div>
+          <span class="table-hint">點擊展開 / 收合完整清單（詳細報告僅存於私庫 SecureRepoGuard，此處僅顯示脫敏計數）</span>
         </summary>
         <div class="table-responsive">
           <table class="telemetry-table" id="security-unenabled-table">
@@ -2190,11 +2230,11 @@ def generate_portal_html(data: dict, index_html_path: Path):
                 <th>#</th>
                 <th>組織 / 儲存庫</th>
                 <th style="text-align: center;">可見度</th>
-                <th style="text-align: center;">Secret Scanning</th>
-                <th style="text-align: center;">Push Protection</th>
-                <th style="text-align: center;">Dependabot 自動更新</th>
+                <th style="text-align: center;">GitHub Secret Scan</th>
+                <th style="text-align: center;">Dependabot 更新</th>
+                <th style="text-align: center;">自建掃描 (Gitleaks+Trivy)</th>
                 <th>說明</th>
-                <th style="text-align: center;">安全設定</th>
+                <th style="text-align: center;">操作</th>
               </tr>
             </thead>
             <tbody>
