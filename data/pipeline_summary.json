@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:23:50.269444+00:00",
+  "generated_at": "2026-12-03T08:10:57.262250+00:00",
   "total_repos": 109,
   "total_repos_with_actions": 77,
   "total_workflows": 240,
@@ -37,22 +37,22 @@
         ]
       },
       {
-        "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Check Data Health",
-        "file": "check-data-health.yml",
-        "path": ".github/workflows/check-data-health.yml",
+        "repo": "wenchiehlee/Python-Actions.FinMind",
+        "workflow_name": "Daily FinMind status",
+        "file": "daily-finmind-status.yml",
+        "path": ".github/workflows/daily-finmind-status.yml",
         "consecutive_failures": 1,
         "recent_4_icons": "❌✅✅✅",
         "latest_conclusion": "failure",
         "latest_event": "workflow_dispatch",
-        "latest_run_at": "2026-12-03T07:23:01Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47057469491",
+        "latest_run_at": "2026-12-03T07:41:32Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47060015152",
         "annotations": [
           {
             "level": "failure",
             "title": "",
-            "message": "Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10`",
-            "job_name": "check"
+            "message": "Process completed with exit code 1.",
+            "job_name": "status"
           }
         ]
       }
@@ -155,7 +155,7 @@
         "file": "health-mlx-api.yml",
         "path": ".github/workflows/health-mlx-api.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅✅✅✅",
+        "recent_4_icons": "✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
         "latest_run_at": "2026-12-03T06:20:58Z",
@@ -196,17 +196,10 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T12:56:34Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46886219733",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "The `python-version` input is not set.  The version of Python currently in `PATH` will be used.",
-            "job_name": "Update Action Runner Status"
-          }
-        ]
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:41:15Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/47059976785",
+        "annotations": []
       },
       {
         "repo": "ZhongZheng782/Win11",
@@ -229,26 +222,14 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T21:51:21Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46978837696",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:44:42Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47060452183",
         "annotations": [
           {
             "level": "warning",
             "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "wayback"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
-            "job_name": "wayback"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell",
+            "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell",
             "job_name": "wayback"
           }
         ]
@@ -261,17 +242,10 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "push",
-        "latest_run_at": "2026-12-03T04:19:39Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47034404937",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
-            "job_name": "fetch"
-          }
-        ]
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:41:35Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47060020407",
+        "annotations": []
       },
       {
         "repo": "ZhongZheng782/Yahoo.Finance",
@@ -458,17 +432,10 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T18:12:23Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46936655545",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "update"
-          }
-        ]
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:48:58Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/47061050029",
+        "annotations": []
       },
       {
         "repo": "wenchiehlee-investment/Gemini-CLI",
@@ -608,17 +575,10 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T16:52:51Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/46929474592",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "fetch"
-          }
-        ]
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:41:28Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/47060005727",
+        "annotations": []
       },
       {
         "repo": "wenchiehlee-investment/TaiwanHouse",
@@ -641,17 +601,10 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-03T01:24:26Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/TaiwanLoanInterest/actions/runs/47011277889",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "sync-to-biztrends"
-          }
-        ]
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:46:45Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/TaiwanLoanInterest/actions/runs/47060743064",
+        "annotations": []
       },
       {
         "repo": "wenchiehlee-investment/ic.tpex.org.tw",
@@ -700,17 +653,10 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T18:59:45Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46946087005",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "analyze"
-          }
-        ]
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:41:37Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/47060025152",
+        "annotations": []
       },
       {
         "repo": "wenchiehlee-money/GoogleAlertManager",
@@ -799,15 +745,40 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T12:06:10Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/46877736882",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:41:30Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/47060010592",
+        "annotations": []
+      },
+      {
+        "repo": "wenchiehlee-money/biztrends.TW",
+        "workflow_name": "Check Data Health",
+        "file": "check-data-health.yml",
+        "path": ".github/workflows/check-data-health.yml",
+        "consecutive_failures": 0,
+        "recent_4_icons": "✅❌❌✅",
+        "latest_conclusion": "success",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:57:53Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47062306379",
         "annotations": [
           {
             "level": "warning",
             "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "update-data"
+            "message": "CSV timestamp health warning: stale=2, broken=0",
+            "job_name": "check"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "check"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "464 valuation chart rows are broken or stale",
+            "job_name": "check"
           }
         ]
       },
@@ -830,25 +801,12 @@
         "file": "update_indices.yml",
         "path": ".github/workflows/update_indices.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅❌",
+        "recent_4_icons": "✅✅❌",
         "latest_conclusion": "success",
         "latest_event": "workflow_dispatch",
-        "latest_run_at": "2026-12-01T08:24:59Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46606719602",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "update"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
-            "job_name": "update"
-          }
-        ]
+        "latest_run_at": "2026-12-03T07:41:18Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47059983127",
+        "annotations": []
       },
       {
         "repo": "wenchiehlee/Analytics-Deck",
@@ -897,30 +855,10 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "workflow_dispatch",
-        "latest_run_at": "2026-12-03T04:39:35Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47036871394",
+        "latest_event": "push",
+        "latest_run_at": "2026-12-03T07:23:42Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47057564135",
         "annotations": []
-      },
-      {
-        "repo": "wenchiehlee/Python-Actions.FinMind",
-        "workflow_name": "Daily FinMind status",
-        "file": "daily-finmind-status.yml",
-        "path": ".github/workflows/daily-finmind-status.yml",
-        "consecutive_failures": 0,
-        "recent_4_icons": "✅✅✅✅",
-        "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T15:41:54Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46917752731",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "status"
-          }
-        ]
       },
       {
         "repo": "wenchiehlee/Python-Actions.FinMind",
@@ -1034,59 +972,10 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T08:39:58Z",
-        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/46843387958",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "RSS to MD"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Nothing was fetched",
-            "job_name": "RSS to MD"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "[feed 1/1] max retry count exceeded. Abort.",
-            "job_name": "RSS to MD"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "[feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms",
-            "job_name": "RSS to MD"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "[feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms",
-            "job_name": "RSS to MD"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "[feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms",
-            "job_name": "RSS to MD"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Nothing was fetched",
-            "job_name": "RSS to MD"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Nothing was fetched",
-            "job_name": "RSS to MD"
-          }
-        ]
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:44:39Z",
+        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/47060446801",
+        "annotations": []
       },
       {
         "repo": "wenchiehlee/skills",
@@ -1455,122 +1344,72 @@
     ]
   },
   "runner_telemetry": {
-    "total_annotation_count": 40,
-    "affected_schedule_count": 17,
-    "affected_repo_count": 14,
-    "runner_env_annotation_count": 13,
-    "runner_env_schedule_count": 12,
-    "runner_env_repo_count": 12,
-    "workflow_runtime_annotation_count": 27,
-    "workflow_runtime_schedule_count": 8,
+    "total_annotation_count": 23,
+    "affected_schedule_count": 8,
+    "affected_repo_count": 8,
+    "runner_env_annotation_count": 2,
+    "runner_env_schedule_count": 2,
+    "runner_env_repo_count": 2,
+    "workflow_runtime_annotation_count": 21,
+    "workflow_runtime_schedule_count": 7,
     "workflow_runtime_repo_count": 7,
     "message_groups": [
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "Process completed with exit code 1.",
+        "count": 6,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
+          "wenchiehlee-money/GoogleAlertManager",
+          "wenchiehlee-money/My-TW-Coverage",
+          "wenchiehlee-money/biztrends.TW",
+          "wenchiehlee/Python-Actions.FinMind"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "464 valuation chart rows are broken or stale",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "CSV timestamp health warning: stale=2, broken=0",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Yahoo.Finance"
+        ]
+      },
       {
         "level": "warning",
         "category": "runner_env",
         "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-        "count": 5,
+        "count": 1,
         "repos": [
-          "wenchiehlee-investment/TaiwanLoanInterest",
-          "wenchiehlee-money/GoogleAlertManager",
-          "wenchiehlee-money/InvestorConference",
-          "wenchiehlee-money/VIX",
-          "wenchiehlee/Python-Actions.FinMind"
+          "wenchiehlee-money/InvestorConference"
         ]
       },
       {
         "level": "warning",
         "category": "runner_env",
         "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-        "count": 4,
-        "repos": [
-          "ZhongZheng782/Yahoo.Finance",
-          "ZhongZheng782/YoutubeAudio.Fetch",
-          "wenchiehlee-investment/ConceptStocks",
-          "wenchiehlee-investment/TAIFEX"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "Process completed with exit code 1.",
-        "count": 4,
-        "repos": [
-          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
-          "wenchiehlee-money/GoogleAlertManager",
-          "wenchiehlee-money/My-TW-Coverage"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "Nothing was fetched",
-        "count": 3,
-        "repos": [
-          "wenchiehlee/rss2md"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "workflow_runtime",
-        "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
-        "count": 2,
-        "repos": [
-          "ZhongZheng782/Yahoo.Finance"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "workflow_runtime",
-        "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell",
         "count": 1,
         "repos": [
-          "ZhongZheng782/Yahoo.Finance"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "runner_env",
-        "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
-        "count": 1,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "runner_env",
-        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-        "count": 1,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "runner_env",
-        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-        "count": 1,
-        "repos": [
-          "wenchiehlee/rss2md"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "runner_env",
-        "message": "The `python-version` input is not set.  The version of Python currently in `PATH` will be used.",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Win11"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10`",
-        "count": 1,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
+          "ZhongZheng782/YoutubeAudio.Fetch"
         ]
       },
       {
@@ -1580,42 +1419,6 @@
         "count": 1,
         "repos": [
           "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "[feed 1/1] max retry count exceeded. Abort.",
-        "count": 1,
-        "repos": [
-          "wenchiehlee/rss2md"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "[feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms",
-        "count": 1,
-        "repos": [
-          "wenchiehlee/rss2md"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "[feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms",
-        "count": 1,
-        "repos": [
-          "wenchiehlee/rss2md"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "[feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms",
-        "count": 1,
-        "repos": [
-          "wenchiehlee/rss2md"
         ]
       },
       {
@@ -1723,61 +1526,18 @@
         "level": "warning",
         "category": "runner_env",
         "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-        "count": 5,
+        "count": 1,
         "repos": [
-          "wenchiehlee-investment/TaiwanLoanInterest",
-          "wenchiehlee-money/GoogleAlertManager",
-          "wenchiehlee-money/InvestorConference",
-          "wenchiehlee-money/VIX",
-          "wenchiehlee/Python-Actions.FinMind"
+          "wenchiehlee-money/InvestorConference"
         ]
       },
       {
         "level": "warning",
         "category": "runner_env",
         "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-        "count": 4,
-        "repos": [
-          "ZhongZheng782/Yahoo.Finance",
-          "ZhongZheng782/YoutubeAudio.Fetch",
-          "wenchiehlee-investment/ConceptStocks",
-          "wenchiehlee-investment/TAIFEX"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "runner_env",
-        "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
         "count": 1,
         "repos": [
-          "wenchiehlee-money/biztrends.TW"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "runner_env",
-        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-        "count": 1,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "runner_env",
-        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-        "count": 1,
-        "repos": [
-          "wenchiehlee/rss2md"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "runner_env",
-        "message": "The `python-version` input is not set.  The version of Python currently in `PATH` will be used.",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Win11"
+          "ZhongZheng782/YoutubeAudio.Fetch"
         ]
       }
     ],
@@ -1786,47 +1546,40 @@
         "level": "failure",
         "category": "workflow_runtime",
         "message": "Process completed with exit code 1.",
-        "count": 4,
+        "count": 6,
         "repos": [
           "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
           "wenchiehlee-money/GoogleAlertManager",
-          "wenchiehlee-money/My-TW-Coverage"
+          "wenchiehlee-money/My-TW-Coverage",
+          "wenchiehlee-money/biztrends.TW",
+          "wenchiehlee/Python-Actions.FinMind"
         ]
       },
       {
         "level": "failure",
         "category": "workflow_runtime",
-        "message": "Nothing was fetched",
-        "count": 3,
-        "repos": [
-          "wenchiehlee/rss2md"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "workflow_runtime",
-        "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
-        "count": 2,
-        "repos": [
-          "ZhongZheng782/Yahoo.Finance"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "workflow_runtime",
-        "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Yahoo.Finance"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10`",
+        "message": "464 valuation chart rows are broken or stale",
         "count": 1,
         "repos": [
           "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "CSV timestamp health warning: stale=2, broken=0",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Yahoo.Finance"
         ]
       },
       {
@@ -1836,42 +1589,6 @@
         "count": 1,
         "repos": [
           "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "[feed 1/1] max retry count exceeded. Abort.",
-        "count": 1,
-        "repos": [
-          "wenchiehlee/rss2md"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "[feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms",
-        "count": 1,
-        "repos": [
-          "wenchiehlee/rss2md"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "[feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms",
-        "count": 1,
-        "repos": [
-          "wenchiehlee/rss2md"
-        ]
-      },
-      {
-        "level": "failure",
-        "category": "workflow_runtime",
-        "message": "[feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms",
-        "count": 1,
-        "repos": [
-          "wenchiehlee/rss2md"
         ]
       },
       {
@@ -1998,32 +1715,17 @@
         ]
       },
       {
-        "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Check Data Health",
-        "file": "check-data-health.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47057469491",
+        "repo": "wenchiehlee/Python-Actions.FinMind",
+        "workflow_name": "Daily FinMind status",
+        "file": "daily-finmind-status.yml",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47060015152",
         "annotations": [
           {
             "level": "failure",
             "title": "",
-            "message": "Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10`",
-            "job_name": "check",
+            "message": "Process completed with exit code 1.",
+            "job_name": "status",
             "category": "workflow_runtime"
-          }
-        ]
-      },
-      {
-        "repo": "ZhongZheng782/Win11",
-        "workflow_name": "Action Runner",
-        "file": "action-runner.yml",
-        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46886219733",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "The `python-version` input is not set.  The version of Python currently in `PATH` will be used.",
-            "job_name": "Update Action Runner Status",
-            "category": "runner_env"
           }
         ]
       },
@@ -2031,42 +1733,13 @@
         "repo": "ZhongZheng782/Yahoo.Finance",
         "workflow_name": "Daily Yahoo Finance Wayback Fetch",
         "file": "Actions-fetch-wayback.yaml",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46978837696",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47060452183",
         "annotations": [
           {
             "level": "warning",
             "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell",
             "job_name": "wayback",
-            "category": "runner_env"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
-            "job_name": "wayback",
-            "category": "workflow_runtime"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell",
-            "job_name": "wayback",
-            "category": "workflow_runtime"
-          }
-        ]
-      },
-      {
-        "repo": "ZhongZheng782/Yahoo.Finance",
-        "workflow_name": "Daily Yahoo Finance Fetch",
-        "file": "Actions-fetch.yaml",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47034404937",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
-            "job_name": "fetch",
             "category": "workflow_runtime"
           }
         ]
@@ -2164,66 +1837,6 @@
         ]
       },
       {
-        "repo": "wenchiehlee-investment/ConceptStocks",
-        "workflow_name": "Update Concept Stocks",
-        "file": "update_conceptstocks.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46936655545",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "update",
-            "category": "runner_env"
-          }
-        ]
-      },
-      {
-        "repo": "wenchiehlee-investment/TAIFEX",
-        "workflow_name": "Fetch TAIFEX Data",
-        "file": "fetch-taifex.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/46929474592",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "fetch",
-            "category": "runner_env"
-          }
-        ]
-      },
-      {
-        "repo": "wenchiehlee-investment/TaiwanLoanInterest",
-        "workflow_name": "Monthly CBC Data Update",
-        "file": "monthly-cbc-update.yaml",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/TaiwanLoanInterest/actions/runs/47011277889",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "sync-to-biztrends",
-            "category": "runner_env"
-          }
-        ]
-      },
-      {
-        "repo": "wenchiehlee-money/GoogleAlertManager",
-        "workflow_name": "Analyze Alerts",
-        "file": "analyze.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46946087005",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "analyze",
-            "category": "runner_env"
-          }
-        ]
-      },
-      {
         "repo": "wenchiehlee-money/GoogleAlertManager",
         "workflow_name": "Fetch Alerts",
         "file": "fetch.yml",
@@ -2276,117 +1889,30 @@
         ]
       },
       {
-        "repo": "wenchiehlee-money/VIX",
-        "workflow_name": "Update VIX Data Daily",
-        "file": "update-vix-data.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/46877736882",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "update-data",
-            "category": "runner_env"
-          }
-        ]
-      },
-      {
         "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Update Cycle Indices",
-        "file": "update_indices.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46606719602",
+        "workflow_name": "Check Data Health",
+        "file": "check-data-health.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47062306379",
         "annotations": [
           {
             "level": "warning",
             "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "update",
-            "category": "runner_env"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
-            "job_name": "update",
-            "category": "runner_env"
-          }
-        ]
-      },
-      {
-        "repo": "wenchiehlee/Python-Actions.FinMind",
-        "workflow_name": "Daily FinMind status",
-        "file": "daily-finmind-status.yml",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46917752731",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "status",
-            "category": "runner_env"
-          }
-        ]
-      },
-      {
-        "repo": "wenchiehlee/rss2md",
-        "workflow_name": "RSS to MD",
-        "file": "rss2md.yml",
-        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/46843387958",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "RSS to MD",
-            "category": "runner_env"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Nothing was fetched",
-            "job_name": "RSS to MD",
+            "message": "CSV timestamp health warning: stale=2, broken=0",
+            "job_name": "check",
             "category": "workflow_runtime"
           },
           {
             "level": "failure",
             "title": "",
-            "message": "[feed 1/1] max retry count exceeded. Abort.",
-            "job_name": "RSS to MD",
+            "message": "Process completed with exit code 1.",
+            "job_name": "check",
             "category": "workflow_runtime"
           },
           {
             "level": "failure",
             "title": "",
-            "message": "[feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms",
-            "job_name": "RSS to MD",
-            "category": "workflow_runtime"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "[feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms",
-            "job_name": "RSS to MD",
-            "category": "workflow_runtime"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "[feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms",
-            "job_name": "RSS to MD",
-            "category": "workflow_runtime"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Nothing was fetched",
-            "job_name": "RSS to MD",
-            "category": "workflow_runtime"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Nothing was fetched",
-            "job_name": "RSS to MD",
+            "message": "464 valuation chart rows are broken or stale",
+            "job_name": "check",
             "category": "workflow_runtime"
           }
         ]
@@ -2488,7 +2014,7 @@
               "file": "health-mlx-api.yml",
               "path": ".github/workflows/health-mlx-api.yml",
               "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
+              "recent_4_icons": "✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
               "latest_run_at": "2026-12-03T06:20:58Z",
@@ -3111,55 +2637,36 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/Yahoo.Finance",
-              "workflow_name": "Daily Yahoo Finance Fetch",
-              "file": "Actions-fetch.yaml",
-              "path": ".github/workflows/Actions-fetch.yaml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "push",
-              "latest_run_at": "2026-12-03T04:19:39Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47034404937",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
-                  "job_name": "fetch"
-                }
-              ]
-            },
-            {
-              "repo": "ZhongZheng782/Yahoo.Finance",
               "workflow_name": "Daily Yahoo Finance Wayback Fetch",
               "file": "Actions-fetch-wayback.yaml",
               "path": ".github/workflows/Actions-fetch-wayback.yaml",
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T21:51:21Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/46978837696",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:44:42Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47060452183",
               "annotations": [
                 {
                   "level": "warning",
                   "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "wayback"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
-                  "job_name": "wayback"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell",
+                  "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell",
                   "job_name": "wayback"
                 }
               ]
+            },
+            {
+              "repo": "ZhongZheng782/Yahoo.Finance",
+              "workflow_name": "Daily Yahoo Finance Fetch",
+              "file": "Actions-fetch.yaml",
+              "path": ".github/workflows/Actions-fetch.yaml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:41:35Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47060020407",
+              "annotations": []
             },
             {
               "repo": "ZhongZheng782/Yahoo.Finance",
@@ -3362,17 +2869,10 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T12:56:34Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46886219733",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "The `python-version` input is not set.  The version of Python currently in `PATH` will be used.",
-                  "job_name": "Update Action Runner Status"
-                }
-              ]
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:41:15Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/47059976785",
+              "annotations": []
             },
             {
               "repo": "ZhongZheng782/Win11",
@@ -4764,6 +4264,26 @@
           "schedules": [
             {
               "repo": "wenchiehlee/Python-Actions.FinMind",
+              "workflow_name": "Daily FinMind status",
+              "file": "daily-finmind-status.yml",
+              "path": ".github/workflows/daily-finmind-status.yml",
+              "consecutive_failures": 1,
+              "recent_4_icons": "❌✅✅✅",
+              "latest_conclusion": "failure",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:41:32Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47060015152",
+              "annotations": [
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Process completed with exit code 1.",
+                  "job_name": "status"
+                }
+              ]
+            },
+            {
+              "repo": "wenchiehlee/Python-Actions.FinMind",
               "workflow_name": "Sync to biztrends.TW",
               "file": "sync-to-biztrends.yml",
               "path": ".github/workflows/sync-to-biztrends.yml",
@@ -4774,26 +4294,6 @@
               "latest_run_at": "2026-12-03T04:21:04Z",
               "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47034592265",
               "annotations": []
-            },
-            {
-              "repo": "wenchiehlee/Python-Actions.FinMind",
-              "workflow_name": "Daily FinMind status",
-              "file": "daily-finmind-status.yml",
-              "path": ".github/workflows/daily-finmind-status.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T15:41:54Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/46917752731",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "status"
-                }
-              ]
             }
           ],
           "pages": {
@@ -5034,59 +4534,10 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T08:39:58Z",
-              "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/46843387958",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "RSS to MD"
-                },
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "Nothing was fetched",
-                  "job_name": "RSS to MD"
-                },
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "[feed 1/1] max retry count exceeded. Abort.",
-                  "job_name": "RSS to MD"
-                },
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "[feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms",
-                  "job_name": "RSS to MD"
-                },
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "[feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms",
-                  "job_name": "RSS to MD"
-                },
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "[feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms",
-                  "job_name": "RSS to MD"
-                },
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "Nothing was fetched",
-                  "job_name": "RSS to MD"
-                },
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "Nothing was fetched",
-                  "job_name": "RSS to MD"
-                }
-              ]
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:44:39Z",
+              "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/47060446801",
+              "annotations": []
             }
           ],
           "pages": {
@@ -5896,9 +5347,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "workflow_dispatch",
-              "latest_run_at": "2026-12-03T04:39:35Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47036871394",
+              "latest_event": "push",
+              "latest_run_at": "2026-12-03T07:23:42Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47057564135",
               "annotations": []
             }
           ],
@@ -6231,20 +5682,45 @@
               "workflow_name": "Check Data Health",
               "file": "check-data-health.yml",
               "path": ".github/workflows/check-data-health.yml",
-              "consecutive_failures": 1,
-              "recent_4_icons": "❌✅✅✅",
-              "latest_conclusion": "failure",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅❌❌✅",
+              "latest_conclusion": "success",
               "latest_event": "workflow_dispatch",
-              "latest_run_at": "2026-12-03T07:23:01Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47057469491",
+              "latest_run_at": "2026-12-03T07:57:53Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47062306379",
               "annotations": [
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "CSV timestamp health warning: stale=2, broken=0",
+                  "job_name": "check"
+                },
                 {
                   "level": "failure",
                   "title": "",
-                  "message": "Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10`",
+                  "message": "Process completed with exit code 1.",
+                  "job_name": "check"
+                },
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "464 valuation chart rows are broken or stale",
                   "job_name": "check"
                 }
               ]
+            },
+            {
+              "repo": "wenchiehlee-money/biztrends.TW",
+              "workflow_name": "Update Cycle Indices",
+              "file": "update_indices.yml",
+              "path": ".github/workflows/update_indices.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅❌",
+              "latest_conclusion": "success",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:41:18Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47059983127",
+              "annotations": []
             },
             {
               "repo": "wenchiehlee-money/biztrends.TW",
@@ -6258,32 +5734,6 @@
               "latest_run_at": "2026-12-01T18:33:52Z",
               "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46716218797",
               "annotations": []
-            },
-            {
-              "repo": "wenchiehlee-money/biztrends.TW",
-              "workflow_name": "Update Cycle Indices",
-              "file": "update_indices.yml",
-              "path": ".github/workflows/update_indices.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅❌",
-              "latest_conclusion": "success",
-              "latest_event": "workflow_dispatch",
-              "latest_run_at": "2026-12-01T08:24:59Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/46606719602",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "update"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
-                  "job_name": "update"
-                }
-              ]
             }
           ],
           "pages": {
@@ -6428,17 +5878,10 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T18:59:45Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/46946087005",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "analyze"
-                }
-              ]
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:41:37Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/47060025152",
+              "annotations": []
             },
             {
               "repo": "wenchiehlee-money/GoogleAlertManager",
@@ -6698,17 +6141,10 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T12:06:10Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/46877736882",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "update-data"
-                }
-              ]
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:41:30Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/47060010592",
+              "annotations": []
             }
           ],
           "pages": {
@@ -7639,6 +7075,19 @@
           "schedules": [
             {
               "repo": "wenchiehlee-investment/ConceptStocks",
+              "workflow_name": "Update Concept Stocks",
+              "file": "update_conceptstocks.yml",
+              "path": ".github/workflows/update_conceptstocks.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:48:58Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/47061050029",
+              "annotations": []
+            },
+            {
+              "repo": "wenchiehlee-investment/ConceptStocks",
               "workflow_name": "Update Company Financials",
               "file": "update_company_financials.yml",
               "path": ".github/workflows/update_company_financials.yml",
@@ -7649,26 +7098,6 @@
               "latest_run_at": "2026-12-02T19:45:29Z",
               "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46955596822",
               "annotations": []
-            },
-            {
-              "repo": "wenchiehlee-investment/ConceptStocks",
-              "workflow_name": "Update Concept Stocks",
-              "file": "update_conceptstocks.yml",
-              "path": ".github/workflows/update_conceptstocks.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T18:12:23Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/46936655545",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "update"
-                }
-              ]
             }
           ],
           "pages": {
@@ -8246,17 +7675,10 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T16:52:51Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/46929474592",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "fetch"
-                }
-              ]
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:41:28Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/47060005727",
+              "annotations": []
             }
           ],
           "pages": {
@@ -8312,17 +7734,10 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-03T01:24:26Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/TaiwanLoanInterest/actions/runs/47011277889",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "sync-to-biztrends"
-                }
-              ]
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:46:45Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/TaiwanLoanInterest/actions/runs/47060743064",
+              "annotations": []
             }
           ],
           "pages": {

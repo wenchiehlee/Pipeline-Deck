@@ -1,7 +1,7 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **109 個活躍儲存庫**（排除已封存庫），其中 **77 個儲存庫** 具備自動化工作流，累計運行 **240 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **79 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-03 07:25:06 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **109 個活躍儲存庫**（排除已封存庫），其中 **77 個儲存庫** 具備自動化工作流，累計運行 **240 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **79 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-03 08:12:21 UTC`）
 >
 > 🎯 **北極星核心維運指標 (North Star Quartet)**：**`240 / 77 / 0 / 2`**（**240** 個工作流程 YAML · **77** 個活躍 Actions 庫 · **0** 個嚴重警報 · **2** 個異常警告）
 
@@ -33,48 +33,39 @@
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
 | 1 | [ZhongZheng782/Python-Actions.GoodInfo.Analyzer](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer) | Hybrid Scrape & Stage1 Extraction (main) | `hybrid-fetch-and-analyze.yml` | **1 次** | `❌✅✅✅` | `2026-12-03T04:34:33` | [Run ↗](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/47036266580) |
-| 2 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **1 次** | `❌✅✅✅` | `2026-12-03T07:23:01` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47057469491) |
+| 2 | [wenchiehlee/Python-Actions.FinMind](https://github.com/wenchiehlee/Python-Actions.FinMind) | Daily FinMind status | `daily-finmind-status.yml` | **1 次** | `❌✅✅✅` | `2026-12-03T07:41:32` | [Run ↗](https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47060015152) |
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
-- **Runner 環境告警**：`13` 筆，影響 `12` 個儲存庫 / `12` 個排程工作流程
+- **Runner 環境告警**：`2` 筆，影響 `2` 個儲存庫 / `2` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 5 | 5 |
-| 2 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 4 | 4 |
-| 3 | ⚠️ warning | No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly. | 1 | 1 |
-| 4 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
-| 5 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
-| 6 | ⚠️ warning | The `python-version` input is not set.  The version of Python currently in `PATH` will be used. | 1 | 1 |
+| 1 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
+| 2 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`27` 筆，影響 `7` 個儲存庫 / `8` 個排程工作流程
+- **腳本執行告警／失敗**：`21` 筆，影響 `7` 個儲存庫 / `7` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | 🔴 failure | Process completed with exit code 1. | 4 | 3 |
-| 2 | 🔴 failure | Nothing was fetched | 3 | 1 |
-| 3 | ⚠️ warning | Source data/reports/wayback_yahoo_finance_consensus.csv not found | 2 | 1 |
-| 4 | ⚠️ warning | Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell | 1 | 1 |
-| 5 | 🔴 failure | Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10` | 1 | 1 |
-| 6 | 🔴 failure | [CDP] 無法連線至任何 CDP 端點: ['http://10.222.0.10:9222', 'http://CHROMIUM:9222', 'http://chromium:9222', 'http://100.110.72.104:9222', 'http://192.168.31.101:9222', 'http://172.21.0.1:9222', 'http://127.0.0.1:9222'] | 1 | 1 |
-| 7 | 🔴 failure | [feed 1/1] max retry count exceeded. Abort. | 1 | 1 |
-| 8 | 🔴 failure | [feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms | 1 | 1 |
-| 9 | 🔴 failure | [feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms | 1 | 1 |
-| 10 | 🔴 failure | [feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms | 1 | 1 |
-| 11 | ⚠️ warning | fetch timed out after 240s for ai-note-101; skipping for this run | 1 | 1 |
-| 12 | ⚠️ warning | fetch timed out after 240s for fubonsec; skipping for this run | 1 | 1 |
-| 13 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
-| 14 | ⚠️ warning | fetch timed out after 240s for smartmonthly-bw; skipping for this run | 1 | 1 |
-| 15 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCOXeXCmNvxPrX-EvGzUPOFA; skipping for this run | 1 | 1 |
-| 16 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run | 1 | 1 |
-| 17 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
-| 18 | ⚠️ warning | fetch timed out after 240s for wealth1974; skipping for this run | 1 | 1 |
-| 19 | ⚠️ warning | fetch timed out after 240s for x; skipping for this run | 1 | 1 |
-| 20 | ⚠️ warning | fetch timed out after 240s for yutinghaofinance; skipping for this run | 1 | 1 |
-| 21 | ℹ️ notice | hit MAX_KEYFRAME_VIDEOS_PER_RUN=15, leaving the rest of the backlog for the next run | 1 | 1 |
+| 1 | 🔴 failure | Process completed with exit code 1. | 6 | 5 |
+| 2 | 🔴 failure | 464 valuation chart rows are broken or stale | 1 | 1 |
+| 3 | ⚠️ warning | CSV timestamp health warning: stale=2, broken=0 | 1 | 1 |
+| 4 | ⚠️ warning | Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell | 1 | 1 |
+| 5 | 🔴 failure | [CDP] 無法連線至任何 CDP 端點: ['http://10.222.0.10:9222', 'http://CHROMIUM:9222', 'http://chromium:9222', 'http://100.110.72.104:9222', 'http://192.168.31.101:9222', 'http://172.21.0.1:9222', 'http://127.0.0.1:9222'] | 1 | 1 |
+| 6 | ⚠️ warning | fetch timed out after 240s for ai-note-101; skipping for this run | 1 | 1 |
+| 7 | ⚠️ warning | fetch timed out after 240s for fubonsec; skipping for this run | 1 | 1 |
+| 8 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
+| 9 | ⚠️ warning | fetch timed out after 240s for smartmonthly-bw; skipping for this run | 1 | 1 |
+| 10 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCOXeXCmNvxPrX-EvGzUPOFA; skipping for this run | 1 | 1 |
+| 11 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run | 1 | 1 |
+| 12 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
+| 13 | ⚠️ warning | fetch timed out after 240s for wealth1974; skipping for this run | 1 | 1 |
+| 14 | ⚠️ warning | fetch timed out after 240s for x; skipping for this run | 1 | 1 |
+| 15 | ⚠️ warning | fetch timed out after 240s for yutinghaofinance; skipping for this run | 1 | 1 |
+| 16 | ℹ️ notice | hit MAX_KEYFRAME_VIDEOS_PER_RUN=15, leaving the rest of the backlog for the next run | 1 | 1 |
 
 ---
 
