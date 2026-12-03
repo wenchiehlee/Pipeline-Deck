@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T04:39:49.846877+00:00",
-  "total_repos": 108,
-  "total_repos_with_actions": 76,
-  "total_workflows": 237,
+  "generated_at": "2026-12-03T07:23:50.269444+00:00",
+  "total_repos": 109,
+  "total_repos_with_actions": 77,
+  "total_workflows": 240,
   "scheduled_telemetry": {
     "total_monitored_schedules": 66,
     "critical_consecutive_4_count": 0,
-    "warning_consecutive_1_to_3_count": 1,
-    "healthy_count": 65,
+    "warning_consecutive_1_to_3_count": 2,
+    "healthy_count": 64,
     "critical_alerts": [],
     "warning_alerts": [
       {
@@ -33,6 +33,26 @@
             "title": "",
             "message": "[CDP] 無法連線至任何 CDP 端點: ['http://10.222.0.10:9222', 'http://CHROMIUM:9222', 'http://chromium:9222', 'http://100.110.72.104:9222', 'http://192.168.31.101:9222', 'http://172.21.0.1:9222', 'http://127.0.0.1:9222']",
             "job_name": "Scrape via NAS Residential CDP (In-Memory)"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/biztrends.TW",
+        "workflow_name": "Check Data Health",
+        "file": "check-data-health.yml",
+        "path": ".github/workflows/check-data-health.yml",
+        "consecutive_failures": 1,
+        "recent_4_icons": "❌✅✅✅",
+        "latest_conclusion": "failure",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T07:23:01Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47057469491",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10`",
+            "job_name": "check"
           }
         ]
       }
@@ -109,11 +129,11 @@
         "file": "update-xiaomi-miot-readme.yml",
         "path": ".github/workflows/update-xiaomi-miot-readme.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅✅❌❌",
+        "recent_4_icons": "✅✅✅❌",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T01:12:48Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46785383083",
+        "latest_run_at": "2026-12-03T06:13:56Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47048459042",
         "annotations": []
       },
       {
@@ -138,8 +158,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T01:20:54Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/46786473745",
+        "latest_run_at": "2026-12-03T06:20:58Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/47049346334",
         "annotations": []
       },
       {
@@ -272,11 +292,11 @@
         "file": "daily-channel-fetch.yml",
         "path": ".github/workflows/daily-channel-fetch.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅❌❌❌",
+        "recent_4_icons": "✅✅❌❌",
         "latest_conclusion": "success",
-        "latest_event": "push",
-        "latest_run_at": "2026-12-03T03:03:08Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/47024615109",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-03T03:12:38Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/47025864966",
         "annotations": [
           {
             "level": "warning",
@@ -374,8 +394,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T05:37:23Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46818453376",
+        "latest_run_at": "2026-12-03T06:52:20Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47053369087",
         "annotations": []
       },
       {
@@ -400,8 +420,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T01:14:48Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46785652323",
+        "latest_run_at": "2026-12-03T06:15:52Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47048708521",
         "annotations": []
       },
       {
@@ -412,9 +432,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T22:33:56Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager/actions/runs/46986243870",
+        "latest_event": "push",
+        "latest_run_at": "2026-12-03T06:43:51Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager/actions/runs/47052271762",
         "annotations": []
       },
       {
@@ -793,50 +813,6 @@
       },
       {
         "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Check Data Health",
-        "file": "check-data-health.yml",
-        "path": ".github/workflows/check-data-health.yml",
-        "consecutive_failures": 0,
-        "recent_4_icons": "✅✅✅❌",
-        "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-03T02:51:51Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47023109888",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "check"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "CSV timestamp health warning: stale=4, broken=0",
-            "job_name": "check"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Process completed with exit code 1.",
-            "job_name": "check"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "missing chart health artifact: output/valuation_artifacts_health.csv",
-            "job_name": "check"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Process completed with exit code 128.",
-            "job_name": "check"
-          }
-        ]
-      },
-      {
-        "repo": "wenchiehlee-money/biztrends.TW",
         "workflow_name": "Monthly Cycle Mapping Refresh",
         "file": "refresh-cycle-mapping-monthly.yml",
         "path": ".github/workflows/refresh-cycle-mapping-monthly.yml",
@@ -883,8 +859,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T01:26:04Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/46787163838",
+        "latest_run_at": "2026-12-03T06:26:01Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/47049987303",
         "annotations": []
       },
       {
@@ -921,9 +897,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T19:08:14Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/46947829403",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-03T04:39:35Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47036871394",
         "annotations": []
       },
       {
@@ -1033,8 +1009,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-02T04:39:42Z",
-        "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/46811456581",
+        "latest_run_at": "2026-12-03T05:13:23Z",
+        "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/47040988378",
         "annotations": []
       },
       {
@@ -1350,8 +1326,8 @@
     }
   },
   "security_telemetry": {
-    "secret_scanning_enabled_count": 78,
-    "push_protection_enabled_count": 78,
+    "secret_scanning_enabled_count": 79,
+    "push_protection_enabled_count": 79,
     "dependabot_updates_enabled_count": 49,
     "total_open_dependabot_alerts": 5,
     "dependabot_breakdown": {
@@ -1479,22 +1455,19 @@
     ]
   },
   "runner_telemetry": {
-    "total_annotation_count": 44,
+    "total_annotation_count": 40,
     "affected_schedule_count": 17,
+    "affected_repo_count": 14,
+    "runner_env_annotation_count": 13,
+    "runner_env_schedule_count": 12,
+    "runner_env_repo_count": 12,
+    "workflow_runtime_annotation_count": 27,
+    "workflow_runtime_schedule_count": 8,
+    "workflow_runtime_repo_count": 7,
     "message_groups": [
       {
-        "level": "failure",
-        "message": "Process completed with exit code 1.",
-        "count": 5,
-        "repos": [
-          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
-          "wenchiehlee-money/GoogleAlertManager",
-          "wenchiehlee-money/My-TW-Coverage",
-          "wenchiehlee-money/biztrends.TW"
-        ]
-      },
-      {
         "level": "warning",
+        "category": "runner_env",
         "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
         "count": 5,
         "repos": [
@@ -1507,6 +1480,7 @@
       },
       {
         "level": "warning",
+        "category": "runner_env",
         "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
         "count": 4,
         "repos": [
@@ -1518,6 +1492,18 @@
       },
       {
         "level": "failure",
+        "category": "workflow_runtime",
+        "message": "Process completed with exit code 1.",
+        "count": 4,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
+          "wenchiehlee-money/GoogleAlertManager",
+          "wenchiehlee-money/My-TW-Coverage"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
         "message": "Nothing was fetched",
         "count": 3,
         "repos": [
@@ -1526,6 +1512,7 @@
       },
       {
         "level": "warning",
+        "category": "workflow_runtime",
         "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
         "count": 2,
         "repos": [
@@ -1534,30 +1521,7 @@
       },
       {
         "level": "warning",
-        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-        "count": 2,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
-        ]
-      },
-      {
-        "level": "failure",
-        "message": "[CDP] 無法連線至任何 CDP 端點: ['http://10.222.0.10:9222', 'http://CHROMIUM:9222', 'http://chromium:9222', 'http://100.110.72.104:9222', 'http://192.168.31.101:9222', 'http://172.21.0.1:9222', 'http://127.0.0.1:9222']",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "The `python-version` input is not set.  The version of Python currently in `PATH` will be used.",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/Win11"
-        ]
-      },
-      {
-        "level": "warning",
+        "category": "workflow_runtime",
         "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell",
         "count": 1,
         "repos": [
@@ -1565,119 +1529,8 @@
         ]
       },
       {
-        "level": "notice",
-        "message": "hit MAX_KEYFRAME_VIDEOS_PER_RUN=15, leaving the rest of the backlog for the next run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
         "level": "warning",
-        "message": "fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "fetch timed out after 240s for themarketmemo-playlist:UCOXeXCmNvxPrX-EvGzUPOFA; skipping for this run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "fetch timed out after 240s for jimainotebook; skipping for this run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "fetch timed out after 240s for ai-note-101; skipping for this run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "fetch timed out after 240s for x; skipping for this run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "fetch timed out after 240s for wealth1974; skipping for this run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "fetch timed out after 240s for smartmonthly-bw; skipping for this run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "fetch timed out after 240s for yutinghaofinance; skipping for this run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "fetch timed out after 240s for fubonsec; skipping for this run",
-        "count": 1,
-        "repos": [
-          "ZhongZheng782/YoutubeAudio.Fetch"
-        ]
-      },
-      {
-        "level": "warning",
-        "message": "CSV timestamp health warning: stale=4, broken=0",
-        "count": 1,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
-        ]
-      },
-      {
-        "level": "failure",
-        "message": "missing chart health artifact: output/valuation_artifacts_health.csv",
-        "count": 1,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
-        ]
-      },
-      {
-        "level": "failure",
-        "message": "Process completed with exit code 128.",
-        "count": 1,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
-        ]
-      },
-      {
-        "level": "warning",
+        "category": "runner_env",
         "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
         "count": 1,
         "repos": [
@@ -1686,6 +1539,16 @@
       },
       {
         "level": "warning",
+        "category": "runner_env",
+        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "runner_env",
         "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
         "count": 1,
         "repos": [
@@ -1693,7 +1556,35 @@
         ]
       },
       {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "The `python-version` input is not set.  The version of Python currently in `PATH` will be used.",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Win11"
+        ]
+      },
+      {
         "level": "failure",
+        "category": "workflow_runtime",
+        "message": "Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10`",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "[CDP] 無法連線至任何 CDP 端點: ['http://10.222.0.10:9222', 'http://CHROMIUM:9222', 'http://chromium:9222', 'http://100.110.72.104:9222', 'http://192.168.31.101:9222', 'http://172.21.0.1:9222', 'http://127.0.0.1:9222']",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
         "message": "[feed 1/1] max retry count exceeded. Abort.",
         "count": 1,
         "repos": [
@@ -1702,7 +1593,8 @@
       },
       {
         "level": "failure",
-        "message": "[feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms",
+        "category": "workflow_runtime",
+        "message": "[feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms",
         "count": 1,
         "repos": [
           "wenchiehlee/rss2md"
@@ -1710,6 +1602,7 @@
       },
       {
         "level": "failure",
+        "category": "workflow_runtime",
         "message": "[feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms",
         "count": 1,
         "repos": [
@@ -1718,10 +1611,366 @@
       },
       {
         "level": "failure",
+        "category": "workflow_runtime",
+        "message": "[feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms",
+        "count": 1,
+        "repos": [
+          "wenchiehlee/rss2md"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for ai-note-101; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for fubonsec; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for jimainotebook; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for smartmonthly-bw; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for themarketmemo-playlist:UCOXeXCmNvxPrX-EvGzUPOFA; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for wealth1974; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for x; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for yutinghaofinance; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "notice",
+        "category": "workflow_runtime",
+        "message": "hit MAX_KEYFRAME_VIDEOS_PER_RUN=15, leaving the rest of the backlog for the next run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      }
+    ],
+    "runner_env_message_groups": [
+      {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "count": 5,
+        "repos": [
+          "wenchiehlee-investment/TaiwanLoanInterest",
+          "wenchiehlee-money/GoogleAlertManager",
+          "wenchiehlee-money/InvestorConference",
+          "wenchiehlee-money/VIX",
+          "wenchiehlee/Python-Actions.FinMind"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "count": 4,
+        "repos": [
+          "ZhongZheng782/Yahoo.Finance",
+          "ZhongZheng782/YoutubeAudio.Fetch",
+          "wenchiehlee-investment/ConceptStocks",
+          "wenchiehlee-investment/TAIFEX"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "count": 1,
+        "repos": [
+          "wenchiehlee/rss2md"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "The `python-version` input is not set.  The version of Python currently in `PATH` will be used.",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Win11"
+        ]
+      }
+    ],
+    "workflow_runtime_message_groups": [
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "Process completed with exit code 1.",
+        "count": 4,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
+          "wenchiehlee-money/GoogleAlertManager",
+          "wenchiehlee-money/My-TW-Coverage"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "Nothing was fetched",
+        "count": 3,
+        "repos": [
+          "wenchiehlee/rss2md"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
+        "count": 2,
+        "repos": [
+          "ZhongZheng782/Yahoo.Finance"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Yahoo.Finance"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10`",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/biztrends.TW"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "[CDP] 無法連線至任何 CDP 端點: ['http://10.222.0.10:9222', 'http://CHROMIUM:9222', 'http://chromium:9222', 'http://100.110.72.104:9222', 'http://192.168.31.101:9222', 'http://172.21.0.1:9222', 'http://127.0.0.1:9222']",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/Python-Actions.GoodInfo.Analyzer"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "[feed 1/1] max retry count exceeded. Abort.",
+        "count": 1,
+        "repos": [
+          "wenchiehlee/rss2md"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
         "message": "[feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms",
         "count": 1,
         "repos": [
           "wenchiehlee/rss2md"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "[feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms",
+        "count": 1,
+        "repos": [
+          "wenchiehlee/rss2md"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "[feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms",
+        "count": 1,
+        "repos": [
+          "wenchiehlee/rss2md"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for ai-note-101; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for fubonsec; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for jimainotebook; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for smartmonthly-bw; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for themarketmemo-playlist:UCOXeXCmNvxPrX-EvGzUPOFA; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for wealth1974; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for x; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "workflow_runtime",
+        "message": "fetch timed out after 240s for yutinghaofinance; skipping for this run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "notice",
+        "category": "workflow_runtime",
+        "message": "hit MAX_KEYFRAME_VIDEOS_PER_RUN=15, leaving the rest of the backlog for the next run",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
         ]
       }
     ],
@@ -1736,13 +1985,30 @@
             "level": "failure",
             "title": "",
             "message": "Process completed with exit code 1.",
-            "job_name": "Scrape via NAS Residential CDP (In-Memory)"
+            "job_name": "Scrape via NAS Residential CDP (In-Memory)",
+            "category": "workflow_runtime"
           },
           {
             "level": "failure",
             "title": "",
             "message": "[CDP] 無法連線至任何 CDP 端點: ['http://10.222.0.10:9222', 'http://CHROMIUM:9222', 'http://chromium:9222', 'http://100.110.72.104:9222', 'http://192.168.31.101:9222', 'http://172.21.0.1:9222', 'http://127.0.0.1:9222']",
-            "job_name": "Scrape via NAS Residential CDP (In-Memory)"
+            "job_name": "Scrape via NAS Residential CDP (In-Memory)",
+            "category": "workflow_runtime"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/biztrends.TW",
+        "workflow_name": "Check Data Health",
+        "file": "check-data-health.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47057469491",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10`",
+            "job_name": "check",
+            "category": "workflow_runtime"
           }
         ]
       },
@@ -1756,7 +2022,8 @@
             "level": "warning",
             "title": "",
             "message": "The `python-version` input is not set.  The version of Python currently in `PATH` will be used.",
-            "job_name": "Update Action Runner Status"
+            "job_name": "Update Action Runner Status",
+            "category": "runner_env"
           }
         ]
       },
@@ -1770,19 +2037,22 @@
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "wayback"
+            "job_name": "wayback",
+            "category": "runner_env"
           },
           {
             "level": "warning",
             "title": "",
             "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
-            "job_name": "wayback"
+            "job_name": "wayback",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell",
-            "job_name": "wayback"
+            "job_name": "wayback",
+            "category": "workflow_runtime"
           }
         ]
       },
@@ -1796,7 +2066,8 @@
             "level": "warning",
             "title": "",
             "message": "Source data/reports/wayback_yahoo_finance_consensus.csv not found",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           }
         ]
       },
@@ -1804,79 +2075,91 @@
         "repo": "ZhongZheng782/YoutubeAudio.Fetch",
         "workflow_name": "Daily channel fetch",
         "file": "daily-channel-fetch.yml",
-        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/47024615109",
+        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/47025864966",
         "annotations": [
           {
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "runner_env"
           },
           {
             "level": "notice",
             "title": "",
             "message": "hit MAX_KEYFRAME_VIDEOS_PER_RUN=15, leaving the rest of the backlog for the next run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for themarketmemo-playlist:UCOXeXCmNvxPrX-EvGzUPOFA; skipping for this run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for jimainotebook; skipping for this run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for ai-note-101; skipping for this run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for x; skipping for this run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for wealth1974; skipping for this run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for smartmonthly-bw; skipping for this run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for yutinghaofinance; skipping for this run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for fubonsec; skipping for this run",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           }
         ]
       },
@@ -1890,7 +2173,8 @@
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "update"
+            "job_name": "update",
+            "category": "runner_env"
           }
         ]
       },
@@ -1904,7 +2188,8 @@
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "runner_env"
           }
         ]
       },
@@ -1918,7 +2203,8 @@
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "sync-to-biztrends"
+            "job_name": "sync-to-biztrends",
+            "category": "runner_env"
           }
         ]
       },
@@ -1932,7 +2218,8 @@
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "analyze"
+            "job_name": "analyze",
+            "category": "runner_env"
           }
         ]
       },
@@ -1946,13 +2233,15 @@
             "level": "failure",
             "title": "",
             "message": "Process completed with exit code 1.",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           },
           {
             "level": "failure",
             "title": "",
             "message": "Process completed with exit code 1.",
-            "job_name": "fetch"
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           }
         ]
       },
@@ -1966,7 +2255,8 @@
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "auto-ingest"
+            "job_name": "auto-ingest",
+            "category": "runner_env"
           }
         ]
       },
@@ -1980,7 +2270,8 @@
             "level": "failure",
             "title": "",
             "message": "Process completed with exit code 1.",
-            "job_name": "update"
+            "job_name": "update",
+            "category": "workflow_runtime"
           }
         ]
       },
@@ -1994,45 +2285,8 @@
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "update-data"
-          }
-        ]
-      },
-      {
-        "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Check Data Health",
-        "file": "check-data-health.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47023109888",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "check"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "CSV timestamp health warning: stale=4, broken=0",
-            "job_name": "check"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Process completed with exit code 1.",
-            "job_name": "check"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "missing chart health artifact: output/valuation_artifacts_health.csv",
-            "job_name": "check"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Process completed with exit code 128.",
-            "job_name": "check"
+            "job_name": "update-data",
+            "category": "runner_env"
           }
         ]
       },
@@ -2046,13 +2300,15 @@
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "update"
+            "job_name": "update",
+            "category": "runner_env"
           },
           {
             "level": "warning",
             "title": "",
             "message": "No file matched to [uv.lock]. The cache will never get invalidated. Make sure you have checked out the target repository and configured the cache-dependency-glob input correctly.",
-            "job_name": "update"
+            "job_name": "update",
+            "category": "runner_env"
           }
         ]
       },
@@ -2066,7 +2322,8 @@
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "status"
+            "job_name": "status",
+            "category": "runner_env"
           }
         ]
       },
@@ -2080,49 +2337,57 @@
             "level": "warning",
             "title": "",
             "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: sarisia/actions-readme-feed@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-            "job_name": "RSS to MD"
+            "job_name": "RSS to MD",
+            "category": "runner_env"
           },
           {
             "level": "failure",
             "title": "",
             "message": "Nothing was fetched",
-            "job_name": "RSS to MD"
+            "job_name": "RSS to MD",
+            "category": "workflow_runtime"
           },
           {
             "level": "failure",
             "title": "",
             "message": "[feed 1/1] max retry count exceeded. Abort.",
-            "job_name": "RSS to MD"
+            "job_name": "RSS to MD",
+            "category": "workflow_runtime"
           },
           {
             "level": "failure",
             "title": "",
             "message": "[feed 1/1][try 3/3] failed to get feed: Error: Request timed out after 5000ms",
-            "job_name": "RSS to MD"
+            "job_name": "RSS to MD",
+            "category": "workflow_runtime"
           },
           {
             "level": "failure",
             "title": "",
             "message": "[feed 1/1][try 2/3] failed to get feed: Error: Request timed out after 5000ms",
-            "job_name": "RSS to MD"
+            "job_name": "RSS to MD",
+            "category": "workflow_runtime"
           },
           {
             "level": "failure",
             "title": "",
             "message": "[feed 1/1][try 1/3] failed to get feed: Error: Request timed out after 5000ms",
-            "job_name": "RSS to MD"
+            "job_name": "RSS to MD",
+            "category": "workflow_runtime"
           },
           {
             "level": "failure",
             "title": "",
             "message": "Nothing was fetched",
-            "job_name": "RSS to MD"
+            "job_name": "RSS to MD",
+            "category": "workflow_runtime"
           },
           {
             "level": "failure",
             "title": "",
             "message": "Nothing was fetched",
-            "job_name": "RSS to MD"
+            "job_name": "RSS to MD",
+            "category": "workflow_runtime"
           }
         ]
       }
@@ -2226,8 +2491,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T01:20:54Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/46786473745",
+              "latest_run_at": "2026-12-03T06:20:58Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/47049346334",
               "annotations": []
             }
           ],
@@ -2355,6 +2620,19 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/HomeAssistant",
+              "workflow_name": "Update Xiaomi Miot Snapshot in README",
+              "file": "update-xiaomi-miot-readme.yml",
+              "path": ".github/workflows/update-xiaomi-miot-readme.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅❌",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-03T06:13:56Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47048459042",
+              "annotations": []
+            },
+            {
+              "repo": "ZhongZheng782/HomeAssistant",
               "workflow_name": "Update UptimeRobot Status in README",
               "file": "update-uptimerobot-readme.yml",
               "path": ".github/workflows/update-uptimerobot-readme.yml",
@@ -2377,19 +2655,6 @@
               "latest_event": "schedule",
               "latest_run_at": "2026-12-02T06:20:37Z",
               "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46823886965",
-              "annotations": []
-            },
-            {
-              "repo": "ZhongZheng782/HomeAssistant",
-              "workflow_name": "Update Xiaomi Miot Snapshot in README",
-              "file": "update-xiaomi-miot-readme.yml",
-              "path": ".github/workflows/update-xiaomi-miot-readme.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅❌❌",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T01:12:48Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/46785383083",
               "annotations": []
             }
           ],
@@ -2447,19 +2712,6 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/wenchiehlee.quickconnect.to",
-              "workflow_name": "Sync & Verify Master Table in README",
-              "file": "sync-ddns-table.yml",
-              "path": ".github/workflows/sync-ddns-table.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T23:43:16Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46997155156",
-              "annotations": []
-            },
-            {
-              "repo": "ZhongZheng782/wenchiehlee.quickconnect.to",
               "workflow_name": "Action Runner",
               "file": "action-runner.yml",
               "path": ".github/workflows/action-runner.yml",
@@ -2467,8 +2719,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T05:37:23Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46818453376",
+              "latest_run_at": "2026-12-03T06:52:20Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47053369087",
               "annotations": []
             },
             {
@@ -2480,8 +2732,21 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T01:14:48Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46785652323",
+              "latest_run_at": "2026-12-03T06:15:52Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47048708521",
+              "annotations": []
+            },
+            {
+              "repo": "ZhongZheng782/wenchiehlee.quickconnect.to",
+              "workflow_name": "Sync & Verify Master Table in README",
+              "file": "sync-ddns-table.yml",
+              "path": ".github/workflows/sync-ddns-table.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-02T23:43:16Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/46997155156",
               "annotations": []
             }
           ],
@@ -2654,9 +2919,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T22:33:56Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager/actions/runs/46986243870",
+              "latest_event": "push",
+              "latest_run_at": "2026-12-03T06:43:51Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager/actions/runs/47052271762",
               "annotations": []
             }
           ],
@@ -2715,11 +2980,11 @@
               "file": "daily-channel-fetch.yml",
               "path": ".github/workflows/daily-channel-fetch.yml",
               "consecutive_failures": 0,
-              "recent_4_icons": "✅❌❌❌",
+              "recent_4_icons": "✅✅❌❌",
               "latest_conclusion": "success",
-              "latest_event": "push",
-              "latest_run_at": "2026-12-03T03:03:08Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/47024615109",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-03T03:12:38Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/47025864966",
               "annotations": [
                 {
                   "level": "warning",
@@ -4069,9 +4334,9 @@
       ]
     },
     "wenchiehlee": {
-      "total_repos": 33,
-      "repos_with_actions": 31,
-      "total_workflows": 76,
+      "total_repos": 34,
+      "repos_with_actions": 32,
+      "total_workflows": 79,
       "repos": [
         {
           "org": "wenchiehlee",
@@ -4272,6 +4537,53 @@
             "secret_scanning": "enabled",
             "push_protection": "enabled",
             "dependabot_updates": "enabled"
+          },
+          "alerts": {
+            "dependabot": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "code_scanning": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "malware": {
+              "total": 0,
+              "items": []
+            }
+          }
+        },
+        {
+          "org": "wenchiehlee",
+          "name": "actions-readme-feed",
+          "full_name": "wenchiehlee/actions-readme-feed",
+          "html_url": "https://github.com/wenchiehlee/actions-readme-feed",
+          "is_private": false,
+          "workflow_count": 3,
+          "workflows": [
+            "release.yml",
+            "test-and-run.yml",
+            "update-devcontainer.yml"
+          ],
+          "schedules": [],
+          "pages": {
+            "enabled": false,
+            "url": null,
+            "status": null,
+            "build_type": null
+          },
+          "security": {
+            "secret_scanning": "enabled",
+            "push_protection": "enabled",
+            "dependabot_updates": "disabled"
           },
           "alerts": {
             "dependabot": {
@@ -5377,8 +5689,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T01:26:04Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/46787163838",
+              "latest_run_at": "2026-12-03T06:26:01Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/47049987303",
               "annotations": []
             }
           ],
@@ -5481,8 +5793,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T04:39:42Z",
-              "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/46811456581",
+              "latest_run_at": "2026-12-03T05:13:23Z",
+              "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/47040988378",
               "annotations": []
             }
           ],
@@ -5584,9 +5896,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-02T19:08:14Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/46947829403",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T04:39:35Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47036871394",
               "annotations": []
             }
           ],
@@ -5919,41 +6231,17 @@
               "workflow_name": "Check Data Health",
               "file": "check-data-health.yml",
               "path": ".github/workflows/check-data-health.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅❌",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-03T02:51:51Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47023109888",
+              "consecutive_failures": 1,
+              "recent_4_icons": "❌✅✅✅",
+              "latest_conclusion": "failure",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-03T07:23:01Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/47057469491",
               "annotations": [
                 {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
-                  "job_name": "check"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "CSV timestamp health warning: stale=4, broken=0",
-                  "job_name": "check"
-                },
-                {
                   "level": "failure",
                   "title": "",
-                  "message": "Process completed with exit code 1.",
-                  "job_name": "check"
-                },
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "missing chart health artifact: output/valuation_artifacts_health.csv",
-                  "job_name": "check"
-                },
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "Process completed with exit code 128.",
+                  "message": "Unable to resolve action `astral-sh/setup-uv@v10`, unable to find version `v10`",
                   "job_name": "check"
                 }
               ]
