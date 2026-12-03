@@ -511,15 +511,22 @@ def scan_ecosystem():
             "sites": []
         },
         "security_telemetry": {
+            "public_repo_count": 0,
+            "private_repo_count": 0,
             "secret_scanning_enabled_count": 0,
             "push_protection_enabled_count": 0,
             "dependabot_updates_enabled_count": 0,
+            "public_secret_scanning_enabled_count": 0,
+            "public_push_protection_enabled_count": 0,
+            "public_dependabot_updates_enabled_count": 0,
             "total_open_dependabot_alerts": 0,
             "dependabot_breakdown": {"critical": 0, "high": 0, "medium": 0, "low": 0},
             "total_open_codeql_alerts": 0,
             "codeql_breakdown": {"critical": 0, "high": 0, "medium": 0, "low": 0},
             "total_malware_alerts": 0,
-            "repos_with_alerts": []
+            "repos_with_alerts": [],
+            "repos_without_secret_scanning": [],
+            "public_repos_without_dependabot_updates": []
         },
         "runner_telemetry": {
             "total_annotation_count": 0,
@@ -609,12 +616,42 @@ def scan_ecosystem():
 
         # Security posture aggregation
         sec = r.get("security", {})
+        is_priv = bool(r.get("is_private", False))
+        if is_priv:
+            summary_data["security_telemetry"]["private_repo_count"] += 1
+        else:
+            summary_data["security_telemetry"]["public_repo_count"] += 1
+
         if sec.get("secret_scanning") == "enabled":
             summary_data["security_telemetry"]["secret_scanning_enabled_count"] += 1
+            if not is_priv:
+                summary_data["security_telemetry"]["public_secret_scanning_enabled_count"] += 1
+        else:
+            summary_data["security_telemetry"]["repos_without_secret_scanning"].append({
+                "repo": r["full_name"],
+                "org": org,
+                "is_private": is_priv,
+                "html_url": r.get("html_url") or f"https://github.com/{r['full_name']}",
+                "secret_scanning": sec.get("secret_scanning", "disabled"),
+                "push_protection": sec.get("push_protection", "disabled"),
+                "dependabot_updates": sec.get("dependabot_updates", "disabled"),
+            })
+
         if sec.get("push_protection") == "enabled":
             summary_data["security_telemetry"]["push_protection_enabled_count"] += 1
+            if not is_priv:
+                summary_data["security_telemetry"]["public_push_protection_enabled_count"] += 1
+
         if sec.get("dependabot_updates") == "enabled":
             summary_data["security_telemetry"]["dependabot_updates_enabled_count"] += 1
+            if not is_priv:
+                summary_data["security_telemetry"]["public_dependabot_updates_enabled_count"] += 1
+        elif not is_priv:
+            summary_data["security_telemetry"]["public_repos_without_dependabot_updates"].append({
+                "repo": r["full_name"],
+                "org": org,
+                "html_url": r.get("html_url") or f"https://github.com/{r['full_name']}",
+            })
 
         # Alerts aggregation
         alerts = r.get("alerts", {})
@@ -670,6 +707,12 @@ def scan_ecosystem():
     # Sort repos with alerts by total alerts descending
     summary_data["security_telemetry"]["repos_with_alerts"].sort(
         key=lambda x: (-(x["dependabot_total"] + x["codeql_total"] + x["malware_total"]), x["repo"].lower())
+    )
+    summary_data["security_telemetry"]["repos_without_secret_scanning"].sort(
+        key=lambda x: (1 if x["is_private"] else 0, x["repo"].lower())
+    )
+    summary_data["security_telemetry"]["public_repos_without_dependabot_updates"].sort(
+        key=lambda x: x["repo"].lower()
     )
 
     # Process schedule health data
@@ -945,11 +988,15 @@ def generate_markdown(data) -> str:
     # --- SECTION: SECURITY POSTURE, DEPENDABOT & CODE QUALITY ---
     dep_bd = sec.get("dependabot_breakdown", {})
     code_bd = sec.get("codeql_breakdown", {})
+    pub_cnt = sec.get("public_repo_count", 0)
+    priv_cnt = sec.get("private_repo_count", 0)
+    pub_ss = sec.get("public_secret_scanning_enabled_count", sec.get("secret_scanning_enabled_count", 0))
+    pub_dep_upd = sec.get("public_dependabot_updates_enabled_count", sec.get("dependabot_updates_enabled_count", 0))
     lines.append(f"### 🛡️ 全域資安防護、Dependabot 與代碼品質觀測 (Security Posture & Code Quality)")
     lines.append("")
-    lines.append(f"- **秘密掃描防護 (Secret Scanning)**：`{sec.get('secret_scanning_enabled_count', 0)}` 個儲存庫啟用")
+    lines.append(f"- **秘密掃描防護 (Secret Scanning)**：`{pub_ss} / {pub_cnt}` Public 庫啟用（總計 `{sec.get('secret_scanning_enabled_count', 0)}` 庫；另 `{priv_cnt}` 個 Private 庫需 GHAS 付費授權）")
     lines.append(f"- **阻擋推送防護 (Push Protection)**：`{sec.get('push_protection_enabled_count', 0)}` 個儲存庫啟用")
-    lines.append(f"- **Dependabot 自動安全修正**：`{sec.get('dependabot_updates_enabled_count', 0)}` 個儲存庫啟用")
+    lines.append(f"- **Dependabot 自動安全修正**：`{pub_dep_upd} / {pub_cnt}` Public 庫啟用（總計 `{sec.get('dependabot_updates_enabled_count', 0)}` 庫）")
     lines.append(f"- **Dependabot 待修復警報**：`{sec.get('total_open_dependabot_alerts', 0)}` 處（🔴 {dep_bd.get('critical', 0)} 嚴重 · 🟠 {dep_bd.get('high', 0)} 高度 · 🟡 {dep_bd.get('medium', 0)} 中度 · 🔵 {dep_bd.get('low', 0)} 低度）")
     lines.append(f"- **CodeQL 代碼品質與安全漏洞**：`{sec.get('total_open_codeql_alerts', 0)}` 處（🔴 {code_bd.get('critical', 0)} 嚴重 · 🟠 {code_bd.get('high', 0)} 高度 · 🟡 {code_bd.get('medium', 0)} 中度 · 🔵 {code_bd.get('low', 0)} 低度）")
     lines.append(f"- **惡意代碼與外洩警報 (Malware / Leaks)**：`{sec.get('total_malware_alerts', 0)}` 處")

@@ -91,10 +91,70 @@ def generate_portal_html(data: dict, index_html_path: Path):
 
     sec_repos = sec.get("secret_scanning_enabled_count", 0)
     push_repos = sec.get("push_protection_enabled_count", 0)
+    dep_upd_repos = sec.get("dependabot_updates_enabled_count", 0)
     dep_alerts_total = sec.get("total_open_dependabot_alerts", 0)
     codeql_alerts_total = sec.get("total_open_codeql_alerts", 0)
     malware_alerts_total = sec.get("total_malware_alerts", 0)
     total_alerts = dep_alerts_total + codeql_alerts_total + malware_alerts_total
+
+    all_repo_list = [r for o in orgs.values() for r in o.get("repos", [])]
+    pub_total = sec.get("public_repo_count")
+    priv_total = sec.get("private_repo_count")
+    if pub_total is None or priv_total is None:
+        priv_total = sum(1 for r in all_repo_list if r.get("is_private"))
+        pub_total = len(all_repo_list) - priv_total
+
+    pub_sec_repos = sec.get("public_secret_scanning_enabled_count")
+    if pub_sec_repos is None:
+        pub_sec_repos = sum(
+            1 for r in all_repo_list
+            if not r.get("is_private") and r.get("security", {}).get("secret_scanning") == "enabled"
+        )
+
+    pub_dep_upd_repos = sec.get("public_dependabot_updates_enabled_count")
+    if pub_dep_upd_repos is None:
+        pub_dep_upd_repos = sum(
+            1 for r in all_repo_list
+            if not r.get("is_private") and r.get("security", {}).get("dependabot_updates") == "enabled"
+        )
+
+    repos_without_ss = sec.get("repos_without_secret_scanning")
+    if repos_without_ss is None:
+        repos_without_ss = sorted(
+            [
+                {
+                    "repo": r["full_name"],
+                    "org": r.get("org", ""),
+                    "is_private": bool(r.get("is_private", False)),
+                    "html_url": r.get("html_url") or f"https://github.com/{r['full_name']}",
+                    "secret_scanning": r.get("security", {}).get("secret_scanning", "disabled"),
+                    "push_protection": r.get("security", {}).get("push_protection", "disabled"),
+                    "dependabot_updates": r.get("security", {}).get("dependabot_updates", "disabled"),
+                }
+                for r in all_repo_list
+                if r.get("security", {}).get("secret_scanning") != "enabled"
+            ],
+            key=lambda x: (1 if x["is_private"] else 0, x["repo"].lower()),
+        )
+
+    pub_without_dep_upd = sec.get("public_repos_without_dependabot_updates")
+    if pub_without_dep_upd is None:
+        pub_without_dep_upd = sorted(
+            [
+                {
+                    "repo": r["full_name"],
+                    "org": r.get("org", ""),
+                    "html_url": r.get("html_url") or f"https://github.com/{r['full_name']}",
+                }
+                for r in all_repo_list
+                if not r.get("is_private") and r.get("security", {}).get("dependabot_updates") != "enabled"
+            ],
+            key=lambda x: x["repo"].lower(),
+        )
+
+    pub_missing_ss = [x for x in repos_without_ss if not x.get("is_private")]
+    priv_missing_ss = [x for x in repos_without_ss if x.get("is_private")]
+    pub_sec_gap_count = len({x["repo"] for x in pub_missing_ss} | {x["repo"] for x in pub_without_dep_upd})
 
     dep_bd = sec.get("dependabot_breakdown", {})
     code_bd = sec.get("codeql_breakdown", {})
@@ -460,6 +520,64 @@ def generate_portal_html(data: dict, index_html_path: Path):
                   <td style="text-align: center;">{mal_c} 處</td>
                   <td>{bd_badges}</td>
                   <td style="text-align: center;">{sec_link}</td>
+                </tr>
+"""
+
+    # Build Unenabled Security Posture Rows (Public gaps first, then Private GHAS-gated repos)
+    sec_unenabled_entries = []
+    seen_unenabled = set()
+    for x in pub_missing_ss:
+        seen_unenabled.add(x["repo"])
+        sec_unenabled_entries.append({
+            "repo": x["repo"],
+            "is_private": False,
+            "ss": x.get("secret_scanning", "disabled"),
+            "pp": x.get("push_protection", "disabled"),
+            "du": x.get("dependabot_updates", "disabled"),
+            "note": "Public 庫可直接於 GitHub Security 設定免費啟用",
+        })
+    for x in pub_without_dep_upd:
+        if x["repo"] in seen_unenabled:
+            continue
+        seen_unenabled.add(x["repo"])
+        sec_unenabled_entries.append({
+            "repo": x["repo"],
+            "is_private": False,
+            "ss": "enabled",
+            "pp": "enabled",
+            "du": "disabled",
+            "note": "Public 庫已開秘密掃描，尚可免費啟用 Dependabot 自動安全更新",
+        })
+    for x in priv_missing_ss:
+        sec_unenabled_entries.append({
+            "repo": x["repo"],
+            "is_private": True,
+            "ss": x.get("secret_scanning", "disabled"),
+            "pp": x.get("push_protection", "disabled"),
+            "du": x.get("dependabot_updates", "disabled"),
+            "note": "Private 庫需 GitHub Secret Protection / GHAS 付費授權",
+        })
+
+    sec_unenabled_rows = ""
+    for idx, item in enumerate(sec_unenabled_entries, 1):
+        vis_badge = (
+            '<span class="badge-sev" style="background:#f1f5f9; color:#475569; border-color:#cbd5e1;">🔒 Private</span>'
+            if item["is_private"]
+            else '<span class="badge-sev high">🌐 Public 遺漏</span>'
+        )
+        ss_lbl = "✅ 啟用" if item["ss"] == "enabled" else "⚪ 未啟用"
+        pp_lbl = "✅ 啟用" if item["pp"] == "enabled" else "⚪ 未啟用"
+        du_lbl = "✅ 啟用" if item["du"] == "enabled" else "⚪ 未啟用"
+        settings_link = f'<a href="https://github.com/{item["repo"]}/settings/security_analysis" target="_blank" rel="noopener noreferrer" class="btn-table-action">設定 ↗</a>'
+        sec_unenabled_rows += f"""                <tr>
+                  <td>{idx}</td>
+                  <td><a href="https://github.com/{item['repo']}" target="_blank" rel="noopener noreferrer" class="repo-inline-link"><strong>{item['repo']}</strong></a></td>
+                  <td style="text-align: center;">{vis_badge}</td>
+                  <td style="text-align: center;">{ss_lbl}</td>
+                  <td style="text-align: center;">{pp_lbl}</td>
+                  <td style="text-align: center;">{du_lbl}</td>
+                  <td style="font-size: 0.8rem; color: #475569;">{item['note']}</td>
+                  <td style="text-align: center;">{settings_link}</td>
                 </tr>
 """
 
@@ -1877,8 +1995,8 @@ def generate_portal_html(data: dict, index_html_path: Path):
           </div>
           <div class="kpi-body">
             <div class="kpi-label">資安防護與待處置警報</div>
-            <div class="kpi-value" style="color: {'#059669' if total_alerts == 0 else '#d97706'};">{sec_repos} <span class="kpi-unit">庫啟用</span></div>
-            <div class="kpi-sub">⚠️ <strong>{total_alerts}</strong> 處待修復 (0 惡意代碼)</div>
+            <div class="kpi-value" style="color: {'#059669' if total_alerts == 0 else '#d97706'};">{pub_sec_repos} <span class="kpi-unit">/ {pub_total} Public</span></div>
+            <div class="kpi-sub">另 {priv_total} Private · ⚠️ <strong>{total_alerts}</strong> 處待修復</div>
           </div>
         </div>
       </div>
@@ -2024,7 +2142,8 @@ def generate_portal_html(data: dict, index_html_path: Path):
           <h2 class="section-heading">🛡️ 全域資安防護、Dependabot 與代碼品質觀測 (Security & Quality Posture)</h2>
         </div>
         <div class="health-summary-pill-group">
-          <span class="health-pill pill-ok">🛡️ 防護啟用：<strong>{sec_repos}</strong> 庫</span>
+          <span class="health-pill {'pill-ok' if len(pub_missing_ss) == 0 else 'pill-warn'}">🛡️ 防護啟用：<strong>{pub_sec_repos} / {pub_total}</strong> Public（另 <strong>{priv_total}</strong> Private）</span>
+          <span class="health-pill {'pill-ok' if len(pub_without_dep_upd) == 0 else 'pill-warn'}">🤖 Dependabot 自動更新：<strong>{pub_dep_upd_repos} / {pub_total}</strong> Public</span>
           <span class="health-pill pill-warn">📦 Dependabot 警報：<strong>{dep_alerts_total}</strong> 處</span>
           <span class="health-pill pill-crit">🔍 CodeQL 漏洞：<strong>{codeql_alerts_total}</strong> 處</span>
           <span class="health-pill pill-ok">☣️ 惡意代碼：<strong>{malware_alerts_total}</strong> 處</span>
@@ -2058,6 +2177,31 @@ def generate_portal_html(data: dict, index_html_path: Path):
           </table>
         </div>
       </div>
+
+      <details class="table-card" style="margin-top: 18px;"{' open' if pub_sec_gap_count > 0 else ''}>
+        <summary class="table-card-head" style="cursor: pointer; list-style: none;">
+          <div class="table-card-title">📋 未啟用資安防護儲存庫明細（Public 遺漏 {pub_sec_gap_count} 庫 · Private {len(priv_missing_ss)} 庫）</div>
+          <span class="table-hint">點擊展開 / 收合完整清單（GitHub 免費方案僅對 Public 庫免費提供 Secret Scanning）</span>
+        </summary>
+        <div class="table-responsive">
+          <table class="telemetry-table" id="security-unenabled-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>組織 / 儲存庫</th>
+                <th style="text-align: center;">可見度</th>
+                <th style="text-align: center;">Secret Scanning</th>
+                <th style="text-align: center;">Push Protection</th>
+                <th style="text-align: center;">Dependabot 自動更新</th>
+                <th>說明</th>
+                <th style="text-align: center;">安全設定</th>
+              </tr>
+            </thead>
+            <tbody>
+{sec_unenabled_rows if sec_unenabled_rows else '<tr><td colspan="8" style="text-align:center; padding: 20px; color:#059669;">✅ 所有 Public 與 Private 儲存庫皆已啟用完整資安防護！</td></tr>'}            </tbody>
+          </table>
+        </div>
+      </details>
     </section>
 
     <!-- SECTION 5: 📁 組織工作流清單探索 (Organization Workflows Explorer) -->
