@@ -524,7 +524,16 @@ def scan_ecosystem():
         "runner_telemetry": {
             "total_annotation_count": 0,
             "affected_schedule_count": 0,
+            "affected_repo_count": 0,
+            "runner_env_annotation_count": 0,
+            "runner_env_schedule_count": 0,
+            "runner_env_repo_count": 0,
+            "workflow_runtime_annotation_count": 0,
+            "workflow_runtime_schedule_count": 0,
+            "workflow_runtime_repo_count": 0,
             "message_groups": [],
+            "runner_env_message_groups": [],
+            "workflow_runtime_message_groups": [],
             "affected_schedules": []
         },
         "orgs": {}
@@ -679,35 +688,97 @@ def scan_ecosystem():
     summary_data["scheduled_telemetry"]["warning_consecutive_1_to_3_count"] = len(summary_data["scheduled_telemetry"]["warning_alerts"])
     summary_data["scheduled_telemetry"]["healthy_count"] = len(summary_data["scheduled_telemetry"]["healthy_workflows"])
 
-    # Runner annotations telemetry (e.g. Node.js 20 deprecation warnings) collected
-    # from the latest run of each monitored scheduled workflow.
+    # Runner / Job annotations telemetry collected from the latest run of each
+    # monitored scheduled workflow, separated into:
+    #   - runner_env: GitHub Actions runner/action environment notices (Node.js deprecation,
+    #     runner image migration, setup-python/setup-uv/cache action config warnings)
+    #   - workflow_runtime: application/script runtime failures & business warnings
+    RUNNER_ENV_KEYWORDS = (
+        "node.js ",
+        "deprecation-of-node-",
+        "forced to run on node.js",
+        "ubuntu-latest label will migrate",
+        "runner-images/issues",
+        "the `python-version` input is not set",
+        "no file matched to [",
+        "set-output command is deprecated",
+        "save-state command is deprecated",
+        "actions_allow_use_unsecure_node_version",
+    )
+
+    def classify_annotation(msg: str) -> str:
+        low = (msg or "").lower()
+        return "runner_env" if any(k in low for k in RUNNER_ENV_KEYWORDS) else "workflow_runtime"
+
     message_groups = {}
+    affected_repos = set()
+    env_repos = set()
+    env_schedules = set()
+    runtime_repos = set()
+    runtime_schedules = set()
+
     for item in all_schedules:
         anns = item.get("annotations") or []
         if not anns:
             continue
+        sched_key = (item["repo"], item["file"])
+        affected_repos.add(item["repo"])
+        enriched_anns = []
+        for ann in anns:
+            msg = ann.get("message", "")
+            cat = classify_annotation(msg)
+            enriched = dict(ann, category=cat)
+            enriched_anns.append(enriched)
+
+            summary_data["runner_telemetry"]["total_annotation_count"] += 1
+            if cat == "runner_env":
+                summary_data["runner_telemetry"]["runner_env_annotation_count"] += 1
+                env_repos.add(item["repo"])
+                env_schedules.add(sched_key)
+            else:
+                summary_data["runner_telemetry"]["workflow_runtime_annotation_count"] += 1
+                runtime_repos.add(item["repo"])
+                runtime_schedules.add(sched_key)
+
+            group = message_groups.setdefault(
+                msg,
+                {"level": ann.get("level"), "category": cat, "message": msg, "count": 0, "repos": set()},
+            )
+            group["count"] += 1
+            group["repos"].add(item["repo"])
+
         summary_data["runner_telemetry"]["affected_schedules"].append({
             "repo": item["repo"],
             "workflow_name": item["workflow_name"],
             "file": item["file"],
             "latest_run_url": item.get("latest_run_url"),
-            "annotations": anns
+            "annotations": enriched_anns
         })
-        for ann in anns:
-            summary_data["runner_telemetry"]["total_annotation_count"] += 1
-            msg = ann.get("message", "")
-            group = message_groups.setdefault(msg, {"level": ann.get("level"), "message": msg, "count": 0, "repos": set()})
-            group["count"] += 1
-            group["repos"].add(item["repo"])
 
-    summary_data["runner_telemetry"]["affected_schedule_count"] = len(summary_data["runner_telemetry"]["affected_schedules"])
-    summary_data["runner_telemetry"]["message_groups"] = sorted(
+    all_groups_sorted = sorted(
         [
-            {"level": g["level"], "message": g["message"], "count": g["count"], "repos": sorted(g["repos"])}
+            {
+                "level": g["level"],
+                "category": g["category"],
+                "message": g["message"],
+                "count": g["count"],
+                "repos": sorted(g["repos"]),
+            }
             for g in message_groups.values()
         ],
-        key=lambda g: -g["count"]
+        key=lambda g: (-g["count"], g["message"]),
     )
+
+    rt = summary_data["runner_telemetry"]
+    rt["affected_schedule_count"] = len(rt["affected_schedules"])
+    rt["affected_repo_count"] = len(affected_repos)
+    rt["runner_env_schedule_count"] = len(env_schedules)
+    rt["runner_env_repo_count"] = len(env_repos)
+    rt["workflow_runtime_schedule_count"] = len(runtime_schedules)
+    rt["workflow_runtime_repo_count"] = len(runtime_repos)
+    rt["message_groups"] = all_groups_sorted
+    rt["runner_env_message_groups"] = [g for g in all_groups_sorted if g["category"] == "runner_env"]
+    rt["workflow_runtime_message_groups"] = [g for g in all_groups_sorted if g["category"] != "runner_env"]
 
     return summary_data
 
@@ -787,21 +858,48 @@ def generate_markdown(data) -> str:
         lines.append("> ✅ **目前全域常態排程工作流程運作狀態良好，無任何連續失敗管道。**")
         lines.append("")
 
-    # --- SECTION: RUNNER / ACTIONS ANNOTATIONS (e.g. Node.js 20 deprecation) ---
+    # --- SECTION: RUNNER / ACTIONS ANNOTATIONS (Split: Runner Env vs Workflow Runtime) ---
     rt = data.get("runner_telemetry", {})
-    lines.append(f"#### ⚙️ Runner 環境告警（如 Node.js 版本棄用通知）")
+    env_groups = rt.get("runner_env_message_groups")
+    runtime_groups = rt.get("workflow_runtime_message_groups")
+    if env_groups is None or runtime_groups is None:
+        env_groups = rt.get("message_groups", [])
+        runtime_groups = []
+
+    lines.append("#### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）")
     lines.append("")
-    lines.append(f"- **常態排程最新一次執行中偵測到的 Runner 告警**：`{rt.get('total_annotation_count', 0)}` 筆，影響 `{rt.get('affected_schedule_count', 0)}` 個排程工作流程")
+    lines.append(
+        f"- **Runner 環境告警**：`{rt.get('runner_env_annotation_count', len(env_groups))}` 筆，"
+        f"影響 `{rt.get('runner_env_repo_count', 0)}` 個儲存庫 / `{rt.get('runner_env_schedule_count', 0)}` 個排程工作流程"
+    )
     lines.append("")
-    if rt.get("message_groups"):
+    if env_groups:
         lines.append("| # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |")
         lines.append("|---|:---:|---|:---:|:---:|")
-        for idx, g in enumerate(rt["message_groups"], 1):
+        for idx, g in enumerate(env_groups, 1):
             level_icon = {"warning": "⚠️", "failure": "🔴", "notice": "ℹ️"}.get(g.get("level"), "ℹ️")
             lines.append(f"| {idx} | {level_icon} {g.get('level')} | {g.get('message')} | {g.get('count')} | {len(g.get('repos', []))} |")
         lines.append("")
     else:
         lines.append("> ✅ **常態排程最新一次執行中未偵測到任何 Runner 環境告警。**")
+        lines.append("")
+
+    lines.append("#### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）")
+    lines.append("")
+    lines.append(
+        f"- **腳本執行告警／失敗**：`{rt.get('workflow_runtime_annotation_count', 0)}` 筆，"
+        f"影響 `{rt.get('workflow_runtime_repo_count', 0)}` 個儲存庫 / `{rt.get('workflow_runtime_schedule_count', 0)}` 個排程工作流程"
+    )
+    lines.append("")
+    if runtime_groups:
+        lines.append("| # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |")
+        lines.append("|---|:---:|---|:---:|:---:|")
+        for idx, g in enumerate(runtime_groups, 1):
+            level_icon = {"warning": "⚠️", "failure": "🔴", "notice": "ℹ️"}.get(g.get("level"), "ℹ️")
+            lines.append(f"| {idx} | {level_icon} {g.get('level')} | {g.get('message')} | {g.get('count')} | {len(g.get('repos', []))} |")
+        lines.append("")
+    else:
+        lines.append("> ✅ **常態排程最新一次執行中未偵測到任何腳本執行期告警或失敗。**")
         lines.append("")
 
     lines.append("---")

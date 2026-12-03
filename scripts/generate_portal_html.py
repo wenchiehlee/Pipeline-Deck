@@ -1,6 +1,25 @@
+import html
 import json
 from pathlib import Path
 from datetime import datetime
+
+RUNNER_ENV_KEYWORDS = (
+    "node.js ",
+    "deprecation-of-node-",
+    "forced to run on node.js",
+    "ubuntu-latest label will migrate",
+    "runner-images/issues",
+    "the `python-version` input is not set",
+    "no file matched to [",
+    "set-output command is deprecated",
+    "save-state command is deprecated",
+    "actions_allow_use_unsecure_node_version",
+)
+
+
+def _classify_annotation_message(msg: str) -> str:
+    low = (msg or "").lower()
+    return "runner_env" if any(k in low for k in RUNNER_ENV_KEYWORDS) else "workflow_runtime"
 
 ORG_AVATARS = {
     "ZhongZheng782": "🏛️",
@@ -80,8 +99,35 @@ def generate_portal_html(data: dict, index_html_path: Path):
     dep_bd = sec.get("dependabot_breakdown", {})
     code_bd = sec.get("codeql_breakdown", {})
 
-    runner_annotation_count = rt.get("total_annotation_count", 0)
-    runner_affected_count = rt.get("affected_schedule_count", 0)
+    all_runner_groups = rt.get("message_groups", [])
+    runner_env_groups = rt.get("runner_env_message_groups")
+    workflow_runtime_groups = rt.get("workflow_runtime_message_groups")
+    if runner_env_groups is None or workflow_runtime_groups is None:
+        runner_env_groups = [
+            g for g in all_runner_groups
+            if (g.get("category") or _classify_annotation_message(g.get("message", ""))) == "runner_env"
+        ]
+        workflow_runtime_groups = [
+            g for g in all_runner_groups
+            if (g.get("category") or _classify_annotation_message(g.get("message", ""))) != "runner_env"
+        ]
+
+    runner_env_count = rt.get("runner_env_annotation_count", sum(g.get("count", 0) for g in runner_env_groups))
+    runner_env_repo_count = rt.get(
+        "runner_env_repo_count",
+        len({r for g in runner_env_groups for r in g.get("repos", [])}),
+    )
+    runner_env_sched_count = rt.get("runner_env_schedule_count", runner_env_repo_count)
+
+    workflow_runtime_count = rt.get(
+        "workflow_runtime_annotation_count",
+        sum(g.get("count", 0) for g in workflow_runtime_groups),
+    )
+    workflow_runtime_repo_count = rt.get(
+        "workflow_runtime_repo_count",
+        len({r for g in workflow_runtime_groups for r in g.get("repos", [])}),
+    )
+    workflow_runtime_sched_count = rt.get("workflow_runtime_schedule_count", workflow_runtime_repo_count)
 
     ns_quartet = f"{data['total_workflows']} / {data['total_repos_with_actions']} / {crit_count} / {warn_count}"
 
@@ -226,33 +272,39 @@ def generate_portal_html(data: dict, index_html_path: Path):
       </div>
 """
 
-    # Build Runner Annotation Rows (e.g. Node.js 20 deprecation warnings)
-    runner_section_html = ""
-    runner_groups = rt.get("message_groups", [])
-    if runner_groups:
-        runner_rows = ""
-        level_icon_map = {"warning": "⚠️", "failure": "🔴", "notice": "ℹ️"}
-        for idx, g in enumerate(runner_groups, 1):
+    # Build Runner & Workflow Runtime Annotation Tables (split by category)
+    level_icon_map = {"warning": "⚠️", "failure": "🔴", "notice": "ℹ️"}
+
+    def _build_annotation_rows(groups):
+        rows = ""
+        for idx, g in enumerate(groups, 1):
             level = g.get("level") or "notice"
             icon = level_icon_map.get(level, "ℹ️")
             repos_list = g.get("repos", [])
             repos_html = ", ".join(
-                f'<a href="https://github.com/{r}" target="_blank" rel="noopener noreferrer" class="repo-inline-link">{r}</a>' for r in repos_list
+                f'<a href="https://github.com/{r}" target="_blank" rel="noopener noreferrer" class="repo-inline-link">{r}</a>'
+                for r in repos_list
             )
-            runner_rows += f"""                <tr>
+            msg_escaped = html.escape(g.get("message", ""))
+            rows += f"""                <tr>
                   <td>{idx}</td>
                   <td style="text-align: center;">{icon} {level}</td>
-                  <td>{g.get('message', '')}</td>
+                  <td>{msg_escaped}</td>
                   <td style="text-align: center;">{g.get('count', 0)}</td>
                   <td>{repos_html}</td>
                 </tr>
 """
-        runner_section_html = f"""      <!-- RUNNER ANNOTATIONS TABLE -->
+        return rows
+
+    runner_section_parts = []
+    if runner_env_groups:
+        env_rows = _build_annotation_rows(runner_env_groups)
+        runner_section_parts.append(f"""      <!-- RUNNER ENVIRONMENT ANNOTATIONS TABLE -->
       <div id="runner-annotations-container">
         <div class="table-card">
           <div class="table-card-head warning-head">
-            <div class="table-card-title">⚙️ Runner 環境告警（如 Node.js 版本棄用通知）</div>
-            <span class="table-hint">擷取自常態排程最新一次執行的 Job Annotations</span>
+            <div class="table-card-title">⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）</div>
+            <span class="table-hint">{runner_env_count} 筆 · {runner_env_repo_count} 庫 / {runner_env_sched_count} 排程</span>
           </div>
           <div class="table-responsive">
             <table class="telemetry-table">
@@ -266,18 +318,45 @@ def generate_portal_html(data: dict, index_html_path: Path):
                 </tr>
               </thead>
               <tbody>
-{runner_rows}              </tbody>
+{env_rows}              </tbody>
             </table>
           </div>
         </div>
-      </div>
-"""
+      </div>""")
     else:
-        runner_section_html = """      <!-- NO RUNNER ANNOTATIONS BANNER -->
-      <div style="background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 8px; padding: 12px 18px; margin-bottom: 1.5rem; color: #065f46; font-size: 0.95rem; font-weight: 500; display: flex; align-items: center; gap: 8px;">
-        <span>✅</span> <strong>常態排程最新一次執行未偵測到任何 Runner 環境告警（如 Node.js 版本棄用）。</strong>
-      </div>
-"""
+        runner_section_parts.append("""      <!-- NO RUNNER ENV ANNOTATIONS BANNER -->
+      <div id="runner-annotations-container" style="background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 8px; padding: 12px 18px; margin-bottom: 1.5rem; color: #065f46; font-size: 0.95rem; font-weight: 500; display: flex; align-items: center; gap: 8px;">
+        <span>✅</span> <strong>常態排程最新一次執行未偵測到任何 Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）。</strong>
+      </div>""")
+
+    if workflow_runtime_groups:
+        runtime_rows = _build_annotation_rows(workflow_runtime_groups)
+        runner_section_parts.append(f"""      <!-- WORKFLOW RUNTIME ANNOTATIONS TABLE -->
+      <div id="workflow-runtime-annotations-container">
+        <div class="table-card">
+          <div class="table-card-head">
+            <div class="table-card-title">📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）</div>
+            <span class="table-hint">{workflow_runtime_count} 筆 · {workflow_runtime_repo_count} 庫 / {workflow_runtime_sched_count} 排程</span>
+          </div>
+          <div class="table-responsive">
+            <table class="telemetry-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th style="text-align: center;">等級</th>
+                  <th>訊息內容</th>
+                  <th style="text-align: center;">出現次數</th>
+                  <th>受影響儲存庫</th>
+                </tr>
+              </thead>
+              <tbody>
+{runtime_rows}              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>""")
+
+    runner_section_html = "\n".join(runner_section_parts) + "\n"
 
     # Build Healthy Schedules Rows
     healthy_rows = ""
@@ -1853,7 +1932,8 @@ def generate_portal_html(data: dict, index_html_path: Path):
           <span class="health-pill pill-crit" style="color: {'#059669' if crit_count == 0 else '#dc2626'}; background: {'#ecfdf5' if crit_count == 0 else '#fef2f2'}; border-color: {'#a7f3d0' if crit_count == 0 else '#fecaca'};">🚨 嚴重警報（≥4次）：<strong>{crit_count}</strong></span>
           <span class="health-pill pill-warn">⚠️ 異常警告（1~3次）：<strong>{warn_count}</strong></span>
           <span class="health-pill pill-ok">🟢 正常運行：<strong>{healthy_count}</strong></span>
-          <span class="health-pill pill-warn">⚙️ Runner 環境告警：<strong>{runner_annotation_count}</strong>（{runner_affected_count} 庫）</span>
+          <span class="health-pill {'pill-ok' if runner_env_count == 0 else 'pill-warn'}">⚙️ Runner 環境告警：<strong>{runner_env_count}</strong>（{runner_env_repo_count} 庫 / {runner_env_sched_count} 排程）</span>
+          <span class="health-pill {'pill-ok' if workflow_runtime_count == 0 else 'pill-warn'}">📋 腳本執行告警：<strong>{workflow_runtime_count}</strong>（{workflow_runtime_repo_count} 庫 / {workflow_runtime_sched_count} 排程）</span>
         </div>
       </div>
       <p class="section-desc">
