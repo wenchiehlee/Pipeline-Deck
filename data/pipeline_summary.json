@@ -1,14 +1,121 @@
 {
-  "generated_at": "2026-12-03T14:46:40.637869+00:00",
-  "total_repos": 109,
-  "total_repos_with_actions": 78,
-  "total_workflows": 241,
+  "generated_at": "2026-12-03T15:26:47.164638+00:00",
+  "total_repos": 116,
+  "total_repos_with_actions": 84,
+  "total_workflows": 254,
   "scheduled_telemetry": {
-    "total_monitored_schedules": 66,
-    "critical_consecutive_4_count": 0,
+    "total_monitored_schedules": 74,
+    "critical_consecutive_4_count": 5,
     "warning_consecutive_1_to_3_count": 2,
-    "healthy_count": 64,
-    "critical_alerts": [],
+    "healthy_count": 67,
+    "critical_alerts": [
+      {
+        "repo": "wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis",
+        "workflow_name": "Taiwan Stock Market Price Ratio Analysis (v1.0.20)",
+        "file": "Actions.yaml",
+        "path": ".github/workflows/Actions.yaml",
+        "consecutive_failures": 74,
+        "recent_4_icons": "❌❌❌❌",
+        "latest_conclusion": "failure",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-03T08:45:59Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis/actions/runs/47069507745",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.\nThe list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json",
+            "job_name": "DataAnalyzing"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/TAIEX.TW",
+        "workflow_name": "Update README Status",
+        "file": "update-readme.yml",
+        "path": ".github/workflows/update-readme.yml",
+        "consecutive_failures": 70,
+        "recent_4_icons": "❌❌❌❌",
+        "latest_conclusion": "failure",
+        "latest_event": "push",
+        "latest_run_at": "2026-12-03T10:21:45Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47085274502",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 2.",
+            "job_name": "update"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 2.",
+            "job_name": "update"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/TW-institutional-research",
+        "workflow_name": "Daily Watchlists",
+        "file": "daily-watchlists.yml",
+        "path": ".github/workflows/daily-watchlists.yml",
+        "consecutive_failures": 47,
+        "recent_4_icons": "❌❌❌❌",
+        "latest_conclusion": "failure",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-02T16:54:40Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/46929758198",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Not Found - https://docs.github.com/rest/repos/repos#get-a-repository",
+            "job_name": "update-watchlists"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/TAIEX.TW",
+        "workflow_name": "Daily Data Gap Scan",
+        "file": "daily-gap-scan.yml",
+        "path": ".github/workflows/daily-gap-scan.yml",
+        "consecutive_failures": 22,
+        "recent_4_icons": "❌❌❌❌",
+        "latest_conclusion": "failure",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-03T00:04:54Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47000253497",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 2.",
+            "job_name": "scan"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude",
+        "workflow_name": "Model Training for GitHub Actions",
+        "file": "Actions.yaml",
+        "path": ".github/workflows/Actions.yaml",
+        "consecutive_failures": 19,
+        "recent_4_icons": "❌❌❌❌",
+        "latest_conclusion": "failure",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-03T08:52:11Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude/actions/runs/47070473144",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.\nThe list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json",
+            "job_name": "ModelTraining"
+          }
+        ]
+      }
+    ],
     "warning_alerts": [
       {
         "repo": "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
@@ -605,6 +712,26 @@
         "annotations": []
       },
       {
+        "repo": "wenchiehlee-money/ChatGPT",
+        "workflow_name": "Update ChatGPT content manifest",
+        "file": "update-content-manifest.yml",
+        "path": ".github/workflows/update-content-manifest.yml",
+        "consecutive_failures": 0,
+        "recent_4_icons": "✅✅✅✅",
+        "latest_conclusion": "success",
+        "latest_event": "push",
+        "latest_run_at": "2026-12-03T01:38:48Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/ChatGPT/actions/runs/47013281838",
+        "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "manifest"
+          }
+        ]
+      },
+      {
         "repo": "wenchiehlee-money/Facebook.Fetch",
         "workflow_name": "Daily Facebook Fetch",
         "file": "daily_fetch.yml",
@@ -699,6 +826,46 @@
             "title": "",
             "message": "Process completed with exit code 1.",
             "job_name": "update"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/TW-institutional-investment-theses",
+        "workflow_name": "Daily LLM Triage",
+        "file": "daily-llm-triage.yml",
+        "path": ".github/workflows/daily-llm-triage.yml",
+        "consecutive_failures": 0,
+        "recent_4_icons": "✅✅❌❌",
+        "latest_conclusion": "success",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-03T00:51:05Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/actions/runs/47006660485",
+        "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "triage"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/TW-institutional-research",
+        "workflow_name": "Daily LLM Triage",
+        "file": "daily-llm-triage.yml",
+        "path": ".github/workflows/daily-llm-triage.yml",
+        "consecutive_failures": 0,
+        "recent_4_icons": "✅✅❌❌",
+        "latest_conclusion": "success",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-03T00:10:56Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/47001117542",
+        "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "triage"
           }
         ]
       },
@@ -821,8 +988,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "push",
-        "latest_run_at": "2026-12-03T14:00:16Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47121751438",
+        "latest_run_at": "2026-12-03T14:46:33Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47130566116",
         "annotations": []
       },
       {
@@ -1181,19 +1348,19 @@
   },
   "security_telemetry": {
     "public_repo_count": 79,
-    "private_repo_count": 30,
+    "private_repo_count": 37,
     "secret_scanning_enabled_count": 79,
     "push_protection_enabled_count": 79,
-    "dependabot_updates_enabled_count": 109,
+    "dependabot_updates_enabled_count": 116,
     "public_secret_scanning_enabled_count": 79,
     "public_push_protection_enabled_count": 79,
     "public_dependabot_updates_enabled_count": 79,
-    "total_open_dependabot_alerts": 391,
+    "total_open_dependabot_alerts": 513,
     "dependabot_breakdown": {
-      "critical": 32,
-      "high": 194,
-      "medium": 144,
-      "low": 21
+      "critical": 46,
+      "high": 264,
+      "medium": 181,
+      "low": 22
     },
     "total_open_codeql_alerts": 0,
     "codeql_breakdown": {
@@ -3230,6 +3397,908 @@
         "malware_items": []
       },
       {
+        "repo": "wenchiehlee-money/TW-institutional-research",
+        "org": "wenchiehlee-money",
+        "is_private": true,
+        "dependabot_total": 70,
+        "dependabot_breakdown": {
+          "critical": 7,
+          "high": 40,
+          "medium": 22,
+          "low": 1
+        },
+        "dependabot_items": [
+          {
+            "number": 70,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/70"
+          },
+          {
+            "number": 69,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/69"
+          },
+          {
+            "number": 68,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": " Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/68"
+          },
+          {
+            "number": 67,
+            "package": "pypdf",
+            "severity": "high",
+            "summary": "pypdf has possible infinite loop when hitting EOF in standard xref table during trailer search",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/67"
+          },
+          {
+            "number": 66,
+            "package": "pypdf",
+            "severity": "high",
+            "summary": "pypdf has possible large memory usage when parsing page tree",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/66"
+          },
+          {
+            "number": 65,
+            "package": "pypdf",
+            "severity": "high",
+            "summary": "pypdf has possible infinite loop when cloning dictionaries",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/65"
+          },
+          {
+            "number": 64,
+            "package": "pypdf",
+            "severity": "high",
+            "summary": "pypdf has possible long runtimes when retrieving page labels",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/64"
+          },
+          {
+            "number": 63,
+            "package": "pypdf",
+            "severity": "high",
+            "summary": "pypdf has possible large memory usage for exceptions in strict mode",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/63"
+          },
+          {
+            "number": 62,
+            "package": "pypdf",
+            "severity": "high",
+            "summary": "pypdf has possible long runtimes/large memory usage for encrypted PDF files",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/62"
+          },
+          {
+            "number": 61,
+            "package": "pypdf",
+            "severity": "high",
+            "summary": "pypdf has possible large memory usage when parsing cross-reference streams",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/61"
+          },
+          {
+            "number": 60,
+            "package": "pyasn1",
+            "severity": "high",
+            "summary": "pyasn1 has quadratic CPU consumption in constructed BIT STRING decoding",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/60"
+          },
+          {
+            "number": 59,
+            "package": "pyasn1",
+            "severity": "high",
+            "summary": "pyasn1 has quadratic-complexity denial of service in binary REAL decoding",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/59"
+          },
+          {
+            "number": 58,
+            "package": "pyasn1",
+            "severity": "high",
+            "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/58"
+          },
+          {
+            "number": 57,
+            "package": "pyasn1",
+            "severity": "high",
+            "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/57"
+          },
+          {
+            "number": 56,
+            "package": "certifi",
+            "severity": "critical",
+            "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/56"
+          },
+          {
+            "number": 55,
+            "package": "pillow",
+            "severity": "critical",
+            "summary": "Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/55"
+          },
+          {
+            "number": 54,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: Arrow export leaks stale heap memory when PILLOW_ALIGNMENT > 1",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/54"
+          },
+          {
+            "number": 53,
+            "package": "pypdf",
+            "severity": "high",
+            "summary": "pypdf: Possible long runtimes for repeated references to the same missing object",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/53"
+          },
+          {
+            "number": 52,
+            "package": "pypdf",
+            "severity": "high",
+            "summary": "pypdf: Possible long runtimes for repeated malformed cross-reference entries (Follow-up)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/52"
+          },
+          {
+            "number": 51,
+            "package": "pypdf",
+            "severity": "high",
+            "summary": "pypdf: Possible long runtimes for large xref table header limits",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/51"
+          },
+          {
+            "number": 50,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load()",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/50"
+          },
+          {
+            "number": 49,
+            "package": "pypdf",
+            "severity": "medium",
+            "summary": "pypdf: Possible long runtimes/large memory usage when retrieving form fields",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/49"
+          },
+          {
+            "number": 48,
+            "package": "pypdf",
+            "severity": "medium",
+            "summary": "pypdf: Possible large memory usage when parsing arrays and dictionaries",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/48"
+          },
+          {
+            "number": 47,
+            "package": "pypdf",
+            "severity": "medium",
+            "summary": "pypdf: Possible large memory usage when parsing content streams",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/47"
+          },
+          {
+            "number": 46,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Heap buffer overflow writing JPEG comment after ICC profile fills buffer",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/46"
+          },
+          {
+            "number": 45,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/45"
+          },
+          {
+            "number": 44,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: PNG eXIf chunk makes EXIF parsing run in quadratic time",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/44"
+          },
+          {
+            "number": 43,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: TarIO negative size field causes infinite CPU-spin loop",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/43"
+          },
+          {
+            "number": 42,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/42"
+          },
+          {
+            "number": 41,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/41"
+          },
+          {
+            "number": 40,
+            "package": "Pillow",
+            "severity": "critical",
+            "summary": "Pillow multi-frame loaders can reuse stale native image storage after mode transitions",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/40"
+          },
+          {
+            "number": 39,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/39"
+          },
+          {
+            "number": 38,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/38"
+          },
+          {
+            "number": 37,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/37"
+          },
+          {
+            "number": 36,
+            "package": "Pillow",
+            "severity": "critical",
+            "summary": "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/36"
+          },
+          {
+            "number": 35,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow: Heap use-after-free when encoding TIFF to an in-memory buffer",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/35"
+          },
+          {
+            "number": 34,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/34"
+          },
+          {
+            "number": 33,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: APNG background disposal allocates full canvas before decompression bomb check",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/33"
+          },
+          {
+            "number": 32,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: MSP RLE decoder expands a tiny file into unbounded memory",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/32"
+          },
+          {
+            "number": 31,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/31"
+          },
+          {
+            "number": 30,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/30"
+          },
+          {
+            "number": 29,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/29"
+          },
+          {
+            "number": 28,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: Image.quantize() with empty palette leaks uninitialized stack memory",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/28"
+          },
+          {
+            "number": 27,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/27"
+          },
+          {
+            "number": 26,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Infinite loop in MIC n_frames when the embedded TIFF",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/26"
+          },
+          {
+            "number": 25,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow: Quadratic GIF comment copying during save",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/25"
+          },
+          {
+            "number": 24,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/24"
+          },
+          {
+            "number": 23,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: NULL pointer dereference in Image.merge via an unvalidated band 0",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/23"
+          },
+          {
+            "number": 22,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: Invalid free in FreeType glyph rendering when a stroker is active",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/22"
+          },
+          {
+            "number": 21,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/21"
+          },
+          {
+            "number": 20,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/20"
+          },
+          {
+            "number": 19,
+            "package": "Pillow",
+            "severity": "critical",
+            "summary": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/19"
+          },
+          {
+            "number": 18,
+            "package": "pypdf",
+            "severity": "low",
+            "summary": "pypdf: Unvalidated JPEG image data loading",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/18"
+          },
+          {
+            "number": 17,
+            "package": "pypdf",
+            "severity": "medium",
+            "summary": "pypdf: Possible infinite loop in PdfWriter.find_outline_item",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/17"
+          },
+          {
+            "number": 16,
+            "package": "pypdf",
+            "severity": "medium",
+            "summary": "pypdf: Possible infinite loop when removing tree items",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/16"
+          },
+          {
+            "number": 15,
+            "package": "pypdf",
+            "severity": "medium",
+            "summary": "pypdf: Possible infinite loop when hitting EOF in standard xref table",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/15"
+          },
+          {
+            "number": 14,
+            "package": "pypdf",
+            "severity": "medium",
+            "summary": "pypdf: Possible large memory usage for streams with multiple filters",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/14"
+          },
+          {
+            "number": 13,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/13"
+          },
+          {
+            "number": 12,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/12"
+          },
+          {
+            "number": 11,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/11"
+          },
+          {
+            "number": 10,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/10"
+          },
+          {
+            "number": 9,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/9"
+          },
+          {
+            "number": 8,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/8"
+          },
+          {
+            "number": 7,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c:1290)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/7"
+          },
+          {
+            "number": 6,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/6"
+          },
+          {
+            "number": 5,
+            "package": "Pillow",
+            "severity": "critical",
+            "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/5"
+          },
+          {
+            "number": 4,
+            "package": "urllib3",
+            "severity": "medium",
+            "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/4"
+          },
+          {
+            "number": 3,
+            "package": "urllib3",
+            "severity": "high",
+            "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/3"
+          },
+          {
+            "number": 2,
+            "package": "urllib3",
+            "severity": "high",
+            "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/2"
+          },
+          {
+            "number": 1,
+            "package": "llm",
+            "severity": "critical",
+            "summary": "llm CLI tool contains a code injection vulnerability via `--functions` command-line argument",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/1"
+          }
+        ],
+        "codeql_total": 0,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "codeql_items": [],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/TW-institutional-investment-theses",
+        "org": "wenchiehlee-money",
+        "is_private": true,
+        "dependabot_total": 52,
+        "dependabot_breakdown": {
+          "critical": 7,
+          "high": 30,
+          "medium": 15,
+          "low": 0
+        },
+        "dependabot_items": [
+          {
+            "number": 52,
+            "package": "soupsieve",
+            "severity": "high",
+            "summary": "Soup Sieve: Exponential ReDoS in selector compilation via \\9-run in CSS_ESCAPES/IDENTIFIER",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/52"
+          },
+          {
+            "number": 51,
+            "package": "soupsieve",
+            "severity": "medium",
+            "summary": "Soup Sieve: Uncontrolled recursion in CSS parser lets nested pseudo-class selectors exhaust the Python call stack",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/51"
+          },
+          {
+            "number": 50,
+            "package": "soupsieve",
+            "severity": "high",
+            "summary": "Soup Sieve: Polynomial-time denial of service in the descendant combinator",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/50"
+          },
+          {
+            "number": 49,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/49"
+          },
+          {
+            "number": 48,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/48"
+          },
+          {
+            "number": 47,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": " Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/47"
+          },
+          {
+            "number": 46,
+            "package": "pyasn1",
+            "severity": "high",
+            "summary": "pyasn1 has quadratic CPU consumption in constructed BIT STRING decoding",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/46"
+          },
+          {
+            "number": 45,
+            "package": "pyasn1",
+            "severity": "high",
+            "summary": "pyasn1 has quadratic-complexity denial of service in binary REAL decoding",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/45"
+          },
+          {
+            "number": 44,
+            "package": "pyasn1",
+            "severity": "high",
+            "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/44"
+          },
+          {
+            "number": 43,
+            "package": "pyasn1",
+            "severity": "high",
+            "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/43"
+          },
+          {
+            "number": 42,
+            "package": "certifi",
+            "severity": "critical",
+            "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/42"
+          },
+          {
+            "number": 41,
+            "package": "pillow",
+            "severity": "critical",
+            "summary": "Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/41"
+          },
+          {
+            "number": 40,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: Arrow export leaks stale heap memory when PILLOW_ALIGNMENT > 1",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/40"
+          },
+          {
+            "number": 39,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load()",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/39"
+          },
+          {
+            "number": 38,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Heap buffer overflow writing JPEG comment after ICC profile fills buffer",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/38"
+          },
+          {
+            "number": 37,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/37"
+          },
+          {
+            "number": 36,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: PNG eXIf chunk makes EXIF parsing run in quadratic time",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/36"
+          },
+          {
+            "number": 35,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: TarIO negative size field causes infinite CPU-spin loop",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/35"
+          },
+          {
+            "number": 34,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/34"
+          },
+          {
+            "number": 33,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/33"
+          },
+          {
+            "number": 32,
+            "package": "Pillow",
+            "severity": "critical",
+            "summary": "Pillow multi-frame loaders can reuse stale native image storage after mode transitions",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/32"
+          },
+          {
+            "number": 31,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/31"
+          },
+          {
+            "number": 30,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/30"
+          },
+          {
+            "number": 29,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/29"
+          },
+          {
+            "number": 28,
+            "package": "Pillow",
+            "severity": "critical",
+            "summary": "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/28"
+          },
+          {
+            "number": 27,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow: Heap use-after-free when encoding TIFF to an in-memory buffer",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/27"
+          },
+          {
+            "number": 26,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/26"
+          },
+          {
+            "number": 25,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: APNG background disposal allocates full canvas before decompression bomb check",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/25"
+          },
+          {
+            "number": 24,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: MSP RLE decoder expands a tiny file into unbounded memory",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/24"
+          },
+          {
+            "number": 23,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/23"
+          },
+          {
+            "number": 22,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/22"
+          },
+          {
+            "number": 21,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/21"
+          },
+          {
+            "number": 20,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: Image.quantize() with empty palette leaks uninitialized stack memory",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/20"
+          },
+          {
+            "number": 19,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/19"
+          },
+          {
+            "number": 18,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Infinite loop in MIC n_frames when the embedded TIFF",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/18"
+          },
+          {
+            "number": 17,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow: Quadratic GIF comment copying during save",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/17"
+          },
+          {
+            "number": 16,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/16"
+          },
+          {
+            "number": 15,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: NULL pointer dereference in Image.merge via an unvalidated band 0",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/15"
+          },
+          {
+            "number": 14,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: Invalid free in FreeType glyph rendering when a stroker is active",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/14"
+          },
+          {
+            "number": 13,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/13"
+          },
+          {
+            "number": 12,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/12"
+          },
+          {
+            "number": 11,
+            "package": "Pillow",
+            "severity": "critical",
+            "summary": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/11"
+          },
+          {
+            "number": 10,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/10"
+          },
+          {
+            "number": 9,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/9"
+          },
+          {
+            "number": 8,
+            "package": "Pillow",
+            "severity": "medium",
+            "summary": "Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/8"
+          },
+          {
+            "number": 7,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/7"
+          },
+          {
+            "number": 6,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/6"
+          },
+          {
+            "number": 5,
+            "package": "pillow",
+            "severity": "high",
+            "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/5"
+          },
+          {
+            "number": 4,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c:1290)",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/4"
+          },
+          {
+            "number": 3,
+            "package": "Pillow",
+            "severity": "high",
+            "summary": "Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/3"
+          },
+          {
+            "number": 2,
+            "package": "Pillow",
+            "severity": "critical",
+            "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/2"
+          },
+          {
+            "number": 1,
+            "package": "llm",
+            "severity": "critical",
+            "summary": "llm CLI tool contains a code injection vulnerability via `--functions` command-line argument",
+            "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/1"
+          }
+        ],
+        "codeql_total": 0,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "codeql_items": [],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
         "repo": "wenchiehlee/actions-readme-feed",
         "org": "wenchiehlee",
         "is_private": false,
@@ -4208,6 +5277,76 @@
     ],
     "repos_without_secret_scanning": [
       {
+        "repo": "wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis",
+        "org": "wenchiehlee-investment",
+        "is_private": true,
+        "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis",
+        "secret_scanning": "disabled",
+        "push_protection": "disabled",
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee-investment",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:36:54.177390+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
+      },
+      {
+        "repo": "wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude",
+        "org": "wenchiehlee-investment",
+        "is_private": true,
+        "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude",
+        "secret_scanning": "disabled",
+        "push_protection": "disabled",
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee-investment",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:36:59.732061+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
+      },
+      {
         "repo": "wenchiehlee-money/biztrends.TW",
         "org": "wenchiehlee-money",
         "is_private": true,
@@ -4232,6 +5371,181 @@
             "high": 0,
             "medium": 0,
             "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
+      },
+      {
+        "repo": "wenchiehlee-money/ChatGPT",
+        "org": "wenchiehlee-money",
+        "is_private": true,
+        "html_url": "https://github.com/wenchiehlee-money/ChatGPT",
+        "secret_scanning": "disabled",
+        "push_protection": "disabled",
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee-money",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:38:10.224345+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
+      },
+      {
+        "repo": "wenchiehlee-money/Miz.Fetch",
+        "org": "wenchiehlee-money",
+        "is_private": true,
+        "html_url": "https://github.com/wenchiehlee-money/Miz.Fetch",
+        "secret_scanning": "disabled",
+        "push_protection": "disabled",
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee-money",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:38:15.265983+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
+      },
+      {
+        "repo": "wenchiehlee-money/TAIEX.TW",
+        "org": "wenchiehlee-money",
+        "is_private": true,
+        "html_url": "https://github.com/wenchiehlee-money/TAIEX.TW",
+        "secret_scanning": "disabled",
+        "push_protection": "disabled",
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee-money",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:08.501621+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
+      },
+      {
+        "repo": "wenchiehlee-money/TW-institutional-investment-theses",
+        "org": "wenchiehlee-money",
+        "is_private": true,
+        "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses",
+        "secret_scanning": "disabled",
+        "push_protection": "disabled",
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee-money",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:41:14.409432+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 52,
+            "critical": 7,
+            "high": 30,
+            "medium": 15,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
+      },
+      {
+        "repo": "wenchiehlee-money/TW-institutional-research",
+        "org": "wenchiehlee-money",
+        "is_private": true,
+        "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research",
+        "secret_scanning": "disabled",
+        "push_protection": "disabled",
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee-money",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:41:18.798896+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 70,
+            "critical": 7,
+            "high": 40,
+            "medium": 22,
+            "low": 1
           },
           "trivy_misconfig": {
             "total": 0,
@@ -6242,15 +7556,15 @@
     }
   },
   "runner_telemetry": {
-    "total_annotation_count": 17,
-    "affected_schedule_count": 9,
-    "affected_repo_count": 8,
-    "runner_env_annotation_count": 0,
-    "runner_env_schedule_count": 0,
-    "runner_env_repo_count": 0,
-    "workflow_runtime_annotation_count": 17,
-    "workflow_runtime_schedule_count": 9,
-    "workflow_runtime_repo_count": 8,
+    "total_annotation_count": 26,
+    "affected_schedule_count": 17,
+    "affected_repo_count": 14,
+    "runner_env_annotation_count": 3,
+    "runner_env_schedule_count": 3,
+    "runner_env_repo_count": 3,
+    "workflow_runtime_annotation_count": 23,
+    "workflow_runtime_schedule_count": 14,
+    "workflow_runtime_repo_count": 12,
     "message_groups": [
       {
         "level": "failure",
@@ -6263,6 +7577,35 @@
           "wenchiehlee-money/My-TW-Coverage",
           "wenchiehlee-money/biztrends.TW",
           "wenchiehlee/Python-Actions.FinMind"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "Process completed with exit code 2.",
+        "count": 3,
+        "repos": [
+          "wenchiehlee-money/TAIEX.TW"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "count": 2,
+        "repos": [
+          "wenchiehlee-money/TW-institutional-investment-theses",
+          "wenchiehlee-money/TW-institutional-research"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.\nThe list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json",
+        "count": 2,
+        "repos": [
+          "wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis",
+          "wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude"
         ]
       },
       {
@@ -6308,6 +7651,24 @@
         "count": 1,
         "repos": [
           "ZhongZheng782/Yahoo.Finance"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/ChatGPT"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "Not Found - https://docs.github.com/rest/repos/repos#get-a-repository",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/TW-institutional-research"
         ]
       },
       {
@@ -6365,7 +7726,27 @@
         ]
       }
     ],
-    "runner_env_message_groups": [],
+    "runner_env_message_groups": [
+      {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "count": 2,
+        "repos": [
+          "wenchiehlee-money/TW-institutional-investment-theses",
+          "wenchiehlee-money/TW-institutional-research"
+        ]
+      },
+      {
+        "level": "warning",
+        "category": "runner_env",
+        "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/ChatGPT"
+        ]
+      }
+    ],
     "workflow_runtime_message_groups": [
       {
         "level": "failure",
@@ -6378,6 +7759,25 @@
           "wenchiehlee-money/My-TW-Coverage",
           "wenchiehlee-money/biztrends.TW",
           "wenchiehlee/Python-Actions.FinMind"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "Process completed with exit code 2.",
+        "count": 3,
+        "repos": [
+          "wenchiehlee-money/TAIEX.TW"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.\nThe list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json",
+        "count": 2,
+        "repos": [
+          "wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis",
+          "wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude"
         ]
       },
       {
@@ -6423,6 +7823,15 @@
         "count": 1,
         "repos": [
           "ZhongZheng782/Yahoo.Finance"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "Not Found - https://docs.github.com/rest/repos/repos#get-a-repository",
+        "count": 1,
+        "repos": [
+          "wenchiehlee-money/TW-institutional-research"
         ]
       },
       {
@@ -6481,6 +7890,88 @@
       }
     ],
     "affected_schedules": [
+      {
+        "repo": "wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis",
+        "workflow_name": "Taiwan Stock Market Price Ratio Analysis (v1.0.20)",
+        "file": "Actions.yaml",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis/actions/runs/47069507745",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.\nThe list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json",
+            "job_name": "DataAnalyzing",
+            "category": "workflow_runtime"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/TAIEX.TW",
+        "workflow_name": "Update README Status",
+        "file": "update-readme.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47085274502",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 2.",
+            "job_name": "update",
+            "category": "workflow_runtime"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 2.",
+            "job_name": "update",
+            "category": "workflow_runtime"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/TW-institutional-research",
+        "workflow_name": "Daily Watchlists",
+        "file": "daily-watchlists.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/46929758198",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Not Found - https://docs.github.com/rest/repos/repos#get-a-repository",
+            "job_name": "update-watchlists",
+            "category": "workflow_runtime"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/TAIEX.TW",
+        "workflow_name": "Daily Data Gap Scan",
+        "file": "daily-gap-scan.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47000253497",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 2.",
+            "job_name": "scan",
+            "category": "workflow_runtime"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude",
+        "workflow_name": "Model Training for GitHub Actions",
+        "file": "Actions.yaml",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude/actions/runs/47070473144",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.\nThe list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json",
+            "job_name": "ModelTraining",
+            "category": "workflow_runtime"
+          }
+        ]
+      },
       {
         "repo": "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
         "workflow_name": "Hybrid Scrape & Stage1 Extraction (main)",
@@ -6607,6 +8098,21 @@
         ]
       },
       {
+        "repo": "wenchiehlee-money/ChatGPT",
+        "workflow_name": "Update ChatGPT content manifest",
+        "file": "update-content-manifest.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/ChatGPT/actions/runs/47013281838",
+        "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "manifest",
+            "category": "runner_env"
+          }
+        ]
+      },
+      {
         "repo": "wenchiehlee-money/GoogleAlertManager",
         "workflow_name": "Fetch Alerts",
         "file": "fetch.yml",
@@ -6640,6 +8146,36 @@
             "message": "Process completed with exit code 1.",
             "job_name": "update",
             "category": "workflow_runtime"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/TW-institutional-investment-theses",
+        "workflow_name": "Daily LLM Triage",
+        "file": "daily-llm-triage.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/actions/runs/47006660485",
+        "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "triage",
+            "category": "runner_env"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/TW-institutional-research",
+        "workflow_name": "Daily LLM Triage",
+        "file": "daily-llm-triage.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/47001117542",
+        "annotations": [
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+            "job_name": "triage",
+            "category": "runner_env"
           }
         ]
       },
@@ -6738,6 +8274,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:44:17.211291+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -6809,6 +8371,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:42:43.351213+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -6876,6 +8464,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:41:44.233827+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -6971,6 +8585,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "findings",
+            "scanned_at": "2026-12-03T14:42:11.423227+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 4,
+              "critical": 0,
+              "high": 2,
+              "medium": 0,
+              "low": 2
+            }
           }
         },
         {
@@ -7063,6 +8703,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "findings",
+            "scanned_at": "2026-12-03T14:45:20.080788+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 2,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 2,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -7154,6 +8820,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "findings",
+            "scanned_at": "2026-12-03T14:42:34.218294+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 5,
+              "critical": 1,
+              "high": 1,
+              "medium": 3,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 6,
+              "critical": 0,
+              "high": 2,
+              "medium": 1,
+              "low": 3
             }
           }
         },
@@ -7274,6 +8966,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "findings",
+            "scanned_at": "2026-12-03T14:45:24.232259+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 4,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 4,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -7848,6 +9566,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "findings",
+            "scanned_at": "2026-12-03T14:42:23.932352+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 2,
+              "critical": 0,
+              "high": 1,
+              "medium": 0,
+              "low": 1
+            }
           }
         },
         {
@@ -7940,6 +9684,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:44:31.784712+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -8073,6 +9843,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:41:40.821380+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -8132,6 +9928,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:41:55.352310+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -8190,6 +10012,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:42:04.335400+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -8295,6 +10143,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:44:08.959674+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -8339,6 +10213,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:44:20.876171+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -8407,6 +10307,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "findings",
+            "scanned_at": "2026-12-03T14:45:08.319145+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 4,
+              "critical": 0,
+              "high": 1,
+              "medium": 3,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 1,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 1
+            }
           }
         },
         {
@@ -8449,6 +10375,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:41:51.730557+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -8493,6 +10445,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:42:08.100597+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -8535,6 +10513,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:42:20.572345+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -8579,6 +10583,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "findings",
+            "scanned_at": "2026-12-03T14:42:27.603345+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 2,
+              "critical": 0,
+              "high": 1,
+              "medium": 0,
+              "low": 1
+            }
           }
         },
         {
@@ -8621,6 +10651,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:42:30.955138+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -8665,6 +10721,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:42:39.678966+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -8707,6 +10789,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:44:12.934369+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -8751,6 +10859,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:44:28.061342+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -8793,6 +10927,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:45:04.119623+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -8837,6 +10997,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:45:13.183031+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -8880,6 +11066,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:45:16.749175+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -8922,6 +11134,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "ZhongZheng782",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:45:28.193204+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         }
@@ -12048,8 +14286,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "push",
-              "latest_run_at": "2026-12-03T14:00:16Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47121751438",
+              "latest_run_at": "2026-12-03T14:46:33Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47130566116",
               "annotations": []
             }
           ],
@@ -12220,6 +14458,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:41:33.800114+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -12264,6 +14528,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:41:37.502005+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -12387,9 +14677,9 @@
       ]
     },
     "wenchiehlee-money": {
-      "total_repos": 25,
-      "repos_with_actions": 11,
-      "total_workflows": 35,
+      "total_repos": 30,
+      "repos_with_actions": 15,
+      "total_workflows": 46,
       "repos": [
         {
           "org": "wenchiehlee-money",
@@ -12498,6 +14788,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee-money",
+            "status": "findings",
+            "scanned_at": "2026-12-03T14:37:03.745513+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 1,
+              "critical": 1,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -12665,6 +14981,128 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          }
+        },
+        {
+          "org": "wenchiehlee-money",
+          "name": "TAIEX.TW",
+          "full_name": "wenchiehlee-money/TAIEX.TW",
+          "html_url": "https://github.com/wenchiehlee-money/TAIEX.TW",
+          "is_private": true,
+          "workflow_count": 5,
+          "workflows": [
+            "daily-gap-scan.yml",
+            "generate-reports.yml",
+            "issue-closed.yml",
+            "tag-to-references.yml",
+            "update-readme.yml"
+          ],
+          "schedules": [
+            {
+              "repo": "wenchiehlee-money/TAIEX.TW",
+              "workflow_name": "Update README Status",
+              "file": "update-readme.yml",
+              "path": ".github/workflows/update-readme.yml",
+              "consecutive_failures": 70,
+              "recent_4_icons": "❌❌❌❌",
+              "latest_conclusion": "failure",
+              "latest_event": "push",
+              "latest_run_at": "2026-12-03T10:21:45Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47085274502",
+              "annotations": [
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Process completed with exit code 2.",
+                  "job_name": "update"
+                },
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Process completed with exit code 2.",
+                  "job_name": "update"
+                }
+              ]
+            },
+            {
+              "repo": "wenchiehlee-money/TAIEX.TW",
+              "workflow_name": "Daily Data Gap Scan",
+              "file": "daily-gap-scan.yml",
+              "path": ".github/workflows/daily-gap-scan.yml",
+              "consecutive_failures": 22,
+              "recent_4_icons": "❌❌❌❌",
+              "latest_conclusion": "failure",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-03T00:04:54Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47000253497",
+              "annotations": [
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Process completed with exit code 2.",
+                  "job_name": "scan"
+                }
+              ]
+            }
+          ],
+          "pages": {
+            "enabled": false,
+            "url": null,
+            "status": null,
+            "build_type": null
+          },
+          "security": {
+            "secret_scanning": "disabled",
+            "push_protection": "disabled",
+            "dependabot_updates": "enabled"
+          },
+          "alerts": {
+            "dependabot": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "code_scanning": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "malware": {
+              "total": 0,
+              "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee-money",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:41:08.501621+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -12842,6 +15280,704 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          }
+        },
+        {
+          "org": "wenchiehlee-money",
+          "name": "TW-institutional-research",
+          "full_name": "wenchiehlee-money/TW-institutional-research",
+          "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research",
+          "is_private": true,
+          "workflow_count": 3,
+          "workflows": [
+            "daily-llm-triage.yml",
+            "daily-watchlists.yml",
+            "sync-to-googlealertmanager.yml"
+          ],
+          "schedules": [
+            {
+              "repo": "wenchiehlee-money/TW-institutional-research",
+              "workflow_name": "Daily LLM Triage",
+              "file": "daily-llm-triage.yml",
+              "path": ".github/workflows/daily-llm-triage.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅❌❌",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-03T00:10:56Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/47001117542",
+              "annotations": [
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+                  "job_name": "triage"
+                }
+              ]
+            },
+            {
+              "repo": "wenchiehlee-money/TW-institutional-research",
+              "workflow_name": "Daily Watchlists",
+              "file": "daily-watchlists.yml",
+              "path": ".github/workflows/daily-watchlists.yml",
+              "consecutive_failures": 47,
+              "recent_4_icons": "❌❌❌❌",
+              "latest_conclusion": "failure",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-02T16:54:40Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/46929758198",
+              "annotations": [
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Not Found - https://docs.github.com/rest/repos/repos#get-a-repository",
+                  "job_name": "update-watchlists"
+                }
+              ]
+            }
+          ],
+          "pages": {
+            "enabled": false,
+            "url": null,
+            "status": null,
+            "build_type": null
+          },
+          "security": {
+            "secret_scanning": "disabled",
+            "push_protection": "disabled",
+            "dependabot_updates": "enabled"
+          },
+          "alerts": {
+            "dependabot": {
+              "total": 70,
+              "critical": 7,
+              "high": 40,
+              "medium": 22,
+              "low": 1,
+              "items": [
+                {
+                  "number": 70,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/70"
+                },
+                {
+                  "number": 69,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/69"
+                },
+                {
+                  "number": 68,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": " Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/68"
+                },
+                {
+                  "number": 67,
+                  "package": "pypdf",
+                  "severity": "high",
+                  "summary": "pypdf has possible infinite loop when hitting EOF in standard xref table during trailer search",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/67"
+                },
+                {
+                  "number": 66,
+                  "package": "pypdf",
+                  "severity": "high",
+                  "summary": "pypdf has possible large memory usage when parsing page tree",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/66"
+                },
+                {
+                  "number": 65,
+                  "package": "pypdf",
+                  "severity": "high",
+                  "summary": "pypdf has possible infinite loop when cloning dictionaries",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/65"
+                },
+                {
+                  "number": 64,
+                  "package": "pypdf",
+                  "severity": "high",
+                  "summary": "pypdf has possible long runtimes when retrieving page labels",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/64"
+                },
+                {
+                  "number": 63,
+                  "package": "pypdf",
+                  "severity": "high",
+                  "summary": "pypdf has possible large memory usage for exceptions in strict mode",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/63"
+                },
+                {
+                  "number": 62,
+                  "package": "pypdf",
+                  "severity": "high",
+                  "summary": "pypdf has possible long runtimes/large memory usage for encrypted PDF files",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/62"
+                },
+                {
+                  "number": 61,
+                  "package": "pypdf",
+                  "severity": "high",
+                  "summary": "pypdf has possible large memory usage when parsing cross-reference streams",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/61"
+                },
+                {
+                  "number": 60,
+                  "package": "pyasn1",
+                  "severity": "high",
+                  "summary": "pyasn1 has quadratic CPU consumption in constructed BIT STRING decoding",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/60"
+                },
+                {
+                  "number": 59,
+                  "package": "pyasn1",
+                  "severity": "high",
+                  "summary": "pyasn1 has quadratic-complexity denial of service in binary REAL decoding",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/59"
+                },
+                {
+                  "number": 58,
+                  "package": "pyasn1",
+                  "severity": "high",
+                  "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/58"
+                },
+                {
+                  "number": 57,
+                  "package": "pyasn1",
+                  "severity": "high",
+                  "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/57"
+                },
+                {
+                  "number": 56,
+                  "package": "certifi",
+                  "severity": "critical",
+                  "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/56"
+                },
+                {
+                  "number": 55,
+                  "package": "pillow",
+                  "severity": "critical",
+                  "summary": "Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/55"
+                },
+                {
+                  "number": 54,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Arrow export leaks stale heap memory when PILLOW_ALIGNMENT > 1",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/54"
+                },
+                {
+                  "number": 53,
+                  "package": "pypdf",
+                  "severity": "high",
+                  "summary": "pypdf: Possible long runtimes for repeated references to the same missing object",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/53"
+                },
+                {
+                  "number": 52,
+                  "package": "pypdf",
+                  "severity": "high",
+                  "summary": "pypdf: Possible long runtimes for repeated malformed cross-reference entries (Follow-up)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/52"
+                },
+                {
+                  "number": 51,
+                  "package": "pypdf",
+                  "severity": "high",
+                  "summary": "pypdf: Possible long runtimes for large xref table header limits",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/51"
+                },
+                {
+                  "number": 50,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load()",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/50"
+                },
+                {
+                  "number": 49,
+                  "package": "pypdf",
+                  "severity": "medium",
+                  "summary": "pypdf: Possible long runtimes/large memory usage when retrieving form fields",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/49"
+                },
+                {
+                  "number": 48,
+                  "package": "pypdf",
+                  "severity": "medium",
+                  "summary": "pypdf: Possible large memory usage when parsing arrays and dictionaries",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/48"
+                },
+                {
+                  "number": 47,
+                  "package": "pypdf",
+                  "severity": "medium",
+                  "summary": "pypdf: Possible large memory usage when parsing content streams",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/47"
+                },
+                {
+                  "number": 46,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Heap buffer overflow writing JPEG comment after ICC profile fills buffer",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/46"
+                },
+                {
+                  "number": 45,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/45"
+                },
+                {
+                  "number": 44,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: PNG eXIf chunk makes EXIF parsing run in quadratic time",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/44"
+                },
+                {
+                  "number": 43,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: TarIO negative size field causes infinite CPU-spin loop",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/43"
+                },
+                {
+                  "number": 42,
+                  "package": "pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/42"
+                },
+                {
+                  "number": 41,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/41"
+                },
+                {
+                  "number": 40,
+                  "package": "Pillow",
+                  "severity": "critical",
+                  "summary": "Pillow multi-frame loaders can reuse stale native image storage after mode transitions",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/40"
+                },
+                {
+                  "number": 39,
+                  "package": "pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/39"
+                },
+                {
+                  "number": 38,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/38"
+                },
+                {
+                  "number": 37,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/37"
+                },
+                {
+                  "number": 36,
+                  "package": "Pillow",
+                  "severity": "critical",
+                  "summary": "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/36"
+                },
+                {
+                  "number": 35,
+                  "package": "pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Heap use-after-free when encoding TIFF to an in-memory buffer",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/35"
+                },
+                {
+                  "number": 34,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/34"
+                },
+                {
+                  "number": 33,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: APNG background disposal allocates full canvas before decompression bomb check",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/33"
+                },
+                {
+                  "number": 32,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: MSP RLE decoder expands a tiny file into unbounded memory",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/32"
+                },
+                {
+                  "number": 31,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/31"
+                },
+                {
+                  "number": 30,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/30"
+                },
+                {
+                  "number": 29,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/29"
+                },
+                {
+                  "number": 28,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Image.quantize() with empty palette leaks uninitialized stack memory",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/28"
+                },
+                {
+                  "number": 27,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/27"
+                },
+                {
+                  "number": 26,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Infinite loop in MIC n_frames when the embedded TIFF",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/26"
+                },
+                {
+                  "number": 25,
+                  "package": "pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Quadratic GIF comment copying during save",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/25"
+                },
+                {
+                  "number": 24,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/24"
+                },
+                {
+                  "number": 23,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: NULL pointer dereference in Image.merge via an unvalidated band 0",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/23"
+                },
+                {
+                  "number": 22,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Invalid free in FreeType glyph rendering when a stroker is active",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/22"
+                },
+                {
+                  "number": 21,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/21"
+                },
+                {
+                  "number": 20,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/20"
+                },
+                {
+                  "number": 19,
+                  "package": "Pillow",
+                  "severity": "critical",
+                  "summary": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/19"
+                },
+                {
+                  "number": 18,
+                  "package": "pypdf",
+                  "severity": "low",
+                  "summary": "pypdf: Unvalidated JPEG image data loading",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/18"
+                },
+                {
+                  "number": 17,
+                  "package": "pypdf",
+                  "severity": "medium",
+                  "summary": "pypdf: Possible infinite loop in PdfWriter.find_outline_item",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/17"
+                },
+                {
+                  "number": 16,
+                  "package": "pypdf",
+                  "severity": "medium",
+                  "summary": "pypdf: Possible infinite loop when removing tree items",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/16"
+                },
+                {
+                  "number": 15,
+                  "package": "pypdf",
+                  "severity": "medium",
+                  "summary": "pypdf: Possible infinite loop when hitting EOF in standard xref table",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/15"
+                },
+                {
+                  "number": 14,
+                  "package": "pypdf",
+                  "severity": "medium",
+                  "summary": "pypdf: Possible large memory usage for streams with multiple filters",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/14"
+                },
+                {
+                  "number": 13,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/13"
+                },
+                {
+                  "number": 12,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/12"
+                },
+                {
+                  "number": 11,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/11"
+                },
+                {
+                  "number": 10,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/10"
+                },
+                {
+                  "number": 9,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/9"
+                },
+                {
+                  "number": 8,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/8"
+                },
+                {
+                  "number": 7,
+                  "package": "pillow",
+                  "severity": "medium",
+                  "summary": "Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c:1290)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/7"
+                },
+                {
+                  "number": 6,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/6"
+                },
+                {
+                  "number": 5,
+                  "package": "Pillow",
+                  "severity": "critical",
+                  "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/5"
+                },
+                {
+                  "number": 4,
+                  "package": "urllib3",
+                  "severity": "medium",
+                  "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/4"
+                },
+                {
+                  "number": 3,
+                  "package": "urllib3",
+                  "severity": "high",
+                  "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/3"
+                },
+                {
+                  "number": 2,
+                  "package": "urllib3",
+                  "severity": "high",
+                  "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/2"
+                },
+                {
+                  "number": 1,
+                  "package": "llm",
+                  "severity": "critical",
+                  "summary": "llm CLI tool contains a code injection vulnerability via `--functions` command-line argument",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-research/security/dependabot/1"
+                }
+              ]
+            },
+            "code_scanning": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "malware": {
+              "total": 0,
+              "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee-money",
+            "status": "findings",
+            "scanned_at": "2026-12-03T14:41:18.798896+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 70,
+              "critical": 7,
+              "high": 40,
+              "medium": 22,
+              "low": 1
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
+          }
+        },
+        {
+          "org": "wenchiehlee-money",
+          "name": "ChatGPT",
+          "full_name": "wenchiehlee-money/ChatGPT",
+          "html_url": "https://github.com/wenchiehlee-money/ChatGPT",
+          "is_private": true,
+          "workflow_count": 2,
+          "workflows": [
+            "sync-to-biztrends.yml",
+            "update-content-manifest.yml"
+          ],
+          "schedules": [
+            {
+              "repo": "wenchiehlee-money/ChatGPT",
+              "workflow_name": "Update ChatGPT content manifest",
+              "file": "update-content-manifest.yml",
+              "path": ".github/workflows/update-content-manifest.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "push",
+              "latest_run_at": "2026-12-03T01:38:48Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/ChatGPT/actions/runs/47013281838",
+              "annotations": [
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+                  "job_name": "manifest"
+                }
+              ]
+            }
+          ],
+          "pages": {
+            "enabled": false,
+            "url": null,
+            "status": null,
+            "build_type": null
+          },
+          "security": {
+            "secret_scanning": "disabled",
+            "push_protection": "disabled",
+            "dependabot_updates": "enabled"
+          },
+          "alerts": {
+            "dependabot": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "code_scanning": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "malware": {
+              "total": 0,
+              "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee-money",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:38:10.224345+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -13788,6 +16924,463 @@
         },
         {
           "org": "wenchiehlee-money",
+          "name": "TW-institutional-investment-theses",
+          "full_name": "wenchiehlee-money/TW-institutional-investment-theses",
+          "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses",
+          "is_private": true,
+          "workflow_count": 1,
+          "workflows": [
+            "daily-llm-triage.yml"
+          ],
+          "schedules": [
+            {
+              "repo": "wenchiehlee-money/TW-institutional-investment-theses",
+              "workflow_name": "Daily LLM Triage",
+              "file": "daily-llm-triage.yml",
+              "path": ".github/workflows/daily-llm-triage.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅❌❌",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-03T00:51:05Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/actions/runs/47006660485",
+              "annotations": [
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+                  "job_name": "triage"
+                }
+              ]
+            }
+          ],
+          "pages": {
+            "enabled": false,
+            "url": null,
+            "status": null,
+            "build_type": null
+          },
+          "security": {
+            "secret_scanning": "disabled",
+            "push_protection": "disabled",
+            "dependabot_updates": "enabled"
+          },
+          "alerts": {
+            "dependabot": {
+              "total": 52,
+              "critical": 7,
+              "high": 30,
+              "medium": 15,
+              "low": 0,
+              "items": [
+                {
+                  "number": 52,
+                  "package": "soupsieve",
+                  "severity": "high",
+                  "summary": "Soup Sieve: Exponential ReDoS in selector compilation via \\9-run in CSS_ESCAPES/IDENTIFIER",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/52"
+                },
+                {
+                  "number": 51,
+                  "package": "soupsieve",
+                  "severity": "medium",
+                  "summary": "Soup Sieve: Uncontrolled recursion in CSS parser lets nested pseudo-class selectors exhaust the Python call stack",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/51"
+                },
+                {
+                  "number": 50,
+                  "package": "soupsieve",
+                  "severity": "high",
+                  "summary": "Soup Sieve: Polynomial-time denial of service in the descendant combinator",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/50"
+                },
+                {
+                  "number": 49,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/49"
+                },
+                {
+                  "number": 48,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/48"
+                },
+                {
+                  "number": 47,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": " Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/47"
+                },
+                {
+                  "number": 46,
+                  "package": "pyasn1",
+                  "severity": "high",
+                  "summary": "pyasn1 has quadratic CPU consumption in constructed BIT STRING decoding",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/46"
+                },
+                {
+                  "number": 45,
+                  "package": "pyasn1",
+                  "severity": "high",
+                  "summary": "pyasn1 has quadratic-complexity denial of service in binary REAL decoding",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/45"
+                },
+                {
+                  "number": 44,
+                  "package": "pyasn1",
+                  "severity": "high",
+                  "summary": "pyasn1 has quadratic-time denial of service in constructed string and indefinite-length ANY decoding",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/44"
+                },
+                {
+                  "number": 43,
+                  "package": "pyasn1",
+                  "severity": "high",
+                  "summary": "pyasn1 has quadratic CPU use in schemaless BER/CER/DER container decoding",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/43"
+                },
+                {
+                  "number": 42,
+                  "package": "certifi",
+                  "severity": "critical",
+                  "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/42"
+                },
+                {
+                  "number": 41,
+                  "package": "pillow",
+                  "severity": "critical",
+                  "summary": "Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/41"
+                },
+                {
+                  "number": 40,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Arrow export leaks stale heap memory when PILLOW_ALIGNMENT > 1",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/40"
+                },
+                {
+                  "number": 39,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load()",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/39"
+                },
+                {
+                  "number": 38,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Heap buffer overflow writing JPEG comment after ICC profile fills buffer",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/38"
+                },
+                {
+                  "number": 37,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/37"
+                },
+                {
+                  "number": 36,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: PNG eXIf chunk makes EXIF parsing run in quadratic time",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/36"
+                },
+                {
+                  "number": 35,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: TarIO negative size field causes infinite CPU-spin loop",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/35"
+                },
+                {
+                  "number": 34,
+                  "package": "pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/34"
+                },
+                {
+                  "number": 33,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/33"
+                },
+                {
+                  "number": 32,
+                  "package": "Pillow",
+                  "severity": "critical",
+                  "summary": "Pillow multi-frame loaders can reuse stale native image storage after mode transitions",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/32"
+                },
+                {
+                  "number": 31,
+                  "package": "pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/31"
+                },
+                {
+                  "number": 30,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/30"
+                },
+                {
+                  "number": 29,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/29"
+                },
+                {
+                  "number": 28,
+                  "package": "Pillow",
+                  "severity": "critical",
+                  "summary": "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/28"
+                },
+                {
+                  "number": 27,
+                  "package": "pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Heap use-after-free when encoding TIFF to an in-memory buffer",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/27"
+                },
+                {
+                  "number": 26,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/26"
+                },
+                {
+                  "number": 25,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: APNG background disposal allocates full canvas before decompression bomb check",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/25"
+                },
+                {
+                  "number": 24,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: MSP RLE decoder expands a tiny file into unbounded memory",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/24"
+                },
+                {
+                  "number": 23,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/23"
+                },
+                {
+                  "number": 22,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/22"
+                },
+                {
+                  "number": 21,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/21"
+                },
+                {
+                  "number": 20,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Image.quantize() with empty palette leaks uninitialized stack memory",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/20"
+                },
+                {
+                  "number": 19,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/19"
+                },
+                {
+                  "number": 18,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Infinite loop in MIC n_frames when the embedded TIFF",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/18"
+                },
+                {
+                  "number": 17,
+                  "package": "pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: Quadratic GIF comment copying during save",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/17"
+                },
+                {
+                  "number": 16,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/16"
+                },
+                {
+                  "number": 15,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: NULL pointer dereference in Image.merge via an unvalidated band 0",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/15"
+                },
+                {
+                  "number": 14,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Invalid free in FreeType glyph rendering when a stroker is active",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/14"
+                },
+                {
+                  "number": 13,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/13"
+                },
+                {
+                  "number": 12,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/12"
+                },
+                {
+                  "number": 11,
+                  "package": "Pillow",
+                  "severity": "critical",
+                  "summary": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/11"
+                },
+                {
+                  "number": 10,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/10"
+                },
+                {
+                  "number": 9,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/9"
+                },
+                {
+                  "number": 8,
+                  "package": "Pillow",
+                  "severity": "medium",
+                  "summary": "Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/8"
+                },
+                {
+                  "number": 7,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/7"
+                },
+                {
+                  "number": 6,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/6"
+                },
+                {
+                  "number": 5,
+                  "package": "pillow",
+                  "severity": "high",
+                  "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/5"
+                },
+                {
+                  "number": 4,
+                  "package": "pillow",
+                  "severity": "medium",
+                  "summary": "Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c:1290)",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/4"
+                },
+                {
+                  "number": 3,
+                  "package": "Pillow",
+                  "severity": "high",
+                  "summary": "Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/3"
+                },
+                {
+                  "number": 2,
+                  "package": "Pillow",
+                  "severity": "critical",
+                  "summary": "Pillow: Heap buffer overflow in ImagingJpegDecode",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/2"
+                },
+                {
+                  "number": 1,
+                  "package": "llm",
+                  "severity": "critical",
+                  "summary": "llm CLI tool contains a code injection vulnerability via `--functions` command-line argument",
+                  "html_url": "https://github.com/wenchiehlee-money/TW-institutional-investment-theses/security/dependabot/1"
+                }
+              ]
+            },
+            "code_scanning": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "malware": {
+              "total": 0,
+              "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee-money",
+            "status": "findings",
+            "scanned_at": "2026-12-03T14:41:14.409432+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 52,
+              "critical": 7,
+              "high": 30,
+              "medium": 15,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
+          }
+        },
+        {
+          "org": "wenchiehlee-money",
           "name": "2357.TW",
           "full_name": "wenchiehlee-money/2357.TW",
           "html_url": "https://github.com/wenchiehlee-money/2357.TW",
@@ -14175,6 +17768,75 @@
         },
         {
           "org": "wenchiehlee-money",
+          "name": "Miz.Fetch",
+          "full_name": "wenchiehlee-money/Miz.Fetch",
+          "html_url": "https://github.com/wenchiehlee-money/Miz.Fetch",
+          "is_private": true,
+          "workflow_count": 0,
+          "workflows": [],
+          "schedules": [],
+          "pages": {
+            "enabled": false,
+            "url": null,
+            "status": null,
+            "build_type": null
+          },
+          "security": {
+            "secret_scanning": "disabled",
+            "push_protection": "disabled",
+            "dependabot_updates": "enabled"
+          },
+          "alerts": {
+            "dependabot": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "code_scanning": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "malware": {
+              "total": 0,
+              "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee-money",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:38:15.265983+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
+          }
+        },
+        {
+          "org": "wenchiehlee-money",
           "name": "PPT",
           "full_name": "wenchiehlee-money/PPT",
           "html_url": "https://github.com/wenchiehlee-money/PPT",
@@ -14391,9 +18053,9 @@
       ]
     },
     "wenchiehlee-investment": {
-      "total_repos": 16,
-      "repos_with_actions": 13,
-      "total_workflows": 30,
+      "total_repos": 18,
+      "repos_with_actions": 15,
+      "total_workflows": 32,
       "repos": [
         {
           "org": "wenchiehlee-investment",
@@ -15085,6 +18747,190 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          }
+        },
+        {
+          "org": "wenchiehlee-investment",
+          "name": "Python-Actions.ModelsPriceAnalysis",
+          "full_name": "wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis",
+          "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis",
+          "is_private": true,
+          "workflow_count": 1,
+          "workflows": [
+            "Actions.yaml"
+          ],
+          "schedules": [
+            {
+              "repo": "wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis",
+              "workflow_name": "Taiwan Stock Market Price Ratio Analysis (v1.0.20)",
+              "file": "Actions.yaml",
+              "path": ".github/workflows/Actions.yaml",
+              "consecutive_failures": 74,
+              "recent_4_icons": "❌❌❌❌",
+              "latest_conclusion": "failure",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-03T08:45:59Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis/actions/runs/47069507745",
+              "annotations": [
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.\nThe list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json",
+                  "job_name": "DataAnalyzing"
+                }
+              ]
+            }
+          ],
+          "pages": {
+            "enabled": false,
+            "url": null,
+            "status": null,
+            "build_type": null
+          },
+          "security": {
+            "secret_scanning": "disabled",
+            "push_protection": "disabled",
+            "dependabot_updates": "enabled"
+          },
+          "alerts": {
+            "dependabot": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "code_scanning": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "malware": {
+              "total": 0,
+              "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee-investment",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:36:54.177390+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
+          }
+        },
+        {
+          "org": "wenchiehlee-investment",
+          "name": "Python-Actions.ModelsPricePredict-Claude",
+          "full_name": "wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude",
+          "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude",
+          "is_private": true,
+          "workflow_count": 1,
+          "workflows": [
+            "Actions.yaml"
+          ],
+          "schedules": [
+            {
+              "repo": "wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude",
+              "workflow_name": "Model Training for GitHub Actions",
+              "file": "Actions.yaml",
+              "path": ".github/workflows/Actions.yaml",
+              "consecutive_failures": 19,
+              "recent_4_icons": "❌❌❌❌",
+              "latest_conclusion": "failure",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-03T08:52:11Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude/actions/runs/47070473144",
+              "annotations": [
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.\nThe list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json",
+                  "job_name": "ModelTraining"
+                }
+              ]
+            }
+          ],
+          "pages": {
+            "enabled": false,
+            "url": null,
+            "status": null,
+            "build_type": null
+          },
+          "security": {
+            "secret_scanning": "disabled",
+            "push_protection": "disabled",
+            "dependabot_updates": "enabled"
+          },
+          "alerts": {
+            "dependabot": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "code_scanning": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "malware": {
+              "total": 0,
+              "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee-investment",
+            "status": "clean",
+            "scanned_at": "2026-12-03T14:36:59.732061+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
