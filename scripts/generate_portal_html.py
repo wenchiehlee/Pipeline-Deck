@@ -158,19 +158,42 @@ def generate_portal_html(data: dict, index_html_path: Path):
 
     srg = sec.get("private_self_hosted_scan") or {}
     srg_repos = srg.get("repos") or {}
+    srg_gen_at = srg.get("generated_at") or ""
+    if srg_gen_at:
+        try:
+            srg_dt = datetime.fromisoformat(srg_gen_at)
+            srg_taipei_h = (srg_dt.hour + 8) % 24
+            srg_scan_time_str = f"{srg_dt.strftime('%Y-%m-%d %H:%M UTC')}（台北 {srg_taipei_h:02d}:{srg_dt.strftime('%M')}）"
+        except Exception:
+            srg_scan_time_str = srg_gen_at[:19]
+    else:
+        srg_scan_time_str = "尚未執行"
+    srg_versions_str = f"Gitleaks {srg.get('gitleaks_version', 'N/A')} · Trivy {srg.get('trivy_version', 'N/A').replace('Version: ', '')}"
+
     priv_scanned_count = 0
+    priv_clean_count = 0
     priv_secret_findings = 0
+    priv_trivy_crit = 0
+    priv_trivy_high = 0
     priv_trivy_hc_vulns = 0
     priv_trivy_hc_misconf = 0
     for x in priv_missing_ss:
         scan_info = x.get("self_hosted_scan") or srg_repos.get(x["repo"])
         if scan_info and scan_info.get("status") in ("clean", "findings"):
             priv_scanned_count += 1
-            priv_secret_findings += scan_info.get("secret_findings_total", 0)
+            sc = scan_info.get("secret_findings_total", 0)
             tv = scan_info.get("trivy_vuln") or {}
             tm = scan_info.get("trivy_misconfig") or {}
-            priv_trivy_hc_vulns += tv.get("critical", 0) + tv.get("high", 0)
-            priv_trivy_hc_misconf += tm.get("critical", 0) + tm.get("high", 0)
+            vc, vh = tv.get("critical", 0), tv.get("high", 0)
+            mc = tm.get("critical", 0) + tm.get("high", 0)
+            priv_secret_findings += sc
+            priv_trivy_crit += vc
+            priv_trivy_high += vh
+            priv_trivy_hc_vulns += vc + vh
+            priv_trivy_hc_misconf += mc
+            if sc == 0 and vc == 0 and vh == 0 and mc == 0:
+                priv_clean_count += 1
+    total_sec_covered = pub_sec_repos + priv_scanned_count
 
     dep_bd = sec.get("dependabot_breakdown", {})
     code_bd = sec.get("codeql_breakdown", {})
@@ -217,7 +240,14 @@ def generate_portal_html(data: dict, index_html_path: Path):
         pct = round(w_repos / t_repos * 100, 1) if t_repos > 0 else 0.0
 
         org_p = sum(1 for r in org_info["repos"] if r.get("pages", {}).get("enabled"))
-        org_s = sum(1 for r in org_info["repos"] if r.get("security", {}).get("secret_scanning") == "enabled")
+        org_s = sum(
+            1 for r in org_info["repos"]
+            if r.get("security", {}).get("secret_scanning") == "enabled"
+            or (
+                r.get("is_private")
+                and (r.get("self_hosted_scan") or srg_repos.get(r["full_name"]) or {}).get("status") in ("clean", "findings")
+            )
+        )
         org_a = sum(
             r.get("alerts", {}).get("dependabot", {}).get("total", 0) +
             r.get("alerts", {}).get("code_scanning", {}).get("total", 0)
@@ -620,6 +650,74 @@ def generate_portal_html(data: dict, index_html_path: Path):
                 </tr>
 """
 
+    # Build Dedicated Private Repo Security Review Rows (Findings-first table + full matrix)
+    priv_review_items = []
+    for x in priv_missing_ss:
+        scan_info = x.get("self_hosted_scan") or srg_repos.get(x["repo"]) or {}
+        sc = scan_info.get("secret_findings_total", 0)
+        gl = scan_info.get("gitleaks_findings", 0)
+        ts = scan_info.get("trivy_secret_findings", 0)
+        tv = scan_info.get("trivy_vuln") or {}
+        tm = scan_info.get("trivy_misconfig") or {}
+        vc, vh, vm, vl = tv.get("critical", 0), tv.get("high", 0), tv.get("medium", 0), tv.get("low", 0)
+        mc, mh = tm.get("critical", 0), tm.get("high", 0)
+        priv_review_items.append({
+            "repo": x["repo"],
+            "du": x.get("dependabot_updates", "disabled"),
+            "status": scan_info.get("status", "unscanned"),
+            "scanned_at": (scan_info.get("scanned_at") or "")[:19].replace("T", " "),
+            "sc": sc,
+            "gl": gl,
+            "ts": ts,
+            "vc": vc,
+            "vh": vh,
+            "vm": vm,
+            "vl": vl,
+            "mc": mc,
+            "mh": mh,
+            "has_review_item": (sc > 0 or vc > 0 or vh > 0 or mc > 0 or mh > 0),
+        })
+    priv_review_items.sort(
+        key=lambda it: (
+            0 if it["sc"] > 0 else (1 if it["vc"] > 0 else (2 if it["vh"] > 0 else (3 if (it["mc"] + it["mh"]) > 0 else 4))),
+            -it["sc"],
+            -it["vc"],
+            -it["vh"],
+            -(it["mc"] + it["mh"]),
+            it["repo"].lower(),
+        )
+    )
+    priv_review_findings = [it for it in priv_review_items if it["has_review_item"]]
+    priv_review_findings_rows = ""
+    for idx, it in enumerate(priv_review_findings, 1):
+        sec_cell = (
+            f'<span class="badge-sev crit">🔑 <strong>{it["sc"]}</strong> 處</span>'
+            if it["sc"] > 0
+            else '<span style="color:#059669;">0</span>'
+        )
+        vuln_cell = (
+            f'<span class="badge-sev {"crit" if it["vc"] > 0 else "high"}">🔴 {it["vc"]} · 🟠 {it["vh"]}</span>'
+            if (it["vc"] + it["vh"]) > 0
+            else f'<span style="color:#64748b;">0C / 0H ({it["vm"]}M/{it["vl"]}L)</span>'
+        )
+        misc_cell = (
+            f'<span class="badge-sev high">⚙️ {it["mc"]}C / {it["mh"]}H</span>'
+            if (it["mc"] + it["mh"]) > 0
+            else '<span style="color:#059669;">0</span>'
+        )
+        du_cell = "✅ 啟用" if it["du"] == "enabled" else "⚪ 未啟用"
+        priv_review_findings_rows += f"""                <tr>
+                  <td>{idx}</td>
+                  <td><a href="https://github.com/{it['repo']}" target="_blank" rel="noopener noreferrer" class="repo-inline-link"><strong>{it['repo']}</strong></a></td>
+                  <td style="text-align: center;">{sec_cell}</td>
+                  <td style="text-align: center;">{vuln_cell}</td>
+                  <td style="text-align: center;">{misc_cell}</td>
+                  <td style="text-align: center;">{du_cell}</td>
+                  <td style="font-size: 0.78rem; color: #64748b;"><code>{it['scanned_at'] or '-'}</code></td>
+                  <td style="text-align: center;"><a href="https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md" target="_blank" rel="noopener noreferrer" class="btn-table-action">私庫報告 ↗</a></td>
+                </tr>
+"""
+
     # Build Org Nav Tabs
     org_nav_tabs_html = f'<button class="org-tab active" data-org="all">全部組織 ({data["total_repos_with_actions"]} Repos · {data["total_workflows"]} YAMLs)</button>\n'
     for org_name, org_info in orgs.items():
@@ -650,6 +748,17 @@ def generate_portal_html(data: dict, index_html_path: Path):
             sec_badge = ""
             if r.get("security", {}).get("secret_scanning") == "enabled":
                 sec_badge = '<span class="card-pill sec-active" title="Secret Scanning & Push Protection 啟用">🛡️ Sec: Active</span>'
+            elif r.get("is_private"):
+                r_scan = r.get("self_hosted_scan") or srg_repos.get(full_name)
+                if r_scan and r_scan.get("status") in ("clean", "findings"):
+                    r_sc = r_scan.get("secret_findings_total", 0)
+                    r_tv = r_scan.get("trivy_vuln") or {}
+                    r_tm = r_scan.get("trivy_misconfig") or {}
+                    r_hc = r_tv.get("critical", 0) + r_tv.get("high", 0) + r_tm.get("critical", 0) + r_tm.get("high", 0)
+                    if r_sc == 0 and r_hc == 0:
+                        sec_badge = '<span class="card-pill sec-active" title="SecureRepoGuard (Gitleaks + Trivy) 掃描通過">🔬 Private Scan: Clean</span>'
+                    else:
+                        sec_badge = f'<a href="https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md" target="_blank" rel="noopener noreferrer" class="card-pill alert-active" title="SecureRepoGuard (Gitleaks + Trivy) 檢出項目，點擊查看私庫詳細報告">🔬 Private Scan: ⚠️ {r_sc} 秘密 / {r_hc} 高危</a>'
 
             alert_badge = ""
             dep_c = r.get("alerts", {}).get("dependabot", {}).get("total", 0)
@@ -1939,7 +2048,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
       <div class="header-badge">⚙️ PIPELINE-DECK UNIFIED AUTOMATION ENGINE · GITOPS & CI/CD</div>
       <h1>Pipeline-Deck</h1>
       <div class="subtitle">
-        跨生態系 {total_orgs_count} 大核心組織、{data['total_repos_with_actions']} 個活躍儲存庫、{data['total_workflows']} 個工作流程 YAML、{total_portals} 個發布門戶（GitHub Pages {total_sites} + Synology {len(synology_portals)}），以及 {sec_repos} 庫全方位資安防護之全域觀測中樞。
+        跨生態系 {total_orgs_count} 大核心組織、{data['total_repos_with_actions']} 個活躍儲存庫、{data['total_workflows']} 個工作流程 YAML、{total_portals} 個發布門戶（GitHub Pages {total_sites} + Synology {len(synology_portals)}），以及 {pub_sec_repos} Public + {priv_scanned_count} Private 庫全方位資安防護與審查之全域觀測中樞。
       </div>
 
       <div class="telemetry-nav-strip">
@@ -1957,6 +2066,9 @@ def generate_portal_html(data: dict, index_html_path: Path):
         </a>
         <a href="#security-posture" class="live-url-pill" title="查看資安防護與代碼品質">
           🛡️ 資安與品質 ({total_alerts} 警報) ⬇
+        </a>
+        <a href="#private-security-review" class="live-url-pill" title="查看 Private 庫 Gitleaks + Trivy 資安審查">
+          🔒 私庫審查 ({priv_scanned_count}/{priv_total}) ⬇
         </a>
         <a href="#org-explorer" class="live-url-pill" title="查看 {total_orgs_count} 大組織工作流探索">
           📁 組織探索 ⬇
@@ -2033,9 +2145,9 @@ def generate_portal_html(data: dict, index_html_path: Path):
             <span>🛡️</span>
           </div>
           <div class="kpi-body">
-            <div class="kpi-label">資安防護與待處置警報</div>
-            <div class="kpi-value" style="color: {'#059669' if total_alerts == 0 else '#d97706'};">{pub_sec_repos} <span class="kpi-unit">/ {pub_total} Public</span></div>
-            <div class="kpi-sub">另 {priv_total} Private · ⚠️ <strong>{total_alerts}</strong> 處待修復</div>
+            <div class="kpi-label">資安防護與私庫審查</div>
+            <div class="kpi-value" style="color: {'#059669' if total_alerts == 0 and priv_secret_findings == 0 else '#d97706'};">{total_sec_covered} <span class="kpi-unit">/ {data['total_repos']} 庫</span></div>
+            <div class="kpi-sub">Public {pub_sec_repos}/{pub_total} · Private {priv_scanned_count}/{priv_total} 審查</div>
           </div>
         </div>
       </div>
@@ -2067,7 +2179,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
                 <td style="text-align: center;"><strong>{data['total_repos_with_actions']}</strong></td>
                 <td style="text-align: center;"><strong>{data['total_workflows']} 個 YAML</strong></td>
                 <td style="text-align: center;"><strong>{total_sites} 個</strong></td>
-                <td style="text-align: center;"><strong>{sec_repos} 庫</strong></td>
+                <td style="text-align: center;"><strong>{total_sec_covered} 庫</strong></td>
                 <td style="text-align: center;"><strong>{total_alerts} 處</strong></td>
                 <td style="text-align: center;"><strong>{total_pct}%</strong></td>
               </tr>
@@ -2218,10 +2330,41 @@ def generate_portal_html(data: dict, index_html_path: Path):
         </div>
       </div>
 
-      <details class="table-card" style="margin-top: 18px;"{' open' if pub_sec_gap_count > 0 or priv_secret_findings > 0 else ''}>
+      <!-- PRIVATE REPO SECURITY REVIEW PANEL -->
+      <div id="private-security-review" class="table-card" style="margin-top: 22px; border-color: {'#fca5a5' if priv_secret_findings > 0 else ('#fde68a' if priv_review_findings else '#a7f3d0')};">
+        <div class="table-card-head" style="flex-wrap: wrap; gap: 10px;">
+          <div>
+            <div class="table-card-title">🔒 Private 庫資安審查（SecureRepoGuard · {srg_versions_str}）</div>
+            <div class="table-hint" style="margin-top: 4px;">
+              覆蓋 <strong>{priv_scanned_count} / {priv_total}</strong> 個 Private 庫（Clean {priv_clean_count} 庫 · 待複核 {len(priv_review_findings)} 庫）· 🔑 疑似秘密 <strong>{priv_secret_findings}</strong> 處 · 📦 Trivy 高/危漏洞 <strong>{priv_trivy_crit}C / {priv_trivy_high}H</strong> · ⚙️ 設定風險 <strong>{priv_trivy_hc_misconf}</strong> 處 · 最近掃描：{srg_scan_time_str}
+            </div>
+          </div>
+          <a href="https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md" target="_blank" rel="noopener noreferrer" class="btn-table-action" style="white-space: nowrap;">查看完整私庫詳細報告 ↗</a>
+        </div>
+        <div class="table-responsive">
+          <table class="telemetry-table" id="private-security-review-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Private 儲存庫（待複核項目）</th>
+                <th style="text-align: center;">Gitleaks / 秘密</th>
+                <th style="text-align: center;">Trivy 漏洞 (Crit/High)</th>
+                <th style="text-align: center;">Trivy 設定 (Crit/High)</th>
+                <th style="text-align: center;">Dependabot 更新</th>
+                <th>掃描時間 (UTC)</th>
+                <th style="text-align: center;">詳細報告</th>
+              </tr>
+            </thead>
+            <tbody>
+{priv_review_findings_rows if priv_review_findings_rows else '<tr><td colspan="8" style="text-align:center; padding: 20px; color:#059669;">✅ 目前所有已掃描 Private 庫均無疑似秘密外洩或高/危漏洞！</td></tr>'}            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <details class="table-card" style="margin-top: 18px;"{' open' if pub_sec_gap_count > 0 else ''}>
         <summary class="table-card-head" style="cursor: pointer; list-style: none;">
-          <div class="table-card-title">📋 未啟用 GitHub 原生秘密掃描儲存庫明細（Public 遺漏 {pub_sec_gap_count} 庫 · Private {len(priv_missing_ss)} 庫 · 自建掃描覆蓋 {priv_scanned_count}/{len(priv_missing_ss)}）</div>
-          <span class="table-hint">點擊展開 / 收合完整清單（詳細報告僅存於私庫 SecureRepoGuard，此處僅顯示脫敏計數）</span>
+          <div class="table-card-title">📋 全部 Private 庫資安審查總表 &amp; GitHub 原生防護明細（Public 遺漏 {pub_sec_gap_count} 庫 · Private {len(priv_missing_ss)} 庫 · 自建掃描覆蓋 {priv_scanned_count}/{len(priv_missing_ss)}）</div>
+          <span class="table-hint">點擊展開 / 收合全部 {len(sec_unenabled_entries)} 個儲存庫明細（詳細檔名/行號僅存於私庫 SecureRepoGuard，此處僅顯示脫敏計數）</span>
         </summary>
         <div class="table-responsive">
           <table class="telemetry-table" id="security-unenabled-table">

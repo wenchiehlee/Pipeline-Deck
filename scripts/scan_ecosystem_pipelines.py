@@ -148,13 +148,69 @@ def create_session(token: str) -> requests.Session:
     return session
 
 def fetch_org_repos(session: requests.Session, org: str):
-    """Fetch all active (non-archived) repositories under an organization or user using gh CLI or REST API."""
+    """Fetch all active (non-archived) public + private repositories under an org or personal account."""
+    repos = []
+    seen = set()
+
+    # Determine whether this session is authenticated directly as `org` (personal account PAT)
+    is_authenticated_owner = False
+    try:
+        me_resp = session.get("https://api.github.com/user", timeout=15)
+        if me_resp.status_code == 200:
+            me_login = (me_resp.json() or {}).get("login", "")
+            if me_login.lower() == org.lower():
+                is_authenticated_owner = True
+    except Exception:
+        pass
+
+    # Choose the right REST endpoint so private repos are included for BOTH orgs and personal accounts
+    candidate_urls = (
+        ["https://api.github.com/user/repos?affiliation=owner&per_page=100"]
+        if is_authenticated_owner
+        else [
+            f"https://api.github.com/orgs/{org}/repos?type=all&per_page=100",
+            f"https://api.github.com/users/{org}/repos?per_page=100",
+        ]
+    )
+
+    for base_url in candidate_urls:
+        page = 1
+        got_success = False
+        while True:
+            resp = session.get(f"{base_url}&page={page}", timeout=30)
+            if resp.status_code != 200:
+                break
+            got_success = True
+            data = resp.json()
+            if not isinstance(data, list) or not data:
+                break
+            for r in data:
+                if r.get("archived", False):
+                    continue
+                owner_login = (r.get("owner") or {}).get("login", org)
+                if owner_login.lower() != org.lower():
+                    continue
+                full_name = r.get("full_name", f"{org}/{r['name']}")
+                if full_name in seen:
+                    continue
+                seen.add(full_name)
+                repos.append({
+                    "name": r["name"],
+                    "full_name": full_name,
+                    "html_url": r.get("html_url", f"https://github.com/{full_name}"),
+                    "private": r.get("private", False)
+                })
+            if len(data) < 100:
+                break
+            page += 1
+        if got_success:
+            return repos
+
     if shutil.which("gh"):
         try:
             cmd = ["gh", "repo", "list", org, "--no-archived", "--limit", "200", "--json", "name,isPrivate,url,isArchived"]
             proc = subprocess.run(cmd, capture_output=True, text=True, check=True)
             data = json.loads(proc.stdout)
-            repos = []
             for item in data:
                 if item.get("isArchived", False):
                     continue
@@ -166,40 +222,8 @@ def fetch_org_repos(session: requests.Session, org: str):
                 })
             return repos
         except Exception as e:
-            print(f"Notice: gh repo list failed for {org} ({e}), falling back to REST API...", file=sys.stderr)
+            print(f"Notice: gh repo list failed for {org} ({e})", file=sys.stderr)
 
-    repos = []
-    page = 1
-    while True:
-        if org == "wenchiehlee":
-            url = f"https://api.github.com/user/repos?affiliation=owner&per_page=100&page={page}"
-        else:
-            url = f"https://api.github.com/orgs/{org}/repos?type=all&per_page=100&page={page}"
-            
-        resp = session.get(url)
-        if resp.status_code != 200:
-            url = f"https://api.github.com/users/{org}/repos?per_page=100&page={page}"
-            resp = session.get(url)
-            
-        if resp.status_code != 200:
-            print(f"Warning: Failed to fetch repos for {org} (HTTP {resp.status_code}): {resp.text}", file=sys.stderr)
-            break
-            
-        data = resp.json()
-        if not data:
-            break
-        for r in data:
-            if r.get("archived", False):
-                continue
-            repos.append({
-                "name": r["name"],
-                "full_name": r.get("full_name", f"{org}/{r['name']}"),
-                "html_url": r.get("html_url", f"https://github.com/{org}/{r['name']}"),
-                "private": r.get("private", False)
-            })
-        if len(data) < 100:
-            break
-        page += 1
     return repos
 
 def get_run_annotations(session: requests.Session, full_name: str, run_id) -> list:
@@ -562,7 +586,7 @@ def scan_ecosystem():
     all_repo_targets = []
     print("[*] Fetching active repository manifests across 7 organizations...")
     for org in TARGET_ORGS:
-        repos = fetch_org_repos(session, org)
+        repos = fetch_org_repos(org_sessions.get(org, session), org)
         for r in repos:
             all_repo_targets.append((org, r))
         summary_data["orgs"][org] = {
@@ -742,6 +766,10 @@ def scan_ecosystem():
                 for item in summary_data["security_telemetry"]["repos_without_secret_scanning"]:
                     if item["repo"] in srg_repos:
                         item["self_hosted_scan"] = srg_repos[item["repo"]]
+                for odata in summary_data["orgs"].values():
+                    for repo_obj in odata.get("repos", []):
+                        if repo_obj["full_name"] in srg_repos:
+                            repo_obj["self_hosted_scan"] = srg_repos[repo_obj["full_name"]]
                 print(
                     f"[*] Loaded SecureRepoGuard private scan summary: "
                     f"{srg_data.get('scanned_count', 0)}/{srg_data.get('total_private_repos', 0)} private repos"
@@ -1068,6 +1096,39 @@ def generate_markdown(data) -> str:
     else:
         lines.append("> ✅ **目前全域所有活躍儲存庫無任何待處置安全漏洞或品質警報。**")
         lines.append("")
+
+    # Private Repo Security Review (SecureRepoGuard: Gitleaks + Trivy)
+    srg_repos_md = srg.get("repos") or {}
+    if srg_repos_md:
+        priv_findings_md = []
+        for rname, rinfo in srg_repos_md.items():
+            sc = rinfo.get("secret_findings_total", 0)
+            tv = rinfo.get("trivy_vuln") or {}
+            tm = rinfo.get("trivy_misconfig") or {}
+            vc, vh = tv.get("critical", 0), tv.get("high", 0)
+            mc = tm.get("critical", 0) + tm.get("high", 0)
+            if sc > 0 or vc > 0 or vh > 0 or mc > 0:
+                priv_findings_md.append((rname, sc, vc, vh, mc, rinfo))
+        priv_findings_md.sort(key=lambda x: (-x[1], -x[2], -x[3], -x[4], x[0].lower()))
+        lines.append(f"#### 🔒 Private 庫資安審查（SecureRepoGuard · Gitleaks + Trivy · {srg.get('scanned_count', 0)}/{srg.get('total_private_repos', 0)} 庫已掃描）")
+        lines.append("")
+        if priv_findings_md:
+            lines.append("| # | Private 儲存庫 | Gitleaks / 秘密 | Trivy 漏洞 (C/H/M/L) | Trivy 設定 (C/H) | 詳細報告 |")
+            lines.append("|---|---|:---:|:---:|:---:|:---:|")
+            for idx, (rname, sc, vc, vh, mc, rinfo) in enumerate(priv_findings_md, 1):
+                tv = rinfo.get("trivy_vuln") or {}
+                tm = rinfo.get("trivy_misconfig") or {}
+                sec_col = f"🔑 **{sc}**" if sc > 0 else "0"
+                vuln_col = f"`{tv.get('critical',0)}/{tv.get('high',0)}/{tv.get('medium',0)}/{tv.get('low',0)}`"
+                misc_col = f"`{tm.get('critical',0)}/{tm.get('high',0)}`"
+                lines.append(
+                    f"| {idx} | [{rname}](https://github.com/{rname}) | {sec_col} | {vuln_col} | {misc_col} | "
+                    f"[私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |"
+                )
+            lines.append("")
+        else:
+            lines.append("> ✅ **所有已掃描 Private 庫均無疑似秘密外洩或高/危漏洞。**")
+            lines.append("")
 
     lines.append("---")
     lines.append("")
