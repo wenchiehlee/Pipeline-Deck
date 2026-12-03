@@ -21,7 +21,7 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **109 個活躍儲存庫**（排除已封存庫），其中 **77 個儲存庫** 具備自動化工作流，累計運行 **240 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **79 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-03 08:12:21 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **109 個活躍儲存庫**（排除已封存庫），其中 **77 個儲存庫** 具備自動化工作流，累計運行 **240 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **79 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-03 14:02:06 UTC`）
 >
 > 🎯 **北極星核心維運指標 (North Star Quartet)**：**`240 / 77 / 0 / 2`**（**240** 個工作流程 YAML · **77** 個活躍 Actions 庫 · **0** 個嚴重警報 · **2** 個異常警告）
 
@@ -29,14 +29,14 @@
 
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 32 | 20 | **95** | 2 | 5 | **3** |
-| [`wenchiehlee`](https://github.com/wenchiehlee) | 34 | 32 | **79** | 9 | 32 | 0 |
-| [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 25 | 11 | **35** | 4 | 24 | 0 |
+| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 32 | 20 | **95** | 2 | 5 | **56** |
+| [`wenchiehlee`](https://github.com/wenchiehlee) | 34 | 32 | **79** | 9 | 32 | **233** |
+| [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 25 | 11 | **35** | 4 | 24 | **100** |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | **2** |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 1 | 0 | **0** | 1 | 1 | 0 |
-| **全域總計** | **109** | **77** | **240 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **79 庫** | **5 處** |
+| **全域總計** | **109** | **77** | **240 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **79 庫** | **391 處** |
 
 ---
 
@@ -57,35 +57,36 @@
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
-- **Runner 環境告警**：`2` 筆，影響 `2` 個儲存庫 / `2` 個排程工作流程
+- **Runner 環境告警**：`0` 筆，影響 `0` 個儲存庫 / `0` 個排程工作流程
 
-| # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
-|---|:---:|---|:---:|:---:|
-| 1 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@latest. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
-| 2 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
+> ✅ **常態排程最新一次執行中未偵測到任何 Runner 環境告警。**
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`21` 筆，影響 `7` 個儲存庫 / `7` 個排程工作流程
+- **腳本執行告警／失敗**：`17` 筆，影響 `8` 個儲存庫 / `9` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
 | 1 | 🔴 failure | Process completed with exit code 1. | 6 | 5 |
 | 2 | 🔴 failure | 464 valuation chart rows are broken or stale | 1 | 1 |
 | 3 | ⚠️ warning | CSV timestamp health warning: stale=2, broken=0 | 1 | 1 |
-| 4 | ⚠️ warning | Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell | 1 | 1 |
-| 5 | 🔴 failure | [CDP] 無法連線至任何 CDP 端點: ['http://10.222.0.10:9222', 'http://CHROMIUM:9222', 'http://chromium:9222', 'http://100.110.72.104:9222', 'http://192.168.31.101:9222', 'http://172.21.0.1:9222', 'http://127.0.0.1:9222'] | 1 | 1 |
-| 6 | ⚠️ warning | fetch timed out after 240s for ai-note-101; skipping for this run | 1 | 1 |
-| 7 | ⚠️ warning | fetch timed out after 240s for fubonsec; skipping for this run | 1 | 1 |
+| 4 | 🔴 failure | Command failed: git push https://***@github.com/wenchiehlee-money/biztrends.TW.git --force
+To https://github.com/wenchiehlee-money/biztrends.TW.git
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 7e9107fd61eaeadc369632b1fb88c7b741766cfd but expected b890ff792f9b3b7f0cb1bf0371ecce45b8a5268d)
+error: failed to push some refs to 'https://github.com/wenchiehlee-money/biztrends.TW.git'
+ | 1 | 1 |
+| 5 | 🔴 failure | Command failed: git push https://***@github.com/wenchiehlee-money/biztrends.TW.git --force
+To https://github.com/wenchiehlee-money/biztrends.TW.git
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at aabb1f33b78dc643297ea0fe3650014c724db2fe but expected 227e5f05d2a9e8931d38657f68cb596c251acaaf)
+error: failed to push some refs to 'https://github.com/wenchiehlee-money/biztrends.TW.git'
+ | 1 | 1 |
+| 6 | ⚠️ warning | Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell | 1 | 1 |
+| 7 | 🔴 failure | [CDP] 無法連線至任何 CDP 端點: ['http://10.222.0.10:9222', 'http://CHROMIUM:9222', 'http://chromium:9222', 'http://100.110.72.104:9222', 'http://192.168.31.101:9222', 'http://172.21.0.1:9222', 'http://127.0.0.1:9222'] | 1 | 1 |
 | 8 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
-| 9 | ⚠️ warning | fetch timed out after 240s for smartmonthly-bw; skipping for this run | 1 | 1 |
-| 10 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCOXeXCmNvxPrX-EvGzUPOFA; skipping for this run | 1 | 1 |
-| 11 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run | 1 | 1 |
-| 12 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
-| 13 | ⚠️ warning | fetch timed out after 240s for wealth1974; skipping for this run | 1 | 1 |
-| 14 | ⚠️ warning | fetch timed out after 240s for x; skipping for this run | 1 | 1 |
-| 15 | ⚠️ warning | fetch timed out after 240s for yutinghaofinance; skipping for this run | 1 | 1 |
-| 16 | ℹ️ notice | hit MAX_KEYFRAME_VIDEOS_PER_RUN=15, leaving the rest of the backlog for the next run | 1 | 1 |
+| 9 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
+| 10 | ⚠️ warning | fetch timed out after 240s for wealth1974; skipping for this run | 1 | 1 |
+| 11 | ℹ️ notice | hit MAX_KEYFRAME_VIDEOS_PER_RUN=15, leaving the rest of the backlog for the next run | 1 | 1 |
+| 12 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
 
 ---
 
@@ -129,10 +130,10 @@
 
 ### 🛡️ 全域資安防護、Dependabot 與代碼品質觀測 (Security Posture & Code Quality)
 
-- **秘密掃描防護 (Secret Scanning)**：`79` 個儲存庫啟用
+- **秘密掃描防護 (Secret Scanning)**：`79 / 79` Public 庫啟用（總計 `79` 庫；另 `30` 個 Private 庫需 GHAS 付費授權）
 - **阻擋推送防護 (Push Protection)**：`79` 個儲存庫啟用
-- **Dependabot 自動安全修正**：`49` 個儲存庫啟用
-- **Dependabot 待修復警報**：`5` 處（🔴 2 嚴重 · 🟠 1 高度 · 🟡 2 中度 · 🔵 0 低度）
+- **Dependabot 自動安全修正**：`79 / 79` Public 庫啟用（總計 `79` 庫）
+- **Dependabot 待修復警報**：`391` 處（🔴 32 嚴重 · 🟠 194 高度 · 🟡 144 中度 · 🔵 21 低度）
 - **CodeQL 代碼品質與安全漏洞**：`0` 處（🔴 0 嚴重 · 🟠 0 高度 · 🟡 0 中度 · 🔵 0 低度）
 - **惡意代碼與外洩警報 (Malware / Leaks)**：`0` 處
 
@@ -140,9 +141,17 @@
 
 | # | 組織 / 儲存庫 | Dependabot 警報 | CodeQL 漏洞 | 惡意代碼 | 嚴重等級分佈 (Crit/High/Med/Low) | 安全儀表板直達 |
 |---|---|:---:|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **3** | 0 | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TravelAPP/security) |
-| 2 | [wenchiehlee-investment/ConceptStocks](https://github.com/wenchiehlee-investment/ConceptStocks) | **1** | 0 | 0 | `🔴 1 · 🟠 0 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/ConceptStocks/security) |
-| 3 | [wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo](https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo) | **1** | 0 | 0 | `🔴 1 · 🟠 0 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security) |
+| 1 | [wenchiehlee-money/local-workspace-mcp](https://github.com/wenchiehlee-money/local-workspace-mcp) | **100** | 0 | 0 | `🔴 7 · 🟠 43 · 🟡 45 · 🔵 5` | [Security ↗](https://github.com/wenchiehlee-money/local-workspace-mcp/security) |
+| 2 | [wenchiehlee/gsheet.action](https://github.com/wenchiehlee/gsheet.action) | **100** | 0 | 0 | `🔴 6 · 🟠 50 · 🟡 34 · 🔵 10` | [Security ↗](https://github.com/wenchiehlee/gsheet.action/security) |
+| 3 | [wenchiehlee/repo-file-sync-action](https://github.com/wenchiehlee/repo-file-sync-action) | **79** | 0 | 0 | `🔴 9 · 🟠 40 · 🟡 26 · 🔵 4` | [Security ↗](https://github.com/wenchiehlee/repo-file-sync-action/security) |
+| 4 | [wenchiehlee/actions-readme-feed](https://github.com/wenchiehlee/actions-readme-feed) | **50** | 0 | 0 | `🔴 1 · 🟠 31 · 🟡 16 · 🔵 2` | [Security ↗](https://github.com/wenchiehlee/actions-readme-feed/security) |
+| 5 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | **48** | 0 | 0 | `🔴 6 · 🟠 28 · 🟡 14 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security) |
+| 6 | [wenchiehlee/shell_gpt](https://github.com/wenchiehlee/shell_gpt) | **4** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 4 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/shell_gpt/security) |
+| 7 | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **4** | 0 | 0 | `🔴 1 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/Llm-Cli-APIServer/security) |
+| 8 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **3** | 0 | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TravelAPP/security) |
+| 9 | [wenchiehlee-investment/ConceptStocks](https://github.com/wenchiehlee-investment/ConceptStocks) | **1** | 0 | 0 | `🔴 1 · 🟠 0 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/ConceptStocks/security) |
+| 10 | [wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo](https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo) | **1** | 0 | 0 | `🔴 1 · 🟠 0 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security) |
+| 11 | [ZhongZheng782/Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/Synology-Photo-Tagger/security) |
 
 ---
 
@@ -155,10 +164,10 @@
 | 3 | [andy](https://github.com/ZhongZheng782/andy) | **10** | - | ⚪ 預設 | 0 | `action-runner.yml`, `calibrate-esc.yml`, `car-test.yml`, `diagnose-reverse.yml`, `runner-monitor.yml`, `setup-donkeycar-env.yml`, `setup-nginx-proxy.yml`, `setup-tailscale-funnel.yml`, `shutdown.yml`, `start-driving.yml` |
 | 4 | [HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | **10** | - | ⚪ 預設 | 0 | `check-ha-logs.yml`, `check-timetree.yml`, `configure-ha-hacs-xiaomi.yml`, `deploy-homeassistant-synology.yml`, `diagnose-lg-thinq.yml`, `diagnose-timetree-notify.yml`, `diagnose-washer-events.yml`, `update-uptimerobot-readme.yml`, `update-washer-readme.yml`, `update-xiaomi-miot-readme.yml` |
 | 5 | [wenchiehlee.quickconnect.to](https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to) | **8** | - | ⚪ 預設 | 0 | `action-runner.yml`, `portal-pages-deploy.yml`, `reboot.yml`, `setup-nas-reverse-proxy.yml`, `setup-tailscale-funnel.yml`, `sync-ddns-table.yml`, `sync-nginx-conf.yml`, `update-uptimerobot-readme.yml` |
-| 6 | [Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **5** | - | ⚪ 預設 | 0 | `deploy-synology-nas.yml`, `docker-publish.yml`, `stop-nas.yml`, `update-stats.yml`, `upgrade-python-runtime.yml` |
-| 7 | [Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | **5** | [🟢 built](https://zhongzheng782.github.io/Synology-Photo-Tagger/) | 🛡️ 啟用 | 0 | `deploy-pages.yml`, `probe-synology-photos-api.yml`, `probe-tailnet-mlx.yml`, `publish-image.yml`, `scout-image.yml` |
+| 6 | [Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **5** | - | ⚪ 預設 | ⚠️ **4** | `deploy-synology-nas.yml`, `docker-publish.yml`, `stop-nas.yml`, `update-stats.yml`, `upgrade-python-runtime.yml` |
+| 7 | [Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | **5** | [🟢 built](https://zhongzheng782.github.io/Synology-Photo-Tagger/) | 🛡️ 啟用 | ⚠️ **1** | `deploy-pages.yml`, `probe-synology-photos-api.yml`, `probe-tailnet-mlx.yml`, `publish-image.yml`, `scout-image.yml` |
 | 8 | [wenchiehlee.quickconnect.to-Container.Manager](https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager) | **5** | - | ⚪ 預設 | 0 | `actions.yml`, `authorize-ssh-key.yml`, `connect-cdp-net.yml`, `deploy-on-change.yml`, `deploy.yml` |
-| 9 | [YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | **5** | [🟢 built](https://zhongzheng782.github.io/YoutubeAudio.Fetch/) | 🛡️ 啟用 | 0 | `daily-channel-fetch.yml`, `deploy-pages.yml`, `sync-to-biztrends.yml`, `update-readme-index.yml`, `update-source-settings.yml` |
+| 9 | [YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | **5** | [🟢 built](https://zhongzheng782.github.io/YoutubeAudio.Fetch/) | 🛡️ 啟用 | ⚠️ **48** | `daily-channel-fetch.yml`, `deploy-pages.yml`, `sync-to-biztrends.yml`, `update-readme-index.yml`, `update-source-settings.yml` |
 | 10 | [Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | **4** | - | 🛡️ 啟用 | 0 | `Actions-fetch-wayback.yaml`, `Actions-fetch.yaml`, `Actions-update-lists.yaml`, `sync-up-forecast.yml` |
 | 11 | [LineMonitoring](https://github.com/ZhongZheng782/LineMonitoring) | **3** | - | ⚪ 預設 | 0 | `collect-line-bot-logs.yml`, `deploy-synology-nas.yml`, `mac-runner-smoke.yml` |
 | 12 | [Python-Actions.GoodInfo.Analyzer](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer) | **2** | - | ⚪ 預設 | 0 | `hybrid-fetch-and-analyze.yml`, `sync.yaml` |
@@ -177,11 +186,11 @@
 | # | 儲存庫名稱 | YAML 數 | Pages 狀態 | 資安防護 | 待處置警報 | 工作流程 YAML 清單 |
 |---|---|:---:|:---:|:---:|:---:|---|
 | 1 | [GoogleSearch.Factset](https://github.com/wenchiehlee/GoogleSearch.Factset) | **7** | - | 🛡️ 啟用 | 0 | `Actions-process.yaml`, `Actions-quarantine-files.yaml`, `Actions-search.yaml`, `Actions-update-lists.yaml`, `sync-to-Analyzer.yml`, `sync-to-biztrends.yml`, `sync-up-配置檔案.yml` |
-| 2 | [repo-file-sync-action](https://github.com/wenchiehlee/repo-file-sync-action) | **5** | - | 🛡️ 啟用 | 0 | `dependabot.yml`, `latest-tag.yml`, `node.yml`, `release-scheduler.yml`, `release.yml` |
+| 2 | [repo-file-sync-action](https://github.com/wenchiehlee/repo-file-sync-action) | **5** | - | 🛡️ 啟用 | ⚠️ **79** | `dependabot.yml`, `latest-tag.yml`, `node.yml`, `release-scheduler.yml`, `release.yml` |
 | 3 | [mkdocs-investment](https://github.com/wenchiehlee/mkdocs-investment) | **4** | [🟢 built](https://wenchiehlee.github.io/mkdocs-investment/) | 🛡️ 啟用 | 0 | `deploy-pages.yml`, `mkdocs-deploy-gh-pages.yml`, `sync-up-名單清單.yml`, `sync-up-配置檔案.yml` |
 | 4 | [mkdocs-life](https://github.com/wenchiehlee/mkdocs-life) | **4** | [🟢 built](https://wenchiehlee.github.io/mkdocs-life/) | 🛡️ 啟用 | 0 | `deploy-pages.yml`, `mkdocs-deploy-gh-pages.yml`, `sync-up-名單清單.yml`, `sync-up-配置檔案.yml` |
-| 5 | [actions-readme-feed](https://github.com/wenchiehlee/actions-readme-feed) | **3** | - | 🛡️ 啟用 | 0 | `release.yml`, `test-and-run.yml`, `update-devcontainer.yml` |
-| 6 | [gsheet.action](https://github.com/wenchiehlee/gsheet.action) | **3** | - | 🛡️ 啟用 | 0 | `e2e.yml`, `semantic-release.yml`, `test-and-release.yml` |
+| 5 | [actions-readme-feed](https://github.com/wenchiehlee/actions-readme-feed) | **3** | - | 🛡️ 啟用 | ⚠️ **50** | `release.yml`, `test-and-run.yml`, `update-devcontainer.yml` |
+| 6 | [gsheet.action](https://github.com/wenchiehlee/gsheet.action) | **3** | - | 🛡️ 啟用 | ⚠️ **100** | `e2e.yml`, `semantic-release.yml`, `test-and-release.yml` |
 | 7 | [mcp-cli](https://github.com/wenchiehlee/mcp-cli) | **3** | - | 🛡️ 啟用 | 0 | `ci.yml`, `npm-publish.yml`, `release.yml` |
 | 8 | [mkdocs](https://github.com/wenchiehlee/mkdocs) | **3** | [🟢 built](https://wenchiehlee.github.io/mkdocs/) | 🛡️ 啟用 | 0 | `deploy-pages.yml`, `sync-up-名單清單.yml`, `sync-up-配置檔案.yml` |
 | 9 | [Python-Actions.FinMind](https://github.com/wenchiehlee/Python-Actions.FinMind) | **3** | - | 🛡️ 啟用 | 0 | `daily-finmind-status.yml`, `sync-to-biztrends.yml`, `sync-up-配置檔案.yml` |
@@ -207,7 +216,7 @@
 | 29 | [Python-Actions.ChatGPTAutomation](https://github.com/wenchiehlee/Python-Actions.ChatGPTAutomation) | **1** | - | 🛡️ 啟用 | 0 | `Actions.yaml` |
 | 30 | [Python.TWSE-History](https://github.com/wenchiehlee/Python.TWSE-History) | **1** | - | 🛡️ 啟用 | 0 | `TWSE-API-Action.yaml` |
 | 31 | [Selenium-Action.Goodinfo-Weekly](https://github.com/wenchiehlee/Selenium-Action.Goodinfo-Weekly) | **1** | - | ⚪ 預設 | 0 | `Selenium-Action_Template.yaml` |
-| 32 | [shell_gpt](https://github.com/wenchiehlee/shell_gpt) | **1** | - | 🛡️ 啟用 | 0 | `lint_test.yml` |
+| 32 | [shell_gpt](https://github.com/wenchiehlee/shell_gpt) | **1** | - | 🛡️ 啟用 | ⚠️ **4** | `lint_test.yml` |
 | - | *其餘 2 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
 ### 📁 `wenchiehlee-money` (11 個 Repo · 共 35 個 YAML)
@@ -222,7 +231,7 @@
 | 6 | [My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | **3** | [🟢 built](https://wenchiehlee-money.github.io/My-TW-Coverage/) | 🛡️ 啟用 | 0 | `daily_update.yml`, `pages.yml`, `sync_to_googlealertmanager.yml` |
 | 7 | [VIX](https://github.com/wenchiehlee-money/VIX) | **2** | [🟢 built](https://wenchiehlee-money.github.io/VIX/) | 🛡️ 啟用 | 0 | `sync.yml`, `update-vix-data.yml` |
 | 8 | [AI-Benchmark](https://github.com/wenchiehlee-money/AI-Benchmark) | **1** | - | 🛡️ 啟用 | 0 | `benchmark.yml` |
-| 9 | [local-workspace-mcp](https://github.com/wenchiehlee-money/local-workspace-mcp) | **1** | - | 🛡️ 啟用 | 0 | `test.yml` |
+| 9 | [local-workspace-mcp](https://github.com/wenchiehlee-money/local-workspace-mcp) | **1** | - | 🛡️ 啟用 | ⚠️ **100** | `test.yml` |
 | 10 | [skills](https://github.com/wenchiehlee-money/skills) | **1** | - | 🛡️ 啟用 | 0 | `update-skills-index.yml` |
 | 11 | [TaiwanLifeInsurance](https://github.com/wenchiehlee-money/TaiwanLifeInsurance) | **1** | - | 🛡️ 啟用 | 0 | `sync-to-biztrends.yml` |
 | - | *其餘 14 個 Repo* | 0 | - | - | - | *(無 Actions)* |
