@@ -21,22 +21,22 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **109 個活躍儲存庫**（排除已封存庫），其中 **77 個儲存庫** 具備自動化工作流，累計運行 **240 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **79 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-03 14:02:06 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **109 個活躍儲存庫**（排除已封存庫），其中 **78 個儲存庫** 具備自動化工作流，累計運行 **241 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **79 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-03 14:48:07 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`240 / 77 / 0 / 2`**（**240** 個工作流程 YAML · **77** 個活躍 Actions 庫 · **0** 個嚴重警報 · **2** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`241 / 78 / 0 / 2`**（**241** 個工作流程 YAML · **78** 個活躍 Actions 庫 · **0** 個嚴重警報 · **2** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 | [`ZhongZheng782`](https://github.com/ZhongZheng782) | 32 | 20 | **95** | 2 | 5 | **56** |
-| [`wenchiehlee`](https://github.com/wenchiehlee) | 34 | 32 | **79** | 9 | 32 | **233** |
+| [`wenchiehlee`](https://github.com/wenchiehlee) | 34 | 33 | **80** | 9 | 32 | **233** |
 | [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 25 | 11 | **35** | 4 | 24 | **100** |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | **2** |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 1 | 0 | **0** | 1 | 1 | 0 |
-| **全域總計** | **109** | **77** | **240 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **79 庫** | **391 處** |
+| **全域總計** | **109** | **78** | **241 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **79 庫** | **391 處** |
 
 ---
 
@@ -132,7 +132,8 @@ error: failed to push some refs to 'https://github.com/wenchiehlee-money/biztren
 
 - **秘密掃描防護 (Secret Scanning)**：`79 / 79` Public 庫啟用（總計 `79` 庫；另 `30` 個 Private 庫需 GHAS 付費授權）
 - **阻擋推送防護 (Push Protection)**：`79` 個儲存庫啟用
-- **Dependabot 自動安全修正**：`79 / 79` Public 庫啟用（總計 `79` 庫）
+- **Dependabot 自動安全修正**：`109` 個儲存庫啟用（Public `79 / 79` · Private `30 / 30`）
+- **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`37 / 37` Private 庫已覆蓋（秘密外洩 `6` 處 · Trivy 高/危漏洞 `16` Crit / `72` High · 設定風險 `6` 處）
 - **Dependabot 待修復警報**：`391` 處（🔴 32 嚴重 · 🟠 194 高度 · 🟡 144 中度 · 🔵 21 低度）
 - **CodeQL 代碼品質與安全漏洞**：`0` 處（🔴 0 嚴重 · 🟠 0 高度 · 🟡 0 中度 · 🔵 0 低度）
 - **惡意代碼與外洩警報 (Malware / Leaks)**：`0` 處
@@ -181,7 +182,7 @@ error: failed to push some refs to 'https://github.com/wenchiehlee-money/biztren
 | 20 | [TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **1** | - | ⚪ 預設 | ⚠️ **3** | `deploy-synology-nas.yml` |
 | - | *其餘 12 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
-### 📁 `wenchiehlee` (32 個 Repo · 共 79 個 YAML)
+### 📁 `wenchiehlee` (33 個 Repo · 共 80 個 YAML)
 
 | # | 儲存庫名稱 | YAML 數 | Pages 狀態 | 資安防護 | 待處置警報 | 工作流程 YAML 清單 |
 |---|---|:---:|:---:|:---:|:---:|---|
@@ -215,9 +216,10 @@ error: failed to push some refs to 'https://github.com/wenchiehlee-money/biztren
 | 28 | [Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | **1** | [🟢 built](https://wenchiehlee.github.io/Pipeline-Deck/) | 🛡️ 啟用 | 0 | `deploy-pages.yml` |
 | 29 | [Python-Actions.ChatGPTAutomation](https://github.com/wenchiehlee/Python-Actions.ChatGPTAutomation) | **1** | - | 🛡️ 啟用 | 0 | `Actions.yaml` |
 | 30 | [Python.TWSE-History](https://github.com/wenchiehlee/Python.TWSE-History) | **1** | - | 🛡️ 啟用 | 0 | `TWSE-API-Action.yaml` |
-| 31 | [Selenium-Action.Goodinfo-Weekly](https://github.com/wenchiehlee/Selenium-Action.Goodinfo-Weekly) | **1** | - | ⚪ 預設 | 0 | `Selenium-Action_Template.yaml` |
-| 32 | [shell_gpt](https://github.com/wenchiehlee/shell_gpt) | **1** | - | 🛡️ 啟用 | ⚠️ **4** | `lint_test.yml` |
-| - | *其餘 2 個 Repo* | 0 | - | - | - | *(無 Actions)* |
+| 31 | [SecureRepoGuard](https://github.com/wenchiehlee/SecureRepoGuard) | **1** | - | ⚪ 預設 | 0 | `daily-private-security-scan.yml` |
+| 32 | [Selenium-Action.Goodinfo-Weekly](https://github.com/wenchiehlee/Selenium-Action.Goodinfo-Weekly) | **1** | - | ⚪ 預設 | 0 | `Selenium-Action_Template.yaml` |
+| 33 | [shell_gpt](https://github.com/wenchiehlee/shell_gpt) | **1** | - | 🛡️ 啟用 | ⚠️ **4** | `lint_test.yml` |
+| - | *其餘 1 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
 ### 📁 `wenchiehlee-money` (11 個 Repo · 共 35 個 YAML)
 

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T14:00:25.437816+00:00",
+  "generated_at": "2026-12-03T14:46:40.637869+00:00",
   "total_repos": 109,
-  "total_repos_with_actions": 77,
-  "total_workflows": 240,
+  "total_repos_with_actions": 78,
+  "total_workflows": 241,
   "scheduled_telemetry": {
     "total_monitored_schedules": 66,
     "critical_consecutive_4_count": 0,
@@ -508,9 +508,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "workflow_dispatch",
-        "latest_run_at": "2026-12-03T04:16:34Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/47034014825",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-03T14:45:39Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/47130389668",
         "annotations": []
       },
       {
@@ -820,9 +820,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "workflow_dispatch",
-        "latest_run_at": "2026-12-03T08:10:47Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47064209359",
+        "latest_event": "push",
+        "latest_run_at": "2026-12-03T14:00:16Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47121751438",
         "annotations": []
       },
       {
@@ -1184,7 +1184,7 @@
     "private_repo_count": 30,
     "secret_scanning_enabled_count": 79,
     "push_protection_enabled_count": 79,
-    "dependabot_updates_enabled_count": 79,
+    "dependabot_updates_enabled_count": 109,
     "public_secret_scanning_enabled_count": 79,
     "public_push_protection_enabled_count": 79,
     "public_dependabot_updates_enabled_count": 79,
@@ -4214,7 +4214,33 @@
         "html_url": "https://github.com/wenchiehlee-money/biztrends.TW",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee-money",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:37:03.745513+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 1,
+            "critical": 1,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "wenchiehlee/SecureRepoGuard",
@@ -4223,7 +4249,33 @@
         "html_url": "https://github.com/wenchiehlee/SecureRepoGuard",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:33.800114+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "wenchiehlee/Selenium-Action.Goodinfo-Weekly",
@@ -4232,7 +4284,33 @@
         "html_url": "https://github.com/wenchiehlee/Selenium-Action.Goodinfo-Weekly",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:37.502005+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/AI-Usage",
@@ -4241,7 +4319,33 @@
         "html_url": "https://github.com/ZhongZheng782/AI-Usage",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:40.821380+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/andy",
@@ -4250,7 +4354,33 @@
         "html_url": "https://github.com/ZhongZheng782/andy",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:44.233827+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/Book-Deck",
@@ -4259,7 +4389,33 @@
         "html_url": "https://github.com/ZhongZheng782/Book-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:51.730557+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/FamilyHealthyCheck",
@@ -4268,7 +4424,33 @@
         "html_url": "https://github.com/ZhongZheng782/FamilyHealthyCheck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:55.352310+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/GoogleAnalytics",
@@ -4277,7 +4459,33 @@
         "html_url": "https://github.com/ZhongZheng782/GoogleAnalytics",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:04.335400+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/GoogleSheet.ZhongZheng782",
@@ -4286,7 +4494,33 @@
         "html_url": "https://github.com/ZhongZheng782/GoogleSheet.ZhongZheng782",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:08.100597+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/HomeAssistant",
@@ -4295,7 +4529,33 @@
         "html_url": "https://github.com/ZhongZheng782/HomeAssistant",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:42:11.423227+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 4,
+            "critical": 0,
+            "high": 2,
+            "medium": 0,
+            "low": 2
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/invoices",
@@ -4304,7 +4564,33 @@
         "html_url": "https://github.com/ZhongZheng782/invoices",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:20.572345+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/LineMonitoring",
@@ -4313,7 +4599,33 @@
         "html_url": "https://github.com/ZhongZheng782/LineMonitoring",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:42:23.932352+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 2,
+            "critical": 0,
+            "high": 1,
+            "medium": 0,
+            "low": 1
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/LinePriceBot",
@@ -4322,7 +4634,33 @@
         "html_url": "https://github.com/ZhongZheng782/LinePriceBot",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:42:27.603345+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 2,
+            "critical": 0,
+            "high": 1,
+            "medium": 0,
+            "low": 1
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/LineStockBot",
@@ -4331,7 +4669,33 @@
         "html_url": "https://github.com/ZhongZheng782/LineStockBot",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:30.955138+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/Llm-Cli-APIServer",
@@ -4340,7 +4704,33 @@
         "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:42:34.218294+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 5,
+            "critical": 1,
+            "high": 1,
+            "medium": 3,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 6,
+            "critical": 0,
+            "high": 2,
+            "medium": 1,
+            "low": 3
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/Logo_Icon",
@@ -4349,7 +4739,33 @@
         "html_url": "https://github.com/ZhongZheng782/Logo_Icon",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:39.678966+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/Mac-mini",
@@ -4358,7 +4774,33 @@
         "html_url": "https://github.com/ZhongZheng782/Mac-mini",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:43.351213+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/Mail-Deck",
@@ -4367,7 +4809,33 @@
         "html_url": "https://github.com/ZhongZheng782/Mail-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:08.959674+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/Music-Deck",
@@ -4376,7 +4844,33 @@
         "html_url": "https://github.com/ZhongZheng782/Music-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:12.934369+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/NASearch",
@@ -4385,7 +4879,33 @@
         "html_url": "https://github.com/ZhongZheng782/NASearch",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:17.211291+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/Photo-Deck",
@@ -4394,7 +4914,33 @@
         "html_url": "https://github.com/ZhongZheng782/Photo-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:20.876171+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/PostgraduateEntrancePath",
@@ -4403,7 +4949,33 @@
         "html_url": "https://github.com/ZhongZheng782/PostgraduateEntrancePath",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:28.061342+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
@@ -4412,7 +4984,33 @@
         "html_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:31.784712+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/repo-map",
@@ -4421,7 +5019,33 @@
         "html_url": "https://github.com/ZhongZheng782/repo-map",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:45:04.119623+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/TravelAPP",
@@ -4430,7 +5054,33 @@
         "html_url": "https://github.com/ZhongZheng782/TravelAPP",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:45:08.319145+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 4,
+            "critical": 0,
+            "high": 1,
+            "medium": 3,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 1,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 1
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/TW.LandWatcher",
@@ -4439,7 +5089,33 @@
         "html_url": "https://github.com/ZhongZheng782/TW.LandWatcher",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:45:13.183031+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/VirtualWriter",
@@ -4448,7 +5124,33 @@
         "html_url": "https://github.com/ZhongZheng782/VirtualWriter",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:45:16.749175+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/wenchiehlee.quickconnect.to",
@@ -4457,7 +5159,33 @@
         "html_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:45:20.080788+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 2,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 2,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager",
@@ -4466,7 +5194,33 @@
         "html_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:45:24.232259+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 4,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 4,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "ZhongZheng782/Workspace-Admin",
@@ -4475,10 +5229,1017 @@
         "html_url": "https://github.com/ZhongZheng782/Workspace-Admin",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "enabled",
+        "self_hosted_scan": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:45:28.193204+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       }
     ],
-    "public_repos_without_dependabot_updates": []
+    "public_repos_without_dependabot_updates": [],
+    "private_self_hosted_scan": {
+      "generated_at": "2026-12-03T14:45:31.503660+00:00",
+      "scanners": [
+        "gitleaks",
+        "trivy"
+      ],
+      "gitleaks_version": "8.30.1",
+      "trivy_version": "Version: 0.77.0",
+      "total_private_repos": 37,
+      "scanned_count": 37,
+      "clean_secret_count": 35,
+      "repos_with_secret_findings": 2,
+      "total_secret_findings": 6,
+      "total_trivy_vuln_critical": 16,
+      "total_trivy_vuln_high": 72,
+      "total_trivy_misconfig_high_crit": 6,
+      "repos": {
+        "ZhongZheng782/AI-Usage": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:40.821380+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/Book-Deck": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:51.730557+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/FamilyHealthyCheck": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:55.352310+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/GoogleAnalytics": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:04.335400+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/GoogleSheet.ZhongZheng782": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:08.100597+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/HomeAssistant": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:42:11.423227+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 4,
+            "critical": 0,
+            "high": 2,
+            "medium": 0,
+            "low": 2
+          }
+        },
+        "ZhongZheng782/LineMonitoring": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:42:23.932352+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 2,
+            "critical": 0,
+            "high": 1,
+            "medium": 0,
+            "low": 1
+          }
+        },
+        "ZhongZheng782/LinePriceBot": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:42:27.603345+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 2,
+            "critical": 0,
+            "high": 1,
+            "medium": 0,
+            "low": 1
+          }
+        },
+        "ZhongZheng782/LineStockBot": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:30.955138+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/Llm-Cli-APIServer": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:42:34.218294+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 5,
+            "critical": 1,
+            "high": 1,
+            "medium": 3,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 6,
+            "critical": 0,
+            "high": 2,
+            "medium": 1,
+            "low": 3
+          }
+        },
+        "ZhongZheng782/Logo_Icon": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:39.678966+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/Mac-mini": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:43.351213+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/Mail-Deck": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:08.959674+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/Music-Deck": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:12.934369+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/NASearch": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:17.211291+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/Photo-Deck": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:20.876171+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/PostgraduateEntrancePath": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:28.061342+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/Python-Actions.GoodInfo.Analyzer": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:44:31.784712+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/TW.LandWatcher": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:45:13.183031+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/TravelAPP": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:45:08.319145+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 4,
+            "critical": 0,
+            "high": 1,
+            "medium": 3,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 1,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 1
+          }
+        },
+        "ZhongZheng782/VirtualWriter": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:45:16.749175+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/Workspace-Admin": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:45:28.193204+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/andy": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:44.233827+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/invoices": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:42:20.572345+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/repo-map": {
+          "org": "ZhongZheng782",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:45:04.119623+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/wenchiehlee.quickconnect.to": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:45:20.080788+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 2,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 2,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager": {
+          "org": "ZhongZheng782",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:45:24.232259+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 4,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 4,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis": {
+          "org": "wenchiehlee-investment",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:36:54.177390+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude": {
+          "org": "wenchiehlee-investment",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:36:59.732061+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-money/ChatGPT": {
+          "org": "wenchiehlee-money",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:38:10.224345+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-money/Miz.Fetch": {
+          "org": "wenchiehlee-money",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:38:15.265983+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-money/TAIEX.TW": {
+          "org": "wenchiehlee-money",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:08.501621+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-money/TW-institutional-investment-theses": {
+          "org": "wenchiehlee-money",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:41:14.409432+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 52,
+            "critical": 7,
+            "high": 30,
+            "medium": 15,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-money/TW-institutional-research": {
+          "org": "wenchiehlee-money",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:41:18.798896+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 70,
+            "critical": 7,
+            "high": 40,
+            "medium": 22,
+            "low": 1
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-money/biztrends.TW": {
+          "org": "wenchiehlee-money",
+          "status": "findings",
+          "scanned_at": "2026-12-03T14:37:03.745513+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 1,
+            "critical": 1,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee/SecureRepoGuard": {
+          "org": "wenchiehlee",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:33.800114+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee/Selenium-Action.Goodinfo-Weekly": {
+          "org": "wenchiehlee",
+          "status": "clean",
+          "scanned_at": "2026-12-03T14:41:37.502005+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
+      }
+    }
   },
   "runner_telemetry": {
     "total_annotation_count": 17,
@@ -4954,7 +6715,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -5025,7 +6786,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -5093,7 +6854,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -5187,7 +6948,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -5279,7 +7040,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -5342,7 +7103,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -5491,7 +7252,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6064,7 +7825,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6157,7 +7918,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6289,7 +8050,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6348,7 +8109,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6407,7 +8168,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6511,7 +8272,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6556,7 +8317,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6601,7 +8362,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6666,7 +8427,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6709,7 +8470,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6752,7 +8513,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6795,7 +8556,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6838,7 +8599,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6881,7 +8642,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6924,7 +8685,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -6967,7 +8728,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -7010,7 +8771,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -7053,7 +8814,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -7096,7 +8857,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -7139,7 +8900,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -7168,8 +8929,8 @@
     },
     "wenchiehlee": {
       "total_repos": 34,
-      "repos_with_actions": 32,
-      "total_workflows": 79,
+      "repos_with_actions": 33,
+      "total_workflows": 80,
       "repos": [
         {
           "org": "wenchiehlee",
@@ -10286,9 +12047,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "workflow_dispatch",
-              "latest_run_at": "2026-12-03T08:10:47Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47064209359",
+              "latest_event": "push",
+              "latest_run_at": "2026-12-03T14:00:16Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47121751438",
               "annotations": []
             }
           ],
@@ -10418,6 +12179,51 @@
         },
         {
           "org": "wenchiehlee",
+          "name": "SecureRepoGuard",
+          "full_name": "wenchiehlee/SecureRepoGuard",
+          "html_url": "https://github.com/wenchiehlee/SecureRepoGuard",
+          "is_private": true,
+          "workflow_count": 1,
+          "workflows": [
+            "daily-private-security-scan.yml"
+          ],
+          "schedules": [],
+          "pages": {
+            "enabled": false,
+            "url": null,
+            "status": null,
+            "build_type": null
+          },
+          "security": {
+            "secret_scanning": "disabled",
+            "push_protection": "disabled",
+            "dependabot_updates": "enabled"
+          },
+          "alerts": {
+            "dependabot": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "code_scanning": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0,
+              "items": []
+            },
+            "malware": {
+              "total": 0,
+              "items": []
+            }
+          }
+        },
+        {
+          "org": "wenchiehlee",
           "name": "Selenium-Action.Goodinfo-Weekly",
           "full_name": "wenchiehlee/Selenium-Action.Goodinfo-Weekly",
           "html_url": "https://github.com/wenchiehlee/Selenium-Action.Goodinfo-Weekly",
@@ -10436,7 +12242,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -10577,49 +12383,6 @@
               "items": []
             }
           }
-        },
-        {
-          "org": "wenchiehlee",
-          "name": "SecureRepoGuard",
-          "full_name": "wenchiehlee/SecureRepoGuard",
-          "html_url": "https://github.com/wenchiehlee/SecureRepoGuard",
-          "is_private": true,
-          "workflow_count": 0,
-          "workflows": [],
-          "schedules": [],
-          "pages": {
-            "enabled": false,
-            "url": null,
-            "status": null,
-            "build_type": null
-          },
-          "security": {
-            "secret_scanning": "disabled",
-            "push_protection": "disabled",
-            "dependabot_updates": "disabled"
-          },
-          "alerts": {
-            "dependabot": {
-              "total": 0,
-              "critical": 0,
-              "high": 0,
-              "medium": 0,
-              "low": 0,
-              "items": []
-            },
-            "code_scanning": {
-              "total": 0,
-              "critical": 0,
-              "high": 0,
-              "medium": 0,
-              "low": 0,
-              "items": []
-            },
-            "malware": {
-              "total": 0,
-              "items": []
-            }
-          }
         }
       ]
     },
@@ -10713,7 +12476,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -12967,9 +14730,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "workflow_dispatch",
-              "latest_run_at": "2026-12-03T04:16:34Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/47034014825",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-03T14:45:39Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/47130389668",
               "annotations": []
             },
             {
