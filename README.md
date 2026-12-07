@@ -21,9 +21,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **112 個活躍儲存庫**（排除已封存庫），其中 **80 個儲存庫** 具備自動化工作流，累計運行 **242 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-07 02:15:42 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **111 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **241 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-07 03:56:40 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`242 / 80 / 7 / 1`**（**242** 個工作流程 YAML · **80** 個活躍 Actions 庫 · **7** 個嚴重警報 · **1** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`241 / 79 / 6 / 1`**（**241** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **6** 個嚴重警報 · **1** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -32,18 +32,18 @@
 | [`ZhongZheng782`](https://github.com/ZhongZheng782) | 32 | 21 | **96** | 2 | 5 | **55** |
 | [`wenchiehlee`](https://github.com/wenchiehlee) | 31 | 29 | **68** | 9 | 29 | 0 |
 | [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 29 | 14 | **45** | 4 | 23 | **122** |
-| [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 18 | 15 | **32** | 1 | 16 | **2** |
+| [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 17 | 14 | **31** | 1 | 16 | **2** |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 1 | 0 | **0** | 1 | 1 | 0 |
-| **全域總計** | **112** | **80** | **242 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **179 處** |
+| **全域總計** | **111** | **79** | **241 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **179 處** |
 
 ---
 
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
-- **常態排程監測總數**：`75` 個工作流程
-- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`7` 個
+- **常態排程監測總數**：`74` 個工作流程
+- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`6` 個
 - **⚠️ 異常警告（連續失敗 1~3 次）**：`1` 個
 - **🟢 正常運行（最新一次執行成功）**：`67` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
@@ -52,13 +52,12 @@
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis](https://github.com/wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis) | Taiwan Stock Market Price Ratio Analysis (v1.0.20) | `Actions.yaml` | **77 次** | `❌❌❌❌` | `2026-12-06T16:11:47` | [Run ↗](https://github.com/wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis/actions/runs/47671531297) |
-| 2 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Update README Status | `update-readme.yml` | **76 次** | `❌❌❌❌` | `2026-12-07T01:36:27` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47730118242) |
-| 3 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **47 次** | `❌❌❌❌` | `2026-12-06T02:29:54` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/47598514559) |
-| 4 | [wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude](https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude) | Model Training for GitHub Actions | `Actions.yaml` | **22 次** | `❌❌❌❌` | `2026-12-06T16:15:48` | [Run ↗](https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude/actions/runs/47671947929) |
-| 5 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Daily Data Gap Scan | `daily-gap-scan.yml` | **16 次** | `❌❌❌❌` | `2026-12-06T10:03:20` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47636364472) |
-| 6 | [ZhongZheng782/Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | Build and deploy Mail-Deck portal to Synology | `portal-pages-deploy.yml` | **6 次** | `❌❌❌❌` | `2026-12-07T01:04:54` | [Run ↗](https://github.com/ZhongZheng782/Mail-Deck/actions/runs/47726621751) |
-| 7 | [ZhongZheng782/Python-Actions.GoodInfo.Analyzer](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer) | Hybrid Scrape & Stage1 Extraction (main) | `hybrid-fetch-and-analyze.yml` | **6 次** | `❌❌❌❌` | `2026-12-06T21:23:30` | [Run ↗](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/47703604849) |
+| 1 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Update README Status | `update-readme.yml` | **76 次** | `❌❌❌❌` | `2026-12-07T01:36:27` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47730118242) |
+| 2 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **48 次** | `❌❌❌❌` | `2026-12-07T02:44:02` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/47737577662) |
+| 3 | [wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude](https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude) | Model Training for GitHub Actions | `Actions.yaml` | **22 次** | `❌❌❌❌` | `2026-12-06T16:15:48` | [Run ↗](https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude/actions/runs/47671947929) |
+| 4 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Daily Data Gap Scan | `daily-gap-scan.yml` | **16 次** | `❌❌❌❌` | `2026-12-06T10:03:20` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47636364472) |
+| 5 | [ZhongZheng782/Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | Build and deploy Mail-Deck portal to Synology | `portal-pages-deploy.yml` | **6 次** | `❌❌❌❌` | `2026-12-07T01:04:54` | [Run ↗](https://github.com/ZhongZheng782/Mail-Deck/actions/runs/47726621751) |
+| 6 | [ZhongZheng782/Python-Actions.GoodInfo.Analyzer](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer) | Hybrid Scrape & Stage1 Extraction (main) | `hybrid-fetch-and-analyze.yml` | **6 次** | `❌❌❌❌` | `2026-12-06T21:23:30` | [Run ↗](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/47703604849) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
@@ -77,18 +76,18 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`24` 筆，影響 `12` 個儲存庫 / `14` 個排程工作流程
+- **腳本執行告警／失敗**：`23` 筆，影響 `11` 個儲存庫 / `13` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
 | 1 | 🔴 failure | Process completed with exit code 1. | 5 | 4 |
 | 2 | 🔴 failure | Process completed with exit code 2. | 3 | 1 |
-| 3 | 🔴 failure | The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
-The list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json | 2 | 2 |
-| 4 | ⚠️ warning | CSV timestamp health warning: stale=2, broken=0 | 1 | 1 |
-| 5 | ⚠️ warning | Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell | 1 | 1 |
-| 6 | 🔴 failure | Not Found - https://docs.github.com/rest/repos/repos#get-a-repository | 1 | 1 |
-| 7 | 🔴 failure | The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings | 1 | 1 |
+| 3 | ⚠️ warning | CSV timestamp health warning: stale=2, broken=0 | 1 | 1 |
+| 4 | ⚠️ warning | Could not connect to the runner's Chromium over CDP at http://10.222.0.10:9222: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell | 1 | 1 |
+| 5 | 🔴 failure | Not Found - https://docs.github.com/rest/repos/repos#get-a-repository | 1 | 1 |
+| 6 | 🔴 failure | The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings | 1 | 1 |
+| 7 | 🔴 failure | The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
+The list of all available versions can be found here: https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json | 1 | 1 |
 | 8 | ⚠️ warning | Unable to prepare the existing repository. The repository will be recreated instead. | 1 | 1 |
 | 9 | 🔴 failure | [CDP] 無法連線至任何 CDP 端點: ['http://127.0.0.1:9225', 'http://host.docker.internal:9225', 'http://172.17.0.1:9225'] | 1 | 1 |
 | 10 | 🔴 failure | cannot delete branch 'main' used by worktree at '/tmp/runner/work/wenchiehlee.quickconnect.to-Container.Manager/wenchiehlee.quickconnect.to-Container.Manager' | 1 | 1 |
@@ -106,9 +105,9 @@ The list of all available versions can be found here: https://raw.githubusercont
 
 - **門戶站點總數**：`21`（GitHub Pages `18` + Synology `3`）
 - **GitHub Pages 站點數**：`18` 個
-- **🟢 正常發布門戶**：`20` 個（全部 Pages + Synology）
+- **🟢 正常發布門戶**：`21` 個（全部 Pages + Synology）
 - **🔴 建置異常 (`errored`)**：`0` 個
-- **⚪ 進行中/待部署 (`other`)**：`1` 個
+- **⚪ 進行中/待部署 (`other`)**：`0` 個
 
 #### 🌐 線上發布站點清單（21）
 
@@ -118,20 +117,20 @@ The list of all available versions can be found here: https://raw.githubusercont
 | 2 | GitHub Pages | [wenchiehlee-life/wenchiehlee-life.github.io](https://github.com/wenchiehlee-life/wenchiehlee-life.github.io) | 🌱 人文生活 (`生活組織官方門戶`) | [https://wenchiehlee-life.github.io/](https://wenchiehlee-life.github.io/) | 🟢 正常 (built) | `legacy` | 🌍 公開 |
 | 3 | GitHub Pages | [wenchiehlee-money/GoogleAlertManager](https://github.com/wenchiehlee-money/GoogleAlertManager) | 🐦 破曉警報鳥 (`SaaS 情報過濾雷達`) | [https://wenchiehlee-money.github.io/GoogleAlertManager/](https://wenchiehlee-money.github.io/GoogleAlertManager/) | 🟢 正常 (built) | `legacy` | 🌍 公開 |
 | 4 | GitHub Pages | [wenchiehlee-money/InvestorConference](https://github.com/wenchiehlee-money/InvestorConference) | 🦅 領航雄鷹 (`法人說明會與 IR 庫`) | [https://wenchiehlee-money.github.io/InvestorConference/](https://wenchiehlee-money.github.io/InvestorConference/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 5 | GitHub Pages | [wenchiehlee-money/VIX](https://github.com/wenchiehlee-money/VIX) | 🦢 幾何黑天鵝 (`全球波動率黑天鵝雷達`) | [https://wenchiehlee-money.github.io/VIX/](https://wenchiehlee-money.github.io/VIX/) | 🟢 正常 (built) | `legacy` | 🌍 公開 |
-| 6 | GitHub Pages | [wenchiehlee-ux/UX-Deck](https://github.com/wenchiehlee-ux/UX-Deck) | 🦌 幾何靈鹿 (`UX 設計系統中樞`) | [https://wenchiehlee-ux.github.io/UX-Deck/](https://wenchiehlee-ux.github.io/UX-Deck/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 7 | GitHub Pages | [wenchiehlee/Analytics-Deck](https://github.com/wenchiehlee/Analytics-Deck) | 📊 觀測航線 (`全端點流量遙測中樞`) | [https://wenchiehlee.github.io/Analytics-Deck/](https://wenchiehlee.github.io/Analytics-Deck/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 8 | GitHub Pages | [wenchiehlee/dockers](https://github.com/wenchiehlee/dockers) | 🐳 貨櫃藍鯨 (`Docker 映像目錄與部署`) | [https://wenchiehlee.github.io/dockers/](https://wenchiehlee.github.io/dockers/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 9 | GitHub Pages | [wenchiehlee/llm](https://github.com/wenchiehlee/llm) | 🧠 智慧大腦 (`LLM 多模型智能路由庫`) | [https://wenchiehlee.github.io/llm/](https://wenchiehlee.github.io/llm/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 10 | GitHub Pages | [wenchiehlee/mkdocs](https://github.com/wenchiehlee/mkdocs) | 📚 知識基底 (`工程技術文件中心`) | [https://wenchiehlee.github.io/mkdocs/](https://wenchiehlee.github.io/mkdocs/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 11 | GitHub Pages | [wenchiehlee/mkdocs-investment](https://github.com/wenchiehlee/mkdocs-investment) | 🐂🐻 幾何狂牛/守護熊 (`大盤資產配置與避險`) | [https://wenchiehlee.github.io/mkdocs-investment/](https://wenchiehlee.github.io/mkdocs-investment/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 12 | GitHub Pages | [wenchiehlee/mkdocs-life](https://github.com/wenchiehlee/mkdocs-life) | 🦌 幾何林鹿 (`溫潤人文生活誌`) | [https://wenchiehlee.github.io/mkdocs-life/](https://wenchiehlee.github.io/mkdocs-life/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 13 | GitHub Pages | [wenchiehlee/Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | ⚙️ 齒輪引擎 (`CI/CD 與自動化管道中樞`) | [https://wenchiehlee.github.io/Pipeline-Deck/](https://wenchiehlee.github.io/Pipeline-Deck/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 14 | GitHub Pages | [wenchiehlee/skills](https://github.com/wenchiehlee/skills) | 🐇 敏捷白兔 (`共享技能登錄庫`) | [https://wenchiehlee.github.io/skills/](https://wenchiehlee.github.io/skills/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 15 | GitHub Pages | [wenchiehlee/wenchiehlee.github.io](https://github.com/wenchiehlee/wenchiehlee.github.io) | 👤 個人旗艦 (`個人官方主站門戶`) | [https://wenchiehlee.github.io/](https://wenchiehlee.github.io/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 16 | GitHub Pages | [ZhongZheng782/Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | 🐿️ 採集松鼠 (`AI 相片智慧標籤`) | [https://zhongzheng782.github.io/Synology-Photo-Tagger/](https://zhongzheng782.github.io/Synology-Photo-Tagger/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 17 | GitHub Pages | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | 🐋 聲波座頭鯨 (`影音 Podcast 萃取`) | [https://zhongzheng782.github.io/YoutubeAudio.Fetch/](https://zhongzheng782.github.io/YoutubeAudio.Fetch/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
-| 18 | GitHub Pages | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | 🦉 拍拍翅萌萌鴞 (`台股個股深度調研`) | [https://wenchiehlee-money.github.io/My-TW-Coverage/](https://wenchiehlee-money.github.io/My-TW-Coverage/) | ⚪ building | `workflow` | 🌍 公開 |
+| 5 | GitHub Pages | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | 🦉 拍拍翅萌萌鴞 (`台股個股深度調研`) | [https://wenchiehlee-money.github.io/My-TW-Coverage/](https://wenchiehlee-money.github.io/My-TW-Coverage/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 6 | GitHub Pages | [wenchiehlee-money/VIX](https://github.com/wenchiehlee-money/VIX) | 🦢 幾何黑天鵝 (`全球波動率黑天鵝雷達`) | [https://wenchiehlee-money.github.io/VIX/](https://wenchiehlee-money.github.io/VIX/) | 🟢 正常 (built) | `legacy` | 🌍 公開 |
+| 7 | GitHub Pages | [wenchiehlee-ux/UX-Deck](https://github.com/wenchiehlee-ux/UX-Deck) | 🦌 幾何靈鹿 (`UX 設計系統中樞`) | [https://wenchiehlee-ux.github.io/UX-Deck/](https://wenchiehlee-ux.github.io/UX-Deck/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 8 | GitHub Pages | [wenchiehlee/Analytics-Deck](https://github.com/wenchiehlee/Analytics-Deck) | 📊 觀測航線 (`全端點流量遙測中樞`) | [https://wenchiehlee.github.io/Analytics-Deck/](https://wenchiehlee.github.io/Analytics-Deck/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 9 | GitHub Pages | [wenchiehlee/dockers](https://github.com/wenchiehlee/dockers) | 🐳 貨櫃藍鯨 (`Docker 映像目錄與部署`) | [https://wenchiehlee.github.io/dockers/](https://wenchiehlee.github.io/dockers/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 10 | GitHub Pages | [wenchiehlee/llm](https://github.com/wenchiehlee/llm) | 🧠 智慧大腦 (`LLM 多模型智能路由庫`) | [https://wenchiehlee.github.io/llm/](https://wenchiehlee.github.io/llm/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 11 | GitHub Pages | [wenchiehlee/mkdocs](https://github.com/wenchiehlee/mkdocs) | 📚 知識基底 (`工程技術文件中心`) | [https://wenchiehlee.github.io/mkdocs/](https://wenchiehlee.github.io/mkdocs/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 12 | GitHub Pages | [wenchiehlee/mkdocs-investment](https://github.com/wenchiehlee/mkdocs-investment) | 🐂🐻 幾何狂牛/守護熊 (`大盤資產配置與避險`) | [https://wenchiehlee.github.io/mkdocs-investment/](https://wenchiehlee.github.io/mkdocs-investment/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 13 | GitHub Pages | [wenchiehlee/mkdocs-life](https://github.com/wenchiehlee/mkdocs-life) | 🦌 幾何林鹿 (`溫潤人文生活誌`) | [https://wenchiehlee.github.io/mkdocs-life/](https://wenchiehlee.github.io/mkdocs-life/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 14 | GitHub Pages | [wenchiehlee/Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | ⚙️ 齒輪引擎 (`CI/CD 與自動化管道中樞`) | [https://wenchiehlee.github.io/Pipeline-Deck/](https://wenchiehlee.github.io/Pipeline-Deck/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 15 | GitHub Pages | [wenchiehlee/skills](https://github.com/wenchiehlee/skills) | 🐇 敏捷白兔 (`共享技能登錄庫`) | [https://wenchiehlee.github.io/skills/](https://wenchiehlee.github.io/skills/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 16 | GitHub Pages | [wenchiehlee/wenchiehlee.github.io](https://github.com/wenchiehlee/wenchiehlee.github.io) | 👤 個人旗艦 (`個人官方主站門戶`) | [https://wenchiehlee.github.io/](https://wenchiehlee.github.io/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 17 | GitHub Pages | [ZhongZheng782/Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | 🐿️ 採集松鼠 (`AI 相片智慧標籤`) | [https://zhongzheng782.github.io/Synology-Photo-Tagger/](https://zhongzheng782.github.io/Synology-Photo-Tagger/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
+| 18 | GitHub Pages | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | 🐋 聲波座頭鯨 (`影音 Podcast 萃取`) | [https://zhongzheng782.github.io/YoutubeAudio.Fetch/](https://zhongzheng782.github.io/YoutubeAudio.Fetch/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
 
 | 19 | Synology Web Station | [ZhongZheng782/Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | 🗄️ Synology 門戶 (`NAS Web Station`) | `/web/mail-deck/` | 🟢 正常發布 | `portal-pages-deploy.yml` | 🌍 公開 |
 | 20 | Synology Web Station | [ZhongZheng782/Photo-Deck](https://github.com/ZhongZheng782/Photo-Deck) | 🗄️ Synology 門戶 (`NAS Web Station`) | `/web/photo-deck/` | 🟢 正常發布 | `portal-pages-deploy.yml` | 🌍 公開 |
@@ -142,9 +141,9 @@ The list of all available versions can be found here: https://raw.githubusercont
 
 ### 🛡️ 全域資安防護、Dependabot 與代碼品質觀測 (Security Posture & Code Quality)
 
-- **秘密掃描防護 (Secret Scanning)**：`75 / 75` Public 庫啟用（總計 `75` 庫；另 `37` 個 Private 庫需 GHAS 付費授權）
+- **秘密掃描防護 (Secret Scanning)**：`75 / 75` Public 庫啟用（總計 `75` 庫；另 `36` 個 Private 庫需 GHAS 付費授權）
 - **阻擋推送防護 (Push Protection)**：`75` 個儲存庫啟用
-- **Dependabot 自動安全修正**：`111` 個儲存庫啟用（Public `74 / 75` · Private `37 / 37`）
+- **Dependabot 自動安全修正**：`109` 個儲存庫啟用（Public `74 / 75` · Private `35 / 36`）
 - **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`37 / 37` Private 庫已覆蓋（秘密外洩 `1` 處 · Trivy 高/危漏洞 `15` Crit / `72` High · 設定風險 `6` 處）
 - **Dependabot 待修復警報**：`179` 處（🔴 22 嚴重 · 🟠 100 高度 · 🟡 55 中度 · 🔵 2 低度）
 - **CodeQL 代碼品質與安全漏洞**：`0` 處（🔴 0 嚴重 · 🟠 0 高度 · 🟡 0 中度 · 🔵 0 低度）
@@ -251,7 +250,7 @@ The list of all available versions can be found here: https://raw.githubusercont
 | 4 | [TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | **5** | - | ⚪ 預設 | 0 | `daily-gap-scan.yml`, `generate-reports.yml`, `issue-closed.yml`, `tag-to-references.yml`, `update-readme.yml` |
 | 5 | [Facebook.Fetch](https://github.com/wenchiehlee-money/Facebook.Fetch) | **4** | - | 🛡️ 啟用 | 0 | `add-group-handler.yml`, `daily_fetch.yml`, `sync-to-biztrends.yml`, `tag-link-injector.yml` |
 | 6 | [diagram-design](https://github.com/wenchiehlee-money/diagram-design) | **3** | - | 🛡️ 啟用 | 0 | `auto-bump.yml`, `ci.yml`, `pages.yml` |
-| 7 | [My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | **3** | [🔴 building](https://wenchiehlee-money.github.io/My-TW-Coverage/) | 🛡️ 啟用 | 0 | `daily_update.yml`, `pages.yml`, `sync_to_googlealertmanager.yml` |
+| 7 | [My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | **3** | [🟢 built](https://wenchiehlee-money.github.io/My-TW-Coverage/) | 🛡️ 啟用 | 0 | `daily_update.yml`, `pages.yml`, `sync_to_googlealertmanager.yml` |
 | 8 | [TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | **3** | - | ⚪ 預設 | ⚠️ **70** | `daily-llm-triage.yml`, `daily-watchlists.yml`, `sync-to-googlealertmanager.yml` |
 | 9 | [ChatGPT](https://github.com/wenchiehlee-money/ChatGPT) | **2** | - | ⚪ 預設 | 0 | `sync-to-biztrends.yml`, `update-content-manifest.yml` |
 | 10 | [VIX](https://github.com/wenchiehlee-money/VIX) | **2** | [🟢 built](https://wenchiehlee-money.github.io/VIX/) | 🛡️ 啟用 | 0 | `sync.yml`, `update-vix-data.yml` |
@@ -261,7 +260,7 @@ The list of all available versions can be found here: https://raw.githubusercont
 | 14 | [TW-institutional-investment-theses](https://github.com/wenchiehlee-money/TW-institutional-investment-theses) | **1** | - | ⚪ 預設 | ⚠️ **52** | `daily-llm-triage.yml` |
 | - | *其餘 15 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
-### 📁 `wenchiehlee-investment` (15 個 Repo · 共 32 個 YAML)
+### 📁 `wenchiehlee-investment` (14 個 Repo · 共 31 個 YAML)
 
 | # | 儲存庫名稱 | YAML 數 | Pages 狀態 | 資安防護 | 待處置警報 | 工作流程 YAML 清單 |
 |---|---|:---:|:---:|:---:|:---:|---|
@@ -275,11 +274,10 @@ The list of all available versions can be found here: https://raw.githubusercont
 | 8 | [TaiwanHouse](https://github.com/wenchiehlee-investment/TaiwanHouse) | **2** | - | 🛡️ 啟用 | 0 | `monthly_update.yml`, `sync-to-biztrends.yml` |
 | 9 | [MarketCostDistribution](https://github.com/wenchiehlee-investment/MarketCostDistribution) | **1** | - | 🛡️ 啟用 | 0 | `sync-outputs.yml` |
 | 10 | [poorstock](https://github.com/wenchiehlee-investment/poorstock) | **1** | - | 🛡️ 啟用 | 0 | `Actions.yaml` |
-| 11 | [Python-Actions.ModelsPriceAnalysis](https://github.com/wenchiehlee-investment/Python-Actions.ModelsPriceAnalysis) | **1** | - | ⚪ 預設 | 0 | `Actions.yaml` |
-| 12 | [Python-Actions.ModelsPricePredict-Claude](https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude) | **1** | - | ⚪ 預設 | 0 | `Actions.yaml` |
-| 13 | [TAIFEX](https://github.com/wenchiehlee-investment/TAIFEX) | **1** | - | 🛡️ 啟用 | 0 | `fetch-taifex.yml` |
-| 14 | [TaiwanLoanInterest](https://github.com/wenchiehlee-investment/TaiwanLoanInterest) | **1** | - | 🛡️ 啟用 | 0 | `monthly-cbc-update.yaml` |
-| 15 | [wenchiehlee-investment.github.io](https://github.com/wenchiehlee-investment/wenchiehlee-investment.github.io) | **1** | [🟢 built](https://wenchiehlee-investment.github.io/) | 🛡️ 啟用 | 0 | `deploy-pages.yml` |
+| 11 | [Python-Actions.ModelsPricePredict-Claude](https://github.com/wenchiehlee-investment/Python-Actions.ModelsPricePredict-Claude) | **1** | - | ⚪ 預設 | 0 | `Actions.yaml` |
+| 12 | [TAIFEX](https://github.com/wenchiehlee-investment/TAIFEX) | **1** | - | 🛡️ 啟用 | 0 | `fetch-taifex.yml` |
+| 13 | [TaiwanLoanInterest](https://github.com/wenchiehlee-investment/TaiwanLoanInterest) | **1** | - | 🛡️ 啟用 | 0 | `monthly-cbc-update.yaml` |
+| 14 | [wenchiehlee-investment.github.io](https://github.com/wenchiehlee-investment/wenchiehlee-investment.github.io) | **1** | [🟢 built](https://wenchiehlee-investment.github.io/) | 🛡️ 啟用 | 0 | `deploy-pages.yml` |
 | - | *其餘 3 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
 ### 📁 `wenchiehlee-ux` (1 個 Repo · 共 1 個 YAML)
