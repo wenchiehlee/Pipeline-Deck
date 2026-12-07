@@ -1,7 +1,7 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **112 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **242 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-06 04:50:54 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **112 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **242 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-07 02:12:50 UTC`）
 >
 > 🎯 **北極星核心維運指標 (North Star Quartet)**：**`242 / 79 / 6 / 2`**（**242** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **6** 個嚴重警報 · **2** 個異常警告）
 
@@ -144,15 +144,15 @@ The list of all available versions can be found here: https://raw.githubusercont
 
 | # | Private 儲存庫 | Gitleaks / 秘密 | Trivy 漏洞 (C/H/M/L) | Trivy 設定 (C/H) | 詳細報告 |
 |---|---|:---:|:---:|:---:|:---:|
-| 1 | [ZhongZheng782/invoices](https://github.com/ZhongZheng782/invoices) | 🔑 **1** | `0/0/0/0` | `0/0` | [私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |
-| 2 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | 0 | `7/40/22/1` | `0/0` | [私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |
-| 3 | [wenchiehlee-money/TW-institutional-investment-theses](https://github.com/wenchiehlee-money/TW-institutional-investment-theses) | 0 | `7/30/15/0` | `0/0` | [私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |
-| 4 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | 0 | `1/0/0/0` | `0/0` | [私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |
-| 5 | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | 0 | `0/1/1/1` | `0/2` | [私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |
-| 6 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | 0 | `0/1/4/0` | `0/0` | [私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |
-| 7 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | 0 | `0/0/0/0` | `0/2` | [私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |
-| 8 | [ZhongZheng782/LineMonitoring](https://github.com/ZhongZheng782/LineMonitoring) | 0 | `0/0/0/0` | `0/1` | [私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |
-| 9 | [ZhongZheng782/LinePriceBot](https://github.com/ZhongZheng782/LinePriceBot) | 0 | `0/0/0/0` | `0/1` | [私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |
+| 1 | [ZhongZheng782/invoices](https://github.com/ZhongZheng782/invoices) | 🔑 **1** | `0/0/0/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/invoices) |
+| 2 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | 0 | `7/40/22/1` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=wenchiehlee-money/TW-institutional-research) |
+| 3 | [wenchiehlee-money/TW-institutional-investment-theses](https://github.com/wenchiehlee-money/TW-institutional-investment-theses) | 0 | `7/30/15/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=wenchiehlee-money/TW-institutional-investment-theses) |
+| 4 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | 0 | `1/0/0/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=wenchiehlee-money/biztrends.TW) |
+| 5 | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | 0 | `0/1/1/1` | `0/2` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/Llm-Cli-APIServer) |
+| 6 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | 0 | `0/1/4/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/TravelAPP) |
+| 7 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | 0 | `0/0/0/0` | `0/2` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/HomeAssistant) |
+| 8 | [ZhongZheng782/LineMonitoring](https://github.com/ZhongZheng782/LineMonitoring) | 0 | `0/0/0/0` | `0/1` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/LineMonitoring) |
+| 9 | [ZhongZheng782/LinePriceBot](https://github.com/ZhongZheng782/LinePriceBot) | 0 | `0/0/0/0` | `0/1` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/LinePriceBot) |
 
 ---
 

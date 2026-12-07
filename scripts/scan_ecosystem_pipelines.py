@@ -23,6 +23,7 @@ import shutil
 import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import quote
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 
@@ -777,6 +778,17 @@ def scan_ecosystem():
     except Exception as exc:
         print(f"Warning: Could not load SecureRepoGuard private scan summary: {exc}", file=sys.stderr)
 
+    # Fetch and AES-256-GCM encrypt SecureRepoGuard's detailed private report
+    # using PRIVATE_REPORT_TOKEN (stored in local .env / GitHub Actions secrets)
+    try:
+        try:
+            from encrypt_private_report import fetch_and_encrypt_private_report
+        except ImportError:
+            from scripts.encrypt_private_report import fetch_and_encrypt_private_report
+        fetch_and_encrypt_private_report(session=session)
+    except Exception as exc:
+        print(f"Warning: Could not refresh encrypted private security report: {exc}", file=sys.stderr)
+
     # Process schedule health data
     all_schedules.sort(key=lambda x: (-x["consecutive_failures"], x["repo"], x["file"]))
     for item in all_schedules:
@@ -1121,9 +1133,10 @@ def generate_markdown(data) -> str:
                 sec_col = f"🔑 **{sc}**" if sc > 0 else "0"
                 vuln_col = f"`{tv.get('critical',0)}/{tv.get('high',0)}/{tv.get('medium',0)}/{tv.get('low',0)}`"
                 misc_col = f"`{tm.get('critical',0)}/{tm.get('high',0)}`"
+                repo_q = quote(rname, safe="/")
                 lines.append(
                     f"| {idx} | [{rname}](https://github.com/{rname}) | {sec_col} | {vuln_col} | {misc_col} | "
-                    f"[私庫報告 ↗](https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md) |"
+                    f"[🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo={repo_q}) |"
                 )
             lines.append("")
         else:

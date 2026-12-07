@@ -2,6 +2,7 @@ import html
 import json
 from pathlib import Path
 from datetime import datetime
+from urllib.parse import quote
 
 RUNNER_ENV_KEYWORDS = (
     "node.js ",
@@ -634,7 +635,8 @@ def generate_portal_html(data: dict, index_html_path: Path):
                     parts.append(f"⚙️ {mc} 設定")
                 sev_cls = "crit" if sc > 0 or vc > 0 else "high"
                 alt_scan_lbl = f'<span class="badge-sev {sev_cls}">⚠️ {" · ".join(parts)}</span>'
-            action_link = '<a href="https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md" target="_blank" rel="noopener noreferrer" class="btn-table-action">私庫報告 ↗</a>'
+            repo_q = quote(item["repo"], safe="/")
+            action_link = f'<a href="./private-report.html?repo={repo_q}" target="_blank" rel="noopener noreferrer" class="btn-table-action" title="需輸入 Pipeline-Deck/.env 的 PRIVATE_REPORT_TOKEN 於瀏覽器本機解密檢視">🔐 私庫報告 ↗</a>'
         else:
             alt_scan_lbl = '<span style="color:#94a3b8;">⚪ 尚未掃描</span>'
             action_link = f'<a href="https://github.com/{item["repo"]}/settings/security_analysis" target="_blank" rel="noopener noreferrer" class="btn-table-action">設定 ↗</a>'
@@ -714,7 +716,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
                   <td style="text-align: center;">{misc_cell}</td>
                   <td style="text-align: center;">{du_cell}</td>
                   <td style="font-size: 0.78rem; color: #64748b;"><code>{it['scanned_at'] or '-'}</code></td>
-                  <td style="text-align: center;"><a href="https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md" target="_blank" rel="noopener noreferrer" class="btn-table-action">私庫報告 ↗</a></td>
+                  <td style="text-align: center;"><a href="./private-report.html?repo={quote(it['repo'], safe='/')}" target="_blank" rel="noopener noreferrer" class="btn-table-action" title="需輸入 Pipeline-Deck/.env 的 PRIVATE_REPORT_TOKEN 於瀏覽器本機解密檢視">🔐 私庫報告 ↗</a></td>
                 </tr>
 """
 
@@ -758,7 +760,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
                     if r_sc == 0 and r_hc == 0:
                         sec_badge = '<span class="card-pill sec-active" title="SecureRepoGuard (Gitleaks + Trivy) 掃描通過">🔬 Private Scan: Clean</span>'
                     else:
-                        sec_badge = f'<a href="https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md" target="_blank" rel="noopener noreferrer" class="card-pill alert-active" title="SecureRepoGuard (Gitleaks + Trivy) 檢出項目，點擊查看私庫詳細報告">🔬 Private Scan: ⚠️ {r_sc} 秘密 / {r_hc} 高危</a>'
+                        sec_badge = f'<a href="./private-report.html?repo={quote(full_name, safe="/")}" target="_blank" rel="noopener noreferrer" class="card-pill alert-active" title="SecureRepoGuard (Gitleaks + Trivy) 檢出項目，點擊輸入 PRIVATE_REPORT_TOKEN 解密查看詳細報告">🔬 Private Scan: ⚠️ {r_sc} 秘密 / {r_hc} 高危</a>'
 
             alert_badge = ""
             dep_c = r.get("alerts", {}).get("dependabot", {}).get("total", 0)
@@ -2339,7 +2341,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
               覆蓋 <strong>{priv_scanned_count} / {priv_total}</strong> 個 Private 庫（Clean {priv_clean_count} 庫 · 待複核 {len(priv_review_findings)} 庫）· 🔑 疑似秘密 <strong>{priv_secret_findings}</strong> 處 · 📦 Trivy 高/危漏洞 <strong>{priv_trivy_crit}C / {priv_trivy_high}H</strong> · ⚙️ 設定風險 <strong>{priv_trivy_hc_misconf}</strong> 處 · 最近掃描：{srg_scan_time_str}
             </div>
           </div>
-          <a href="https://github.com/wenchiehlee/SecureRepoGuard/blob/master/reports/private_security_report.md" target="_blank" rel="noopener noreferrer" class="btn-table-action" style="white-space: nowrap;">查看完整私庫詳細報告 ↗</a>
+          <a href="./private-report.html" target="_blank" rel="noopener noreferrer" class="btn-table-action" style="white-space: nowrap;" title="需輸入 Pipeline-Deck/.env 的 PRIVATE_REPORT_TOKEN 於瀏覽器本機解密檢視">🔐 查看加密私庫詳細報告 ↗</a>
         </div>
         <div class="table-responsive">
           <table class="telemetry-table" id="private-security-review-table">
@@ -2364,7 +2366,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
       <details class="table-card" style="margin-top: 18px;"{' open' if pub_sec_gap_count > 0 else ''}>
         <summary class="table-card-head" style="cursor: pointer; list-style: none;">
           <div class="table-card-title">📋 全部 Private 庫資安審查總表 &amp; GitHub 原生防護明細（Public 遺漏 {pub_sec_gap_count} 庫 · Private {len(priv_missing_ss)} 庫 · 自建掃描覆蓋 {priv_scanned_count}/{len(priv_missing_ss)}）</div>
-          <span class="table-hint">點擊展開 / 收合全部 {len(sec_unenabled_entries)} 個儲存庫明細（詳細檔名/行號僅存於私庫 SecureRepoGuard，此處僅顯示脫敏計數）</span>
+          <span class="table-hint">點擊展開 / 收合全部 {len(sec_unenabled_entries)} 個儲存庫明細（詳細報告經 AES-256-GCM 加密，需輸入 .env 中的 PRIVATE_REPORT_TOKEN 解密檢視）</span>
         </summary>
         <div class="table-responsive">
           <table class="telemetry-table" id="security-unenabled-table">

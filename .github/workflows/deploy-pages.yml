@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "index.html"
+      - "private-report.html"
       - "data/**"
       - "docs/**"
       - "scripts/**"
@@ -54,6 +55,7 @@ jobs:
           PAT_WENCHIEHLEE_INVESTMENT: ${{ secrets.PAT_WENCHIEHLEE_INVESTMENT }}
           PAT_WENCHIEHLEE_UX: ${{ secrets.PAT_WENCHIEHLEE_UX }}
           PAT_WENCHIEHLEE_LIFE: ${{ secrets.PAT_WENCHIEHLEE_LIFE }}
+          PRIVATE_REPORT_TOKEN: ${{ secrets.PRIVATE_REPORT_TOKEN }}
         run: |
           python scripts/scan_ecosystem_pipelines.py
 
@@ -61,7 +63,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ docs/ README.md index.html
+          git add data/ docs/ README.md index.html private-report.html
           if git diff --staged --quiet; then
             echo "No telemetry changes to commit."
           else
