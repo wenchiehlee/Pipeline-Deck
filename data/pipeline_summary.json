@@ -1,43 +1,51 @@
 {
-  "generated_at": "2026-12-07T15:44:56.305769+00:00",
+  "generated_at": "2026-12-08T08:59:31.847574+00:00",
   "total_repos": 113,
   "total_repos_with_actions": 78,
   "total_workflows": 240,
   "scheduled_telemetry": {
     "total_monitored_schedules": 73,
     "critical_consecutive_4_count": 0,
-    "warning_consecutive_1_to_3_count": 1,
-    "healthy_count": 72,
+    "warning_consecutive_1_to_3_count": 2,
+    "healthy_count": 71,
     "critical_alerts": [],
     "warning_alerts": [
       {
-        "repo": "ZhongZheng782/YoutubeAudio.Fetch",
-        "workflow_name": "Daily channel fetch",
-        "file": "daily-channel-fetch.yml",
-        "path": ".github/workflows/daily-channel-fetch.yml",
-        "consecutive_failures": 2,
-        "recent_4_icons": "❌❌✅✅",
+        "repo": "ZhongZheng782/Yahoo.Finance",
+        "workflow_name": "Daily Yahoo Finance Fetch",
+        "file": "Actions-fetch.yaml",
+        "path": ".github/workflows/Actions-fetch.yaml",
+        "consecutive_failures": 1,
+        "recent_4_icons": "❌✅✅✅",
         "latest_conclusion": "failure",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T14:16:55Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/47840005151",
+        "latest_run_at": "2026-12-08T06:30:20Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/48002768884",
         "annotations": [
           {
             "level": "failure",
             "title": "",
             "message": "Process completed with exit code 1.",
             "job_name": "fetch"
-          },
+          }
+        ]
+      },
+      {
+        "repo": "ZhongZheng782/YoutubeAudio.Fetch",
+        "workflow_name": "Daily channel fetch",
+        "file": "daily-channel-fetch.yml",
+        "path": ".github/workflows/daily-channel-fetch.yml",
+        "consecutive_failures": 1,
+        "recent_4_icons": "❌✅✅✅",
+        "latest_conclusion": "failure",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-08T08:00:10Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/48015492850",
+        "annotations": [
           {
             "level": "failure",
             "title": "",
             "message": "Process completed with exit code 1.",
-            "job_name": "fetch"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run",
             "job_name": "fetch"
           },
           {
@@ -56,6 +64,18 @@
             "level": "warning",
             "title": "",
             "message": "fetch timed out after 240s for wealth1974; skipping for this run",
+            "job_name": "fetch"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Unable to prepare the existing repository. The repository will be recreated instead.",
+            "job_name": "fetch"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "cannot delete branch 'main' used by worktree at '/tmp/runner/work/YoutubeAudio.Fetch/YoutubeAudio.Fetch'",
             "job_name": "fetch"
           }
         ]
@@ -84,8 +104,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T17:30:42Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/FamilyHealthyCheck/actions/runs/47679543042",
+        "latest_run_at": "2026-12-07T22:12:28Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/FamilyHealthyCheck/actions/runs/47931508758",
         "annotations": []
       },
       {
@@ -97,8 +117,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T16:26:23Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/GoogleAnalytics/actions/runs/47673036227",
+        "latest_run_at": "2026-12-07T20:50:43Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/GoogleAnalytics/actions/runs/47916058687",
         "annotations": []
       },
       {
@@ -110,8 +130,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T04:47:46Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47751751239",
+        "latest_run_at": "2026-12-08T05:49:12Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47997225610",
         "annotations": []
       },
       {
@@ -123,8 +143,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T10:45:43Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47803340175",
+        "latest_run_at": "2026-12-08T00:11:59Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47951536652",
         "annotations": []
       },
       {
@@ -136,8 +156,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T06:15:43Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47762379039",
+        "latest_run_at": "2026-12-08T01:16:16Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47961121452",
         "annotations": []
       },
       {
@@ -149,8 +169,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T08:23:10Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/actions/runs/47779858612",
+        "latest_run_at": "2026-12-08T08:15:05Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/actions/runs/48017800146",
         "annotations": []
       },
       {
@@ -162,8 +182,8 @@
         "recent_4_icons": "✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T06:29:50Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/47764199050",
+        "latest_run_at": "2026-12-08T01:22:05Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/47961944665",
         "annotations": []
       },
       {
@@ -172,11 +192,11 @@
         "file": "portal-pages-deploy.yml",
         "path": ".github/workflows/portal-pages-deploy.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅❌❌❌",
+        "recent_4_icons": "✅✅✅❌",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T09:52:49Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/47794451739",
+        "latest_run_at": "2026-12-08T08:39:13Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/48021629221",
         "annotations": []
       },
       {
@@ -200,9 +220,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T11:51:21Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/47814190539",
+        "latest_event": "push",
+        "latest_run_at": "2026-12-08T06:20:35Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/48001430499",
         "annotations": []
       },
       {
@@ -214,8 +234,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T14:47:34Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/47846110692",
+        "latest_run_at": "2026-12-08T04:01:29Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/47983309469",
         "annotations": []
       },
       {
@@ -227,8 +247,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-01T01:32:56Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46554209756",
+        "latest_run_at": "2026-12-08T01:39:13Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/47964351201",
         "annotations": []
       },
       {
@@ -246,19 +266,6 @@
       },
       {
         "repo": "ZhongZheng782/Yahoo.Finance",
-        "workflow_name": "Daily Yahoo Finance Fetch",
-        "file": "Actions-fetch.yaml",
-        "path": ".github/workflows/Actions-fetch.yaml",
-        "consecutive_failures": 0,
-        "recent_4_icons": "✅✅✅✅",
-        "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T01:25:24Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47728938715",
-        "annotations": []
-      },
-      {
-        "repo": "ZhongZheng782/Yahoo.Finance",
         "workflow_name": "Update Stock Lists",
         "file": "Actions-update-lists.yaml",
         "path": ".github/workflows/Actions-update-lists.yaml",
@@ -266,8 +273,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T23:56:26Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47719165007",
+        "latest_run_at": "2026-12-08T05:58:09Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47998368907",
         "annotations": []
       },
       {
@@ -279,8 +286,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T14:30:30Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/andy/actions/runs/47842720249",
+        "latest_run_at": "2026-12-08T03:45:17Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/andy/actions/runs/47981270101",
         "annotations": []
       },
       {
@@ -292,8 +299,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T14:57:54Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47848168690",
+        "latest_run_at": "2026-12-08T04:54:07Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47990058591",
         "annotations": []
       },
       {
@@ -318,8 +325,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T06:31:46Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47764470512",
+        "latest_run_at": "2026-12-08T01:16:54Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47961209540",
         "annotations": []
       },
       {
@@ -356,9 +363,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "push",
-        "latest_run_at": "2026-12-06T16:59:31Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/47676347170",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-08T07:39:03Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/48012460252",
         "annotations": []
       },
       {
@@ -461,8 +468,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T14:52:43Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/47847137419",
+        "latest_run_at": "2026-12-08T04:52:06Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/47989809249",
         "annotations": []
       },
       {
@@ -474,8 +481,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T16:53:40Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/47675790080",
+        "latest_run_at": "2026-12-07T21:33:17Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/47924202748",
         "annotations": []
       },
       {
@@ -487,8 +494,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T17:34:39Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/47679946637",
+        "latest_run_at": "2026-12-07T22:20:29Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/47932992763",
         "annotations": []
       },
       {
@@ -500,8 +507,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T02:42:46Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/47737443906",
+        "latest_run_at": "2026-12-08T07:10:24Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/48008333709",
         "annotations": []
       },
       {
@@ -552,8 +559,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T16:51:20Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/poorstock/actions/runs/47675559933",
+        "latest_run_at": "2026-12-07T21:28:39Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/poorstock/actions/runs/47923323711",
         "annotations": []
       },
       {
@@ -564,9 +571,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T08:21:02Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/ChatGPT/actions/runs/47779530145",
+        "latest_event": "push",
+        "latest_run_at": "2026-12-07T15:45:50Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/ChatGPT/actions/runs/47858043710",
         "annotations": [
           {
             "level": "warning",
@@ -598,8 +605,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T05:00:50Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/47753190122",
+        "latest_run_at": "2026-12-08T08:55:27Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/48024203006",
         "annotations": []
       },
       {
@@ -611,8 +618,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T04:06:24Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/47746878157",
+        "latest_run_at": "2026-12-08T08:04:02Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/48016091114",
         "annotations": [
           {
             "level": "failure",
@@ -650,8 +657,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T01:55:44Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/47732167758",
+        "latest_run_at": "2026-12-08T06:46:47Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/48005035044",
         "annotations": []
       },
       {
@@ -663,8 +670,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T10:52:20Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/47804419853",
+        "latest_run_at": "2026-12-08T07:58:42Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/48015283596",
         "annotations": [
           {
             "level": "failure",
@@ -695,9 +702,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T10:05:27Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47796582855",
+        "latest_event": "push",
+        "latest_run_at": "2026-12-08T06:31:57Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/48002993655",
         "annotations": []
       },
       {
@@ -746,11 +753,11 @@
         "file": "daily-watchlists.yml",
         "path": ".github/workflows/daily-watchlists.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅❌❌❌",
+        "recent_4_icons": "✅✅❌❌",
         "latest_conclusion": "success",
-        "latest_event": "workflow_dispatch",
-        "latest_run_at": "2026-12-07T08:03:40Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/47776941968",
+        "latest_event": "schedule",
+        "latest_run_at": "2026-12-08T07:10:49Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/48008395574",
         "annotations": []
       },
       {
@@ -762,8 +769,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T21:34:15Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/47704709251",
+        "latest_run_at": "2026-12-08T03:16:25Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/47977502599",
         "annotations": []
       },
       {
@@ -772,7 +779,7 @@
         "file": "check-data-health.yml",
         "path": ".github/workflows/check-data-health.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅✅✅❌",
+        "recent_4_icons": "✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
         "latest_run_at": "2026-12-07T13:57:44Z",
@@ -830,11 +837,11 @@
         "file": "deploy-pages.yml",
         "path": ".github/workflows/deploy-pages.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅✅✅❌",
+        "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T06:38:13Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/47765331831",
+        "latest_run_at": "2026-12-08T01:25:39Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/47962452906",
         "annotations": []
       },
       {
@@ -846,8 +853,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T23:56:33Z",
-        "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/47719175550",
+        "latest_run_at": "2026-12-08T05:58:06Z",
+        "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/47998362634",
         "annotations": []
       },
       {
@@ -859,8 +866,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T00:53:30Z",
-        "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/47725379647",
+        "latest_run_at": "2026-12-08T06:19:59Z",
+        "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/48001343229",
         "annotations": []
       },
       {
@@ -869,11 +876,11 @@
         "file": "deploy-pages.yml",
         "path": ".github/workflows/deploy-pages.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅❌✅✅",
+        "recent_4_icons": "✅✅❌✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T05:09:38Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47754212265",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-07T15:44:46Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47857813871",
         "annotations": []
       },
       {
@@ -885,8 +892,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T01:21:16Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47728481166",
+        "latest_run_at": "2026-12-08T06:29:18Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/48002625379",
         "annotations": []
       },
       {
@@ -898,8 +905,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T13:46:29Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47656931450",
+        "latest_run_at": "2026-12-07T15:53:16Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47859552025",
         "annotations": []
       },
       {
@@ -924,8 +931,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T15:59:00Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/actions/runs/47670196989",
+        "latest_run_at": "2026-12-07T20:17:11Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/actions/runs/47909597219",
         "annotations": []
       },
       {
@@ -937,8 +944,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T16:14:03Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.PER/actions/runs/47671759504",
+        "latest_run_at": "2026-12-07T20:38:40Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.PER/actions/runs/47913770251",
         "annotations": []
       },
       {
@@ -950,8 +957,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T04:23:41Z",
-        "latest_run_url": "https://github.com/wenchiehlee/SecureRepoGuard/actions/runs/47748958338",
+        "latest_run_at": "2026-12-08T08:23:16Z",
+        "latest_run_url": "https://github.com/wenchiehlee/SecureRepoGuard/actions/runs/48019083523",
         "annotations": []
       },
       {
@@ -963,8 +970,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T11:20:08Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/actions/runs/47809049467",
+        "latest_run_at": "2026-12-08T03:28:07Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/actions/runs/47979027890",
         "annotations": []
       },
       {
@@ -976,8 +983,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-06T16:05:23Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/47670875879",
+        "latest_run_at": "2026-12-07T20:26:46Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/47911473867",
         "annotations": []
       },
       {
@@ -989,8 +996,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T15:40:11Z",
-        "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/47856886900",
+        "latest_run_at": "2026-12-08T05:09:19Z",
+        "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/47992010785",
         "annotations": []
       },
       {
@@ -1002,8 +1009,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T08:57:10Z",
-        "latest_run_url": "https://github.com/wenchiehlee/llm/actions/runs/47785129565",
+        "latest_run_at": "2026-12-08T08:34:48Z",
+        "latest_run_url": "https://github.com/wenchiehlee/llm/actions/runs/48020924605",
         "annotations": []
       },
       {
@@ -1015,8 +1022,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T07:39:00Z",
-        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/47773533419",
+        "latest_run_at": "2026-12-08T07:30:08Z",
+        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/48011155450",
         "annotations": []
       },
       {
@@ -1028,8 +1035,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T02:22:33Z",
-        "latest_run_url": "https://github.com/wenchiehlee/skills/actions/runs/47735169531",
+        "latest_run_at": "2026-12-08T07:01:08Z",
+        "latest_run_url": "https://github.com/wenchiehlee/skills/actions/runs/48007017365",
         "annotations": []
       },
       {
@@ -1041,8 +1048,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T09:37:35Z",
-        "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/47791876906",
+        "latest_run_at": "2026-12-07T23:35:36Z",
+        "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/47945859714",
         "annotations": []
       },
       {
@@ -1054,8 +1061,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2026-12-07T07:41:36Z",
-        "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/47773898046",
+        "latest_run_at": "2026-12-08T07:30:21Z",
+        "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/48011189395",
         "annotations": []
       }
     ]
@@ -1415,7 +1422,7 @@
         "self_hosted_scan": {
           "org": "wenchiehlee-money",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:24:12.122364+00:00",
+          "scanned_at": "2026-12-08T08:23:39.056028+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1450,7 +1457,7 @@
         "self_hosted_scan": {
           "org": "wenchiehlee-money",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:12.122592+00:00",
+          "scanned_at": "2026-12-08T08:23:39.056300+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1481,7 +1488,33 @@
         "html_url": "https://github.com/wenchiehlee-money/Company-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "disabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee-money",
+          "status": "clean",
+          "scanned_at": "2026-12-08T08:23:39.056524+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "wenchiehlee-money/Miz.Fetch",
@@ -1494,7 +1527,7 @@
         "self_hosted_scan": {
           "org": "wenchiehlee-money",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:12.122803+00:00",
+          "scanned_at": "2026-12-08T08:23:39.056753+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1529,7 +1562,7 @@
         "self_hosted_scan": {
           "org": "wenchiehlee-money",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:12.122948+00:00",
+          "scanned_at": "2026-12-08T08:23:43.315599+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1560,7 +1593,33 @@
         "html_url": "https://github.com/wenchiehlee-money/Theme-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "disabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee-money",
+          "status": "clean",
+          "scanned_at": "2026-12-08T08:23:43.669424+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "wenchiehlee-money/TW-institutional-investment-theses",
@@ -1573,7 +1632,7 @@
         "self_hosted_scan": {
           "org": "wenchiehlee-money",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:24:20.408438+00:00",
+          "scanned_at": "2026-12-08T08:23:51.091348+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1582,10 +1641,10 @@
           "trivy_secret_findings": 0,
           "secret_findings_total": 0,
           "trivy_vuln": {
-            "total": 52,
-            "critical": 7,
-            "high": 30,
-            "medium": 15,
+            "total": 1,
+            "critical": 1,
+            "high": 0,
+            "medium": 0,
             "low": 0
           },
           "trivy_misconfig": {
@@ -1608,7 +1667,7 @@
         "self_hosted_scan": {
           "org": "wenchiehlee-money",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:24:23.431742+00:00",
+          "scanned_at": "2026-12-08T08:23:57.901009+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1617,11 +1676,11 @@
           "trivy_secret_findings": 0,
           "secret_findings_total": 0,
           "trivy_vuln": {
-            "total": 70,
-            "critical": 7,
-            "high": 40,
-            "medium": 22,
-            "low": 1
+            "total": 1,
+            "critical": 1,
+            "high": 0,
+            "medium": 0,
+            "low": 0
           },
           "trivy_misconfig": {
             "total": 0,
@@ -1639,7 +1698,33 @@
         "html_url": "https://github.com/wenchiehlee/Secret-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled"
+        "dependabot_updates": "disabled",
+        "self_hosted_scan": {
+          "org": "wenchiehlee",
+          "status": "clean",
+          "scanned_at": "2026-12-08T08:23:59.857672+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        }
       },
       {
         "repo": "wenchiehlee/SecureRepoGuard",
@@ -1652,7 +1737,7 @@
         "self_hosted_scan": {
           "org": "wenchiehlee",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:26.775273+00:00",
+          "scanned_at": "2026-12-08T08:24:07.839638+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1687,7 +1772,7 @@
         "self_hosted_scan": {
           "org": "wenchiehlee",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:33.653876+00:00",
+          "scanned_at": "2026-12-08T08:24:08.547747+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1722,7 +1807,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:37.598854+00:00",
+          "scanned_at": "2026-12-08T08:24:12.639927+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1757,7 +1842,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:38.343431+00:00",
+          "scanned_at": "2026-12-08T08:24:14.336695+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1792,7 +1877,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:46.474517+00:00",
+          "scanned_at": "2026-12-08T08:24:14.596402+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1827,7 +1912,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:47.354014+00:00",
+          "scanned_at": "2026-12-08T08:24:21.073085+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1862,7 +1947,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:51.393343+00:00",
+          "scanned_at": "2026-12-08T08:24:22.926786+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1897,7 +1982,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:53.541884+00:00",
+          "scanned_at": "2026-12-08T08:24:27.275351+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1932,7 +2017,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:24:57.101656+00:00",
+          "scanned_at": "2026-12-08T08:24:30.481984+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -1967,7 +2052,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:57.548154+00:00",
+          "scanned_at": "2026-12-08T08:24:30.761176+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2002,7 +2087,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:24:59.894927+00:00",
+          "scanned_at": "2026-12-08T08:24:34.999545+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2037,7 +2122,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:25:06.795054+00:00",
+          "scanned_at": "2026-12-08T08:24:42.298470+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2072,7 +2157,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:06.929642+00:00",
+          "scanned_at": "2026-12-08T08:24:43.078417+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2107,7 +2192,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:25:08.574073+00:00",
+          "scanned_at": "2026-12-08T08:24:44.296244+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2142,7 +2227,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:12.796919+00:00",
+          "scanned_at": "2026-12-08T08:24:50.300419+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2177,7 +2262,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:13.209499+00:00",
+          "scanned_at": "2026-12-08T08:24:50.573476+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2212,7 +2297,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:15.905695+00:00",
+          "scanned_at": "2026-12-08T08:24:53.062538+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2247,7 +2332,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:16.930840+00:00",
+          "scanned_at": "2026-12-08T08:24:57.791442+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2282,7 +2367,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:22.387711+00:00",
+          "scanned_at": "2026-12-08T08:25:00.910646+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2317,7 +2402,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:23.994221+00:00",
+          "scanned_at": "2026-12-08T08:25:04.575166+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2352,7 +2437,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:25.545772+00:00",
+          "scanned_at": "2026-12-08T08:25:08.287793+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2387,7 +2472,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:27.260812+00:00",
+          "scanned_at": "2026-12-08T08:25:08.331889+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2422,7 +2507,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:31.078106+00:00",
+          "scanned_at": "2026-12-08T08:25:14.986543+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2457,7 +2542,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:25:36.044731+00:00",
+          "scanned_at": "2026-12-08T08:25:21.614897+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2492,7 +2577,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:40.859486+00:00",
+          "scanned_at": "2026-12-08T08:25:27.472317+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2527,7 +2612,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:42.997944+00:00",
+          "scanned_at": "2026-12-08T08:25:30.832979+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2562,7 +2647,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:49.836531+00:00",
+          "scanned_at": "2026-12-08T08:25:35.404159+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2597,7 +2682,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:50.345894+00:00",
+          "scanned_at": "2026-12-08T08:25:40.446191+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2632,7 +2717,7 @@
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:57.522641+00:00",
+          "scanned_at": "2026-12-08T08:25:44.799793+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2665,26 +2750,26 @@
       }
     ],
     "private_self_hosted_scan": {
-      "generated_at": "2026-12-07T04:26:36.298407+00:00",
+      "generated_at": "2026-12-08T08:26:37.026344+00:00",
       "scanners": [
         "gitleaks",
         "trivy"
       ],
       "gitleaks_version": "8.30.1",
       "trivy_version": "Version: 0.77.0",
-      "total_private_repos": 35,
-      "scanned_count": 35,
-      "clean_secret_count": 35,
+      "total_private_repos": 38,
+      "scanned_count": 38,
+      "clean_secret_count": 38,
       "repos_with_secret_findings": 0,
       "total_secret_findings": 0,
-      "total_trivy_vuln_critical": 15,
-      "total_trivy_vuln_high": 72,
+      "total_trivy_vuln_critical": 3,
+      "total_trivy_vuln_high": 2,
       "total_trivy_misconfig_high_crit": 6,
       "repos": {
         "ZhongZheng782/AI-Usage": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:37.598854+00:00",
+          "scanned_at": "2026-12-08T08:24:12.639927+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2710,7 +2795,7 @@
         "ZhongZheng782/Book-Deck": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:46.474517+00:00",
+          "scanned_at": "2026-12-08T08:24:14.596402+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2736,7 +2821,7 @@
         "ZhongZheng782/FamilyHealthyCheck": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:47.354014+00:00",
+          "scanned_at": "2026-12-08T08:24:21.073085+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2762,7 +2847,7 @@
         "ZhongZheng782/GoogleAnalytics": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:51.393343+00:00",
+          "scanned_at": "2026-12-08T08:24:22.926786+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2788,7 +2873,7 @@
         "ZhongZheng782/GoogleSheet.ZhongZheng782": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:53.541884+00:00",
+          "scanned_at": "2026-12-08T08:24:27.275351+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2814,7 +2899,7 @@
         "ZhongZheng782/HomeAssistant": {
           "org": "ZhongZheng782",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:24:57.101656+00:00",
+          "scanned_at": "2026-12-08T08:24:30.481984+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2840,7 +2925,7 @@
         "ZhongZheng782/LineMonitoring": {
           "org": "ZhongZheng782",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:24:59.894927+00:00",
+          "scanned_at": "2026-12-08T08:24:34.999545+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2866,7 +2951,7 @@
         "ZhongZheng782/LinePriceBot": {
           "org": "ZhongZheng782",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:25:06.795054+00:00",
+          "scanned_at": "2026-12-08T08:24:42.298470+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2892,7 +2977,7 @@
         "ZhongZheng782/LineStockBot": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:06.929642+00:00",
+          "scanned_at": "2026-12-08T08:24:43.078417+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2918,7 +3003,7 @@
         "ZhongZheng782/Llm-Cli-APIServer": {
           "org": "ZhongZheng782",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:25:08.574073+00:00",
+          "scanned_at": "2026-12-08T08:24:44.296244+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2944,7 +3029,7 @@
         "ZhongZheng782/Logo_Icon": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:12.796919+00:00",
+          "scanned_at": "2026-12-08T08:24:50.300419+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2970,7 +3055,7 @@
         "ZhongZheng782/Mac-mini": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:13.209499+00:00",
+          "scanned_at": "2026-12-08T08:24:50.573476+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -2996,7 +3081,7 @@
         "ZhongZheng782/Mail-Deck": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:15.905695+00:00",
+          "scanned_at": "2026-12-08T08:24:53.062538+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3022,7 +3107,7 @@
         "ZhongZheng782/Music-Deck": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:16.930840+00:00",
+          "scanned_at": "2026-12-08T08:24:57.791442+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3048,7 +3133,7 @@
         "ZhongZheng782/NASearch": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:22.387711+00:00",
+          "scanned_at": "2026-12-08T08:25:00.910646+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3074,7 +3159,7 @@
         "ZhongZheng782/Photo-Deck": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:23.994221+00:00",
+          "scanned_at": "2026-12-08T08:25:04.575166+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3100,7 +3185,7 @@
         "ZhongZheng782/PostgraduateEntrancePath": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:25.545772+00:00",
+          "scanned_at": "2026-12-08T08:25:08.287793+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3126,7 +3211,7 @@
         "ZhongZheng782/Python-Actions.GoodInfo.Analyzer": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:27.260812+00:00",
+          "scanned_at": "2026-12-08T08:25:08.331889+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3152,7 +3237,7 @@
         "ZhongZheng782/TW.LandWatcher": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:40.859486+00:00",
+          "scanned_at": "2026-12-08T08:25:27.472317+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3178,7 +3263,7 @@
         "ZhongZheng782/TravelAPP": {
           "org": "ZhongZheng782",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:25:36.044731+00:00",
+          "scanned_at": "2026-12-08T08:25:21.614897+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3204,7 +3289,7 @@
         "ZhongZheng782/VirtualWriter": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:42.997944+00:00",
+          "scanned_at": "2026-12-08T08:25:30.832979+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3230,7 +3315,7 @@
         "ZhongZheng782/Workspace-Admin": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:57.522641+00:00",
+          "scanned_at": "2026-12-08T08:25:44.799793+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3256,7 +3341,7 @@
         "ZhongZheng782/andy": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:38.343431+00:00",
+          "scanned_at": "2026-12-08T08:24:14.336695+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3282,7 +3367,7 @@
         "ZhongZheng782/invoices": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:57.548154+00:00",
+          "scanned_at": "2026-12-08T08:24:30.761176+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3308,7 +3393,7 @@
         "ZhongZheng782/repo-map": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:31.078106+00:00",
+          "scanned_at": "2026-12-08T08:25:14.986543+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3334,7 +3419,7 @@
         "ZhongZheng782/wenchiehlee.quickconnect.to": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:49.836531+00:00",
+          "scanned_at": "2026-12-08T08:25:35.404159+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3360,7 +3445,7 @@
         "ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager": {
           "org": "ZhongZheng782",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:25:50.345894+00:00",
+          "scanned_at": "2026-12-08T08:25:40.446191+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3386,7 +3471,33 @@
         "wenchiehlee-money/ChatGPT": {
           "org": "wenchiehlee-money",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:12.122592+00:00",
+          "scanned_at": "2026-12-08T08:23:39.056300+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-money/Company-Deck": {
+          "org": "wenchiehlee-money",
+          "status": "clean",
+          "scanned_at": "2026-12-08T08:23:39.056524+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3412,7 +3523,7 @@
         "wenchiehlee-money/Miz.Fetch": {
           "org": "wenchiehlee-money",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:12.122803+00:00",
+          "scanned_at": "2026-12-08T08:23:39.056753+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3438,7 +3549,7 @@
         "wenchiehlee-money/TAIEX.TW": {
           "org": "wenchiehlee-money",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:12.122948+00:00",
+          "scanned_at": "2026-12-08T08:23:43.315599+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3464,59 +3575,7 @@
         "wenchiehlee-money/TW-institutional-investment-theses": {
           "org": "wenchiehlee-money",
           "status": "findings",
-          "scanned_at": "2026-12-07T04:24:20.408438+00:00",
-          "scanners": [
-            "gitleaks",
-            "trivy"
-          ],
-          "gitleaks_findings": 0,
-          "trivy_secret_findings": 0,
-          "secret_findings_total": 0,
-          "trivy_vuln": {
-            "total": 52,
-            "critical": 7,
-            "high": 30,
-            "medium": 15,
-            "low": 0
-          },
-          "trivy_misconfig": {
-            "total": 0,
-            "critical": 0,
-            "high": 0,
-            "medium": 0,
-            "low": 0
-          }
-        },
-        "wenchiehlee-money/TW-institutional-research": {
-          "org": "wenchiehlee-money",
-          "status": "findings",
-          "scanned_at": "2026-12-07T04:24:23.431742+00:00",
-          "scanners": [
-            "gitleaks",
-            "trivy"
-          ],
-          "gitleaks_findings": 0,
-          "trivy_secret_findings": 0,
-          "secret_findings_total": 0,
-          "trivy_vuln": {
-            "total": 70,
-            "critical": 7,
-            "high": 40,
-            "medium": 22,
-            "low": 1
-          },
-          "trivy_misconfig": {
-            "total": 0,
-            "critical": 0,
-            "high": 0,
-            "medium": 0,
-            "low": 0
-          }
-        },
-        "wenchiehlee-money/biztrends.TW": {
-          "org": "wenchiehlee-money",
-          "status": "findings",
-          "scanned_at": "2026-12-07T04:24:12.122364+00:00",
+          "scanned_at": "2026-12-08T08:23:51.091348+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3539,10 +3598,114 @@
             "low": 0
           }
         },
+        "wenchiehlee-money/TW-institutional-research": {
+          "org": "wenchiehlee-money",
+          "status": "findings",
+          "scanned_at": "2026-12-08T08:23:57.901009+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 1,
+            "critical": 1,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-money/Theme-Deck": {
+          "org": "wenchiehlee-money",
+          "status": "clean",
+          "scanned_at": "2026-12-08T08:23:43.669424+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee-money/biztrends.TW": {
+          "org": "wenchiehlee-money",
+          "status": "findings",
+          "scanned_at": "2026-12-08T08:23:39.056028+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 1,
+            "critical": 1,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
+        "wenchiehlee/Secret-Deck": {
+          "org": "wenchiehlee",
+          "status": "clean",
+          "scanned_at": "2026-12-08T08:23:59.857672+00:00",
+          "scanners": [
+            "gitleaks",
+            "trivy"
+          ],
+          "gitleaks_findings": 0,
+          "trivy_secret_findings": 0,
+          "secret_findings_total": 0,
+          "trivy_vuln": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          },
+          "trivy_misconfig": {
+            "total": 0,
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0
+          }
+        },
         "wenchiehlee/SecureRepoGuard": {
           "org": "wenchiehlee",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:26.775273+00:00",
+          "scanned_at": "2026-12-08T08:24:07.839638+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3568,7 +3731,7 @@
         "wenchiehlee/Selenium-Action.Goodinfo-Weekly": {
           "org": "wenchiehlee",
           "status": "clean",
-          "scanned_at": "2026-12-07T04:24:33.653876+00:00",
+          "scanned_at": "2026-12-08T08:24:08.547747+00:00",
           "scanners": [
             "gitleaks",
             "trivy"
@@ -3595,15 +3758,15 @@
     }
   },
   "runner_telemetry": {
-    "total_annotation_count": 15,
-    "affected_schedule_count": 7,
-    "affected_repo_count": 7,
+    "total_annotation_count": 16,
+    "affected_schedule_count": 8,
+    "affected_repo_count": 8,
     "runner_env_annotation_count": 3,
     "runner_env_schedule_count": 3,
     "runner_env_repo_count": 3,
-    "workflow_runtime_annotation_count": 12,
-    "workflow_runtime_schedule_count": 4,
-    "workflow_runtime_repo_count": 4,
+    "workflow_runtime_annotation_count": 13,
+    "workflow_runtime_schedule_count": 5,
+    "workflow_runtime_repo_count": 5,
     "message_groups": [
       {
         "level": "failure",
@@ -3611,6 +3774,7 @@
         "message": "Process completed with exit code 1.",
         "count": 6,
         "repos": [
+          "ZhongZheng782/Yahoo.Finance",
           "ZhongZheng782/YoutubeAudio.Fetch",
           "wenchiehlee-money/GoogleAlertManager",
           "wenchiehlee-money/My-TW-Coverage",
@@ -3657,7 +3821,16 @@
       {
         "level": "warning",
         "category": "workflow_runtime",
-        "message": "fetch timed out after 240s for jimainotebook; skipping for this run",
+        "message": "Unable to prepare the existing repository. The repository will be recreated instead.",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "cannot delete branch 'main' used by worktree at '/tmp/runner/work/YoutubeAudio.Fetch/YoutubeAudio.Fetch'",
         "count": 1,
         "repos": [
           "ZhongZheng782/YoutubeAudio.Fetch"
@@ -3666,7 +3839,7 @@
       {
         "level": "warning",
         "category": "workflow_runtime",
-        "message": "fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run",
+        "message": "fetch timed out after 240s for jimainotebook; skipping for this run",
         "count": 1,
         "repos": [
           "ZhongZheng782/YoutubeAudio.Fetch"
@@ -3719,6 +3892,7 @@
         "message": "Process completed with exit code 1.",
         "count": 6,
         "repos": [
+          "ZhongZheng782/Yahoo.Finance",
           "ZhongZheng782/YoutubeAudio.Fetch",
           "wenchiehlee-money/GoogleAlertManager",
           "wenchiehlee-money/My-TW-Coverage",
@@ -3746,7 +3920,16 @@
       {
         "level": "warning",
         "category": "workflow_runtime",
-        "message": "fetch timed out after 240s for jimainotebook; skipping for this run",
+        "message": "Unable to prepare the existing repository. The repository will be recreated instead.",
+        "count": 1,
+        "repos": [
+          "ZhongZheng782/YoutubeAudio.Fetch"
+        ]
+      },
+      {
+        "level": "failure",
+        "category": "workflow_runtime",
+        "message": "cannot delete branch 'main' used by worktree at '/tmp/runner/work/YoutubeAudio.Fetch/YoutubeAudio.Fetch'",
         "count": 1,
         "repos": [
           "ZhongZheng782/YoutubeAudio.Fetch"
@@ -3755,7 +3938,7 @@
       {
         "level": "warning",
         "category": "workflow_runtime",
-        "message": "fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run",
+        "message": "fetch timed out after 240s for jimainotebook; skipping for this run",
         "count": 1,
         "repos": [
           "ZhongZheng782/YoutubeAudio.Fetch"
@@ -3782,10 +3965,10 @@
     ],
     "affected_schedules": [
       {
-        "repo": "ZhongZheng782/YoutubeAudio.Fetch",
-        "workflow_name": "Daily channel fetch",
-        "file": "daily-channel-fetch.yml",
-        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/47840005151",
+        "repo": "ZhongZheng782/Yahoo.Finance",
+        "workflow_name": "Daily Yahoo Finance Fetch",
+        "file": "Actions-fetch.yaml",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/48002768884",
         "annotations": [
           {
             "level": "failure",
@@ -3793,18 +3976,19 @@
             "message": "Process completed with exit code 1.",
             "job_name": "fetch",
             "category": "workflow_runtime"
-          },
+          }
+        ]
+      },
+      {
+        "repo": "ZhongZheng782/YoutubeAudio.Fetch",
+        "workflow_name": "Daily channel fetch",
+        "file": "daily-channel-fetch.yml",
+        "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/48015492850",
+        "annotations": [
           {
             "level": "failure",
             "title": "",
             "message": "Process completed with exit code 1.",
-            "job_name": "fetch",
-            "category": "workflow_runtime"
-          },
-          {
-            "level": "warning",
-            "title": "",
-            "message": "fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run",
             "job_name": "fetch",
             "category": "workflow_runtime"
           },
@@ -3828,6 +4012,20 @@
             "message": "fetch timed out after 240s for wealth1974; skipping for this run",
             "job_name": "fetch",
             "category": "workflow_runtime"
+          },
+          {
+            "level": "warning",
+            "title": "",
+            "message": "Unable to prepare the existing repository. The repository will be recreated instead.",
+            "job_name": "fetch",
+            "category": "workflow_runtime"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "cannot delete branch 'main' used by worktree at '/tmp/runner/work/YoutubeAudio.Fetch/YoutubeAudio.Fetch'",
+            "job_name": "fetch",
+            "category": "workflow_runtime"
           }
         ]
       },
@@ -3835,7 +4033,7 @@
         "repo": "wenchiehlee-money/ChatGPT",
         "workflow_name": "Update ChatGPT content manifest",
         "file": "update-content-manifest.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/ChatGPT/actions/runs/47779530145",
+        "latest_run_url": "https://github.com/wenchiehlee-money/ChatGPT/actions/runs/47858043710",
         "annotations": [
           {
             "level": "warning",
@@ -3850,7 +4048,7 @@
         "repo": "wenchiehlee-money/GoogleAlertManager",
         "workflow_name": "Fetch Alerts",
         "file": "fetch.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/47746878157",
+        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/48016091114",
         "annotations": [
           {
             "level": "failure",
@@ -3872,7 +4070,7 @@
         "repo": "wenchiehlee-money/My-TW-Coverage",
         "workflow_name": "Daily Update Financials & Valuation",
         "file": "daily_update.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/47804419853",
+        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/48015283596",
         "annotations": [
           {
             "level": "failure",
@@ -4012,7 +4210,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:22.387711+00:00",
+            "scanned_at": "2026-12-08T08:25:00.910646+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -4068,8 +4266,8 @@
               "recent_4_icons": "✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T06:29:50Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/47764199050",
+              "latest_run_at": "2026-12-08T01:22:05Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Mac-mini/actions/runs/47961944665",
               "annotations": []
             }
           ],
@@ -4109,7 +4307,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:13.209499+00:00",
+            "scanned_at": "2026-12-08T08:24:50.573476+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -4162,8 +4360,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T14:30:30Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/andy/actions/runs/47842720249",
+              "latest_run_at": "2026-12-08T03:45:17Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/andy/actions/runs/47981270101",
               "annotations": []
             }
           ],
@@ -4203,7 +4401,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:38.343431+00:00",
+            "scanned_at": "2026-12-08T08:24:14.336695+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -4249,15 +4447,15 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/HomeAssistant",
-              "workflow_name": "Update Washer History README",
-              "file": "update-washer-readme.yml",
-              "path": ".github/workflows/update-washer-readme.yml",
+              "workflow_name": "Update UptimeRobot Status in README",
+              "file": "update-uptimerobot-readme.yml",
+              "path": ".github/workflows/update-uptimerobot-readme.yml",
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T10:45:43Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47803340175",
+              "latest_run_at": "2026-12-08T05:49:12Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47997225610",
               "annotations": []
             },
             {
@@ -4269,21 +4467,21 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T06:15:43Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47762379039",
+              "latest_run_at": "2026-12-08T01:16:16Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47961121452",
               "annotations": []
             },
             {
               "repo": "ZhongZheng782/HomeAssistant",
-              "workflow_name": "Update UptimeRobot Status in README",
-              "file": "update-uptimerobot-readme.yml",
-              "path": ".github/workflows/update-uptimerobot-readme.yml",
+              "workflow_name": "Update Washer History README",
+              "file": "update-washer-readme.yml",
+              "path": ".github/workflows/update-washer-readme.yml",
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T04:47:46Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47751751239",
+              "latest_run_at": "2026-12-08T00:11:59Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/HomeAssistant/actions/runs/47951536652",
               "annotations": []
             }
           ],
@@ -4323,7 +4521,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "findings",
-            "scanned_at": "2026-12-07T04:24:57.101656+00:00",
+            "scanned_at": "2026-12-08T08:24:30.481984+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -4374,8 +4572,21 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T14:57:54Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47848168690",
+              "latest_run_at": "2026-12-08T04:54:07Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47990058591",
+              "annotations": []
+            },
+            {
+              "repo": "ZhongZheng782/wenchiehlee.quickconnect.to",
+              "workflow_name": "Update UptimeRobot Status in README",
+              "file": "update-uptimerobot-readme.yml",
+              "path": ".github/workflows/update-uptimerobot-readme.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-08T01:16:54Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47961209540",
               "annotations": []
             },
             {
@@ -4389,19 +4600,6 @@
               "latest_event": "schedule",
               "latest_run_at": "2026-12-07T10:53:23Z",
               "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47804587246",
-              "annotations": []
-            },
-            {
-              "repo": "ZhongZheng782/wenchiehlee.quickconnect.to",
-              "workflow_name": "Update UptimeRobot Status in README",
-              "file": "update-uptimerobot-readme.yml",
-              "path": ".github/workflows/update-uptimerobot-readme.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T06:31:46Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/47764470512",
               "annotations": []
             }
           ],
@@ -4441,7 +4639,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:49.836531+00:00",
+            "scanned_at": "2026-12-08T08:25:35.404159+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -4490,8 +4688,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T08:23:10Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/actions/runs/47779858612",
+              "latest_run_at": "2026-12-08T08:15:05Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/actions/runs/48017800146",
               "annotations": []
             }
           ],
@@ -4553,7 +4751,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "findings",
-            "scanned_at": "2026-12-07T04:25:08.574073+00:00",
+            "scanned_at": "2026-12-08T08:24:44.296244+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -4654,29 +4852,17 @@
               "workflow_name": "Daily channel fetch",
               "file": "daily-channel-fetch.yml",
               "path": ".github/workflows/daily-channel-fetch.yml",
-              "consecutive_failures": 2,
-              "recent_4_icons": "❌❌✅✅",
+              "consecutive_failures": 1,
+              "recent_4_icons": "❌✅✅✅",
               "latest_conclusion": "failure",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T14:16:55Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/47840005151",
+              "latest_run_at": "2026-12-08T08:00:10Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/48015492850",
               "annotations": [
                 {
                   "level": "failure",
                   "title": "",
                   "message": "Process completed with exit code 1.",
-                  "job_name": "fetch"
-                },
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "Process completed with exit code 1.",
-                  "job_name": "fetch"
-                },
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run",
                   "job_name": "fetch"
                 },
                 {
@@ -4695,6 +4881,18 @@
                   "level": "warning",
                   "title": "",
                   "message": "fetch timed out after 240s for wealth1974; skipping for this run",
+                  "job_name": "fetch"
+                },
+                {
+                  "level": "warning",
+                  "title": "",
+                  "message": "Unable to prepare the existing repository. The repository will be recreated instead.",
+                  "job_name": "fetch"
+                },
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "cannot delete branch 'main' used by worktree at '/tmp/runner/work/YoutubeAudio.Fetch/YoutubeAudio.Fetch'",
                   "job_name": "fetch"
                 }
               ]
@@ -4798,7 +4996,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:50.345894+00:00",
+            "scanned_at": "2026-12-08T08:25:40.446191+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -4838,29 +5036,23 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/Yahoo.Finance",
-              "workflow_name": "Daily Yahoo Finance Wayback Fetch",
-              "file": "Actions-fetch-wayback.yaml",
-              "path": ".github/workflows/Actions-fetch-wayback.yaml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T08:45:01Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47783248557",
-              "annotations": []
-            },
-            {
-              "repo": "ZhongZheng782/Yahoo.Finance",
               "workflow_name": "Daily Yahoo Finance Fetch",
               "file": "Actions-fetch.yaml",
               "path": ".github/workflows/Actions-fetch.yaml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
+              "consecutive_failures": 1,
+              "recent_4_icons": "❌✅✅✅",
+              "latest_conclusion": "failure",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T01:25:24Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47728938715",
-              "annotations": []
+              "latest_run_at": "2026-12-08T06:30:20Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/48002768884",
+              "annotations": [
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Process completed with exit code 1.",
+                  "job_name": "fetch"
+                }
+              ]
             },
             {
               "repo": "ZhongZheng782/Yahoo.Finance",
@@ -4871,8 +5063,21 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T23:56:26Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47719165007",
+              "latest_run_at": "2026-12-08T05:58:09Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47998368907",
+              "annotations": []
+            },
+            {
+              "repo": "ZhongZheng782/Yahoo.Finance",
+              "workflow_name": "Daily Yahoo Finance Wayback Fetch",
+              "file": "Actions-fetch-wayback.yaml",
+              "path": ".github/workflows/Actions-fetch-wayback.yaml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-07T08:45:01Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/47783248557",
               "annotations": []
             }
           ],
@@ -4959,7 +5164,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "findings",
-            "scanned_at": "2026-12-07T04:24:59.894927+00:00",
+            "scanned_at": "2026-12-08T08:24:34.999545+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5003,9 +5208,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T11:51:21Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/47814190539",
+              "latest_event": "push",
+              "latest_run_at": "2026-12-08T06:20:35Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/48001430499",
               "annotations": []
             },
             {
@@ -5058,7 +5263,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:27.260812+00:00",
+            "scanned_at": "2026-12-08T08:25:08.331889+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5103,8 +5308,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T14:47:34Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/47846110692",
+              "latest_run_at": "2026-12-08T04:01:29Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/47983309469",
               "annotations": []
             },
             {
@@ -5116,8 +5321,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-01T01:32:56Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/46554209756",
+              "latest_run_at": "2026-12-08T01:39:13Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Win11/actions/runs/47964351201",
               "annotations": []
             }
           ],
@@ -5216,7 +5421,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:37.598854+00:00",
+            "scanned_at": "2026-12-08T08:24:12.639927+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5260,8 +5465,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T17:30:42Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/FamilyHealthyCheck/actions/runs/47679543042",
+              "latest_run_at": "2026-12-07T22:12:28Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/FamilyHealthyCheck/actions/runs/47931508758",
               "annotations": []
             }
           ],
@@ -5301,7 +5506,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:47.354014+00:00",
+            "scanned_at": "2026-12-08T08:24:21.073085+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5345,8 +5550,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T16:26:23Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/GoogleAnalytics/actions/runs/47673036227",
+              "latest_run_at": "2026-12-07T20:50:43Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/GoogleAnalytics/actions/runs/47916058687",
               "annotations": []
             }
           ],
@@ -5386,7 +5591,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:51.393343+00:00",
+            "scanned_at": "2026-12-08T08:24:22.926786+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5502,7 +5707,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:57.548154+00:00",
+            "scanned_at": "2026-12-08T08:24:30.761176+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5543,11 +5748,11 @@
               "file": "portal-pages-deploy.yml",
               "path": ".github/workflows/portal-pages-deploy.yml",
               "consecutive_failures": 0,
-              "recent_4_icons": "✅❌❌❌",
+              "recent_4_icons": "✅✅✅❌",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T09:52:49Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/47794451739",
+              "latest_run_at": "2026-12-08T08:39:13Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/48021629221",
               "annotations": []
             }
           ],
@@ -5587,7 +5792,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:15.905695+00:00",
+            "scanned_at": "2026-12-08T08:24:53.062538+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5658,7 +5863,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:23.994221+00:00",
+            "scanned_at": "2026-12-08T08:25:04.575166+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5751,7 +5956,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "findings",
-            "scanned_at": "2026-12-07T04:25:36.044731+00:00",
+            "scanned_at": "2026-12-08T08:25:21.614897+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5820,7 +6025,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:46.474517+00:00",
+            "scanned_at": "2026-12-08T08:24:14.596402+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5889,7 +6094,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:53.541884+00:00",
+            "scanned_at": "2026-12-08T08:24:27.275351+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -5958,7 +6163,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "findings",
-            "scanned_at": "2026-12-07T04:25:06.795054+00:00",
+            "scanned_at": "2026-12-08T08:24:42.298470+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -6027,7 +6232,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:06.929642+00:00",
+            "scanned_at": "2026-12-08T08:24:43.078417+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -6096,7 +6301,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:12.796919+00:00",
+            "scanned_at": "2026-12-08T08:24:50.300419+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -6165,7 +6370,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:16.930840+00:00",
+            "scanned_at": "2026-12-08T08:24:57.791442+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -6234,7 +6439,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:25.545772+00:00",
+            "scanned_at": "2026-12-08T08:25:08.287793+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -6303,7 +6508,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:31.078106+00:00",
+            "scanned_at": "2026-12-08T08:25:14.986543+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -6372,7 +6577,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:40.859486+00:00",
+            "scanned_at": "2026-12-08T08:25:27.472317+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -6441,7 +6646,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:42.997944+00:00",
+            "scanned_at": "2026-12-08T08:25:30.832979+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -6510,7 +6715,7 @@
           "self_hosted_scan": {
             "org": "ZhongZheng782",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:25:57.522641+00:00",
+            "scanned_at": "2026-12-08T08:25:44.799793+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -6567,8 +6772,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T00:53:30Z",
-              "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/47725379647",
+              "latest_run_at": "2026-12-08T06:19:59Z",
+              "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/48001343229",
               "annotations": []
             },
             {
@@ -6580,8 +6785,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T23:56:33Z",
-              "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/47719175550",
+              "latest_run_at": "2026-12-08T05:58:06Z",
+              "latest_run_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/actions/runs/47998362634",
               "annotations": []
             }
           ],
@@ -6831,8 +7036,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T01:21:16Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47728481166",
+              "latest_run_at": "2026-12-08T06:29:18Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/48002625379",
               "annotations": []
             },
             {
@@ -6844,8 +7049,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T13:46:29Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47656931450",
+              "latest_run_at": "2026-12-07T15:53:16Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/47859552025",
               "annotations": []
             }
           ],
@@ -6966,8 +7171,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T15:59:00Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/actions/runs/47670196989",
+              "latest_run_at": "2026-12-07T20:17:11Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/actions/runs/47909597219",
               "annotations": []
             }
           ],
@@ -7027,8 +7232,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T16:14:03Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.PER/actions/runs/47671759504",
+              "latest_run_at": "2026-12-07T20:38:40Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Python-Actions.PER/actions/runs/47913770251",
               "annotations": []
             }
           ],
@@ -7088,8 +7293,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T07:39:00Z",
-              "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/47773533419",
+              "latest_run_at": "2026-12-08T07:30:08Z",
+              "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/48011155450",
               "annotations": []
             }
           ],
@@ -7149,8 +7354,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T11:20:08Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/actions/runs/47809049467",
+              "latest_run_at": "2026-12-08T03:28:07Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/actions/runs/47979027890",
               "annotations": []
             }
           ],
@@ -7210,8 +7415,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T16:05:23Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/47670875879",
+              "latest_run_at": "2026-12-07T20:26:46Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/47911473867",
               "annotations": []
             }
           ],
@@ -7271,8 +7476,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T02:22:33Z",
-              "latest_run_url": "https://github.com/wenchiehlee/skills/actions/runs/47735169531",
+              "latest_run_at": "2026-12-08T07:01:08Z",
+              "latest_run_url": "https://github.com/wenchiehlee/skills/actions/runs/48007017365",
               "annotations": []
             }
           ],
@@ -7424,8 +7629,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T08:57:10Z",
-              "latest_run_url": "https://github.com/wenchiehlee/llm/actions/runs/47785129565",
+              "latest_run_at": "2026-12-08T08:34:48Z",
+              "latest_run_url": "https://github.com/wenchiehlee/llm/actions/runs/48020924605",
               "annotations": []
             }
           ],
@@ -7569,19 +7774,6 @@
           "schedules": [
             {
               "repo": "wenchiehlee/wjlee-barco",
-              "workflow_name": "Latest WP activity",
-              "file": "WP-post-workflow.yml",
-              "path": ".github/workflows/WP-post-workflow.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T09:37:35Z",
-              "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/47791876906",
-              "annotations": []
-            },
-            {
-              "repo": "wenchiehlee/wjlee-barco",
               "workflow_name": "Latest blog post workflow",
               "file": "blog-post-workflow.yml",
               "path": ".github/workflows/blog-post-workflow.yml",
@@ -7589,8 +7781,21 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T07:41:36Z",
-              "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/47773898046",
+              "latest_run_at": "2026-12-08T07:30:21Z",
+              "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/48011189395",
+              "annotations": []
+            },
+            {
+              "repo": "wenchiehlee/wjlee-barco",
+              "workflow_name": "Latest WP activity",
+              "file": "WP-post-workflow.yml",
+              "path": ".github/workflows/WP-post-workflow.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-07T23:35:36Z",
+              "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/47945859714",
               "annotations": []
             }
           ],
@@ -7690,11 +7895,11 @@
               "file": "deploy-pages.yml",
               "path": ".github/workflows/deploy-pages.yml",
               "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅❌",
+              "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T06:38:13Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/47765331831",
+              "latest_run_at": "2026-12-08T01:25:39Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Analytics-Deck/actions/runs/47962452906",
               "annotations": []
             }
           ],
@@ -7797,8 +8002,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T15:40:11Z",
-              "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/47856886900",
+              "latest_run_at": "2026-12-08T05:09:19Z",
+              "latest_run_url": "https://github.com/wenchiehlee/dockers/actions/runs/47992010785",
               "annotations": []
             }
           ],
@@ -7898,11 +8103,11 @@
               "file": "deploy-pages.yml",
               "path": ".github/workflows/deploy-pages.yml",
               "consecutive_failures": 0,
-              "recent_4_icons": "✅❌✅✅",
+              "recent_4_icons": "✅✅❌✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T05:09:38Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47754212265",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-07T15:44:46Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/47857813871",
               "annotations": []
             }
           ],
@@ -8050,8 +8255,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T04:23:41Z",
-              "latest_run_url": "https://github.com/wenchiehlee/SecureRepoGuard/actions/runs/47748958338",
+              "latest_run_at": "2026-12-08T08:23:16Z",
+              "latest_run_url": "https://github.com/wenchiehlee/SecureRepoGuard/actions/runs/48019083523",
               "annotations": []
             }
           ],
@@ -8091,7 +8296,7 @@
           "self_hosted_scan": {
             "org": "wenchiehlee",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:26.775273+00:00",
+            "scanned_at": "2026-12-08T08:24:07.839638+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -8162,7 +8367,7 @@
           "self_hosted_scan": {
             "org": "wenchiehlee",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:33.653876+00:00",
+            "scanned_at": "2026-12-08T08:24:08.547747+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -8313,6 +8518,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee",
+            "status": "clean",
+            "scanned_at": "2026-12-08T08:23:59.857672+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         }
       ]
@@ -8345,7 +8576,7 @@
               "file": "check-data-health.yml",
               "path": ".github/workflows/check-data-health.yml",
               "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅❌",
+              "recent_4_icons": "✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
               "latest_run_at": "2026-12-07T13:57:44Z",
@@ -8434,7 +8665,7 @@
           "self_hosted_scan": {
             "org": "wenchiehlee-money",
             "status": "findings",
-            "scanned_at": "2026-12-07T04:24:12.122364+00:00",
+            "scanned_at": "2026-12-08T08:23:39.056028+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -8477,6 +8708,19 @@
           "schedules": [
             {
               "repo": "wenchiehlee-money/InvestorConference",
+              "workflow_name": "Sync Yahoo Finance Consensus",
+              "file": "sync-yahoo-finance-consensus.yml",
+              "path": ".github/workflows/sync-yahoo-finance-consensus.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-08T06:46:47Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/48005035044",
+              "annotations": []
+            },
+            {
+              "repo": "wenchiehlee-money/InvestorConference",
               "workflow_name": "Daily Auto-Ingest from TODO",
               "file": "daily-ingest.yml",
               "path": ".github/workflows/daily-ingest.yml",
@@ -8486,19 +8730,6 @@
               "latest_event": "schedule",
               "latest_run_at": "2026-12-07T10:54:48Z",
               "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/47804817451",
-              "annotations": []
-            },
-            {
-              "repo": "wenchiehlee-money/InvestorConference",
-              "workflow_name": "Sync Yahoo Finance Consensus",
-              "file": "sync-yahoo-finance-consensus.yml",
-              "path": ".github/workflows/sync-yahoo-finance-consensus.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T01:55:44Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/InvestorConference/actions/runs/47732167758",
               "annotations": []
             }
           ],
@@ -8560,8 +8791,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T05:00:50Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/47753190122",
+              "latest_run_at": "2026-12-08T08:55:27Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/48024203006",
               "annotations": []
             },
             {
@@ -8573,8 +8804,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T04:06:24Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/47746878157",
+              "latest_run_at": "2026-12-08T08:04:02Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/48016091114",
               "annotations": [
                 {
                   "level": "failure",
@@ -8642,6 +8873,19 @@
           "schedules": [
             {
               "repo": "wenchiehlee-money/TAIEX.TW",
+              "workflow_name": "Update README Status",
+              "file": "update-readme.yml",
+              "path": ".github/workflows/update-readme.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "push",
+              "latest_run_at": "2026-12-08T06:31:57Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/48002993655",
+              "annotations": []
+            },
+            {
+              "repo": "wenchiehlee-money/TAIEX.TW",
               "workflow_name": "Daily Data Gap Scan",
               "file": "daily-gap-scan.yml",
               "path": ".github/workflows/daily-gap-scan.yml",
@@ -8651,19 +8895,6 @@
               "latest_event": "schedule",
               "latest_run_at": "2026-12-07T11:11:09Z",
               "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47807528576",
-              "annotations": []
-            },
-            {
-              "repo": "wenchiehlee-money/TAIEX.TW",
-              "workflow_name": "Update README Status",
-              "file": "update-readme.yml",
-              "path": ".github/workflows/update-readme.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T10:05:27Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/47796582855",
               "annotations": []
             }
           ],
@@ -8703,7 +8934,7 @@
           "self_hosted_scan": {
             "org": "wenchiehlee-money",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:12.122948+00:00",
+            "scanned_at": "2026-12-08T08:23:43.315599+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -8858,8 +9089,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T10:52:20Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/47804419853",
+              "latest_run_at": "2026-12-08T07:58:42Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/48015283596",
               "annotations": [
                 {
                   "level": "failure",
@@ -8919,6 +9150,19 @@
           "schedules": [
             {
               "repo": "wenchiehlee-money/TW-institutional-research",
+              "workflow_name": "Daily Watchlists",
+              "file": "daily-watchlists.yml",
+              "path": ".github/workflows/daily-watchlists.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅❌❌",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-08T07:10:49Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/48008395574",
+              "annotations": []
+            },
+            {
+              "repo": "wenchiehlee-money/TW-institutional-research",
               "workflow_name": "Daily LLM Triage",
               "file": "daily-llm-triage.yml",
               "path": ".github/workflows/daily-llm-triage.yml",
@@ -8936,19 +9180,6 @@
                   "job_name": "triage"
                 }
               ]
-            },
-            {
-              "repo": "wenchiehlee-money/TW-institutional-research",
-              "workflow_name": "Daily Watchlists",
-              "file": "daily-watchlists.yml",
-              "path": ".github/workflows/daily-watchlists.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅❌❌❌",
-              "latest_conclusion": "success",
-              "latest_event": "workflow_dispatch",
-              "latest_run_at": "2026-12-07T08:03:40Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/47776941968",
-              "annotations": []
             }
           ],
           "pages": {
@@ -8987,7 +9218,7 @@
           "self_hosted_scan": {
             "org": "wenchiehlee-money",
             "status": "findings",
-            "scanned_at": "2026-12-07T04:24:23.431742+00:00",
+            "scanned_at": "2026-12-08T08:23:57.901009+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -8996,11 +9227,11 @@
             "trivy_secret_findings": 0,
             "secret_findings_total": 0,
             "trivy_vuln": {
-              "total": 70,
-              "critical": 7,
-              "high": 40,
-              "medium": 22,
-              "low": 1
+              "total": 1,
+              "critical": 1,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             },
             "trivy_misconfig": {
               "total": 0,
@@ -9031,9 +9262,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T08:21:02Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/ChatGPT/actions/runs/47779530145",
+              "latest_event": "push",
+              "latest_run_at": "2026-12-07T15:45:50Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/ChatGPT/actions/runs/47858043710",
               "annotations": [
                 {
                   "level": "warning",
@@ -9080,7 +9311,7 @@
           "self_hosted_scan": {
             "org": "wenchiehlee-money",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:12.122592+00:00",
+            "scanned_at": "2026-12-08T08:23:39.056300+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -9125,8 +9356,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T21:34:15Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/47704709251",
+              "latest_run_at": "2026-12-08T03:16:25Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/VIX/actions/runs/47977502599",
               "annotations": []
             }
           ],
@@ -9367,7 +9598,7 @@
           "self_hosted_scan": {
             "org": "wenchiehlee-money",
             "status": "findings",
-            "scanned_at": "2026-12-07T04:24:20.408438+00:00",
+            "scanned_at": "2026-12-08T08:23:51.091348+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -9376,10 +9607,10 @@
             "trivy_secret_findings": 0,
             "secret_findings_total": 0,
             "trivy_vuln": {
-              "total": 52,
-              "critical": 7,
-              "high": 30,
-              "medium": 15,
+              "total": 1,
+              "critical": 1,
+              "high": 0,
+              "medium": 0,
               "low": 0
             },
             "trivy_misconfig": {
@@ -9776,6 +10007,32 @@
               "total": 0,
               "items": []
             }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee-money",
+            "status": "clean",
+            "scanned_at": "2026-12-08T08:23:39.056524+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            }
           }
         },
         {
@@ -9866,7 +10123,7 @@
           "self_hosted_scan": {
             "org": "wenchiehlee-money",
             "status": "clean",
-            "scanned_at": "2026-12-07T04:24:12.122803+00:00",
+            "scanned_at": "2026-12-08T08:23:39.056753+00:00",
             "scanners": [
               "gitleaks",
               "trivy"
@@ -10016,6 +10273,32 @@
             "malware": {
               "total": 0,
               "items": []
+            }
+          },
+          "self_hosted_scan": {
+            "org": "wenchiehlee-money",
+            "status": "clean",
+            "scanned_at": "2026-12-08T08:23:43.669424+00:00",
+            "scanners": [
+              "gitleaks",
+              "trivy"
+            ],
+            "gitleaks_findings": 0,
+            "trivy_secret_findings": 0,
+            "secret_findings_total": 0,
+            "trivy_vuln": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
+            },
+            "trivy_misconfig": {
+              "total": 0,
+              "critical": 0,
+              "high": 0,
+              "medium": 0,
+              "low": 0
             }
           }
         },
@@ -10260,6 +10543,19 @@
           "schedules": [
             {
               "repo": "wenchiehlee-investment/ConceptStocks",
+              "workflow_name": "Update Concept Stocks",
+              "file": "update_conceptstocks.yml",
+              "path": ".github/workflows/update_conceptstocks.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2026-12-08T07:39:03Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/48012460252",
+              "annotations": []
+            },
+            {
+              "repo": "wenchiehlee-investment/ConceptStocks",
               "workflow_name": "Update Company Financials",
               "file": "update_company_financials.yml",
               "path": ".github/workflows/update_company_financials.yml",
@@ -10269,19 +10565,6 @@
               "latest_event": "schedule",
               "latest_run_at": "2026-12-07T05:48:49Z",
               "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/47759056776",
-              "annotations": []
-            },
-            {
-              "repo": "wenchiehlee-investment/ConceptStocks",
-              "workflow_name": "Update Concept Stocks",
-              "file": "update_conceptstocks.yml",
-              "path": ".github/workflows/update_conceptstocks.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "push",
-              "latest_run_at": "2026-12-06T16:59:31Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/ConceptStocks/actions/runs/47676347170",
               "annotations": []
             }
           ],
@@ -10476,8 +10759,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T14:52:43Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/47847137419",
+              "latest_run_at": "2026-12-08T04:52:06Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/47989809249",
               "annotations": []
             },
             {
@@ -10563,8 +10846,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T17:34:39Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/47679946637",
+              "latest_run_at": "2026-12-07T22:20:29Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/47932992763",
               "annotations": []
             },
             {
@@ -10576,8 +10859,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T16:53:40Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/47675790080",
+              "latest_run_at": "2026-12-07T21:33:17Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/actions/runs/47924202748",
               "annotations": []
             }
           ],
@@ -10786,8 +11069,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-06T16:51:20Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/poorstock/actions/runs/47675559933",
+              "latest_run_at": "2026-12-07T21:28:39Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/poorstock/actions/runs/47923323711",
               "annotations": []
             }
           ],
@@ -10845,8 +11128,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2026-12-07T02:42:46Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/47737443906",
+              "latest_run_at": "2026-12-08T07:10:24Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/48008333709",
               "annotations": []
             }
           ],
