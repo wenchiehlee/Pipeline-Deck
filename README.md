@@ -21,39 +21,45 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **113 個活躍儲存庫**（排除已封存庫），其中 **78 個儲存庫** 具備自動化工作流，累計運行 **240 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-08 09:01:09 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **114 個活躍儲存庫**（排除已封存庫），其中 **78 個儲存庫** 具備自動化工作流，累計運行 **240 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-09 08:34:04 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`240 / 78 / 0 / 2`**（**240** 個工作流程 YAML · **78** 個活躍 Actions 庫 · **0** 個嚴重警報 · **2** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`240 / 78 / 1 / 2`**（**240** 個工作流程 YAML · **78** 個活躍 Actions 庫 · **1** 個嚴重警報 · **2** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 | [`ZhongZheng782`](https://github.com/ZhongZheng782) | 32 | 21 | **96** | 2 | 5 | **7** |
-| [`wenchiehlee`](https://github.com/wenchiehlee) | 32 | 29 | **68** | 9 | 29 | 0 |
+| [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **68** | 9 | 29 | 0 |
 | [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 31 | 14 | **45** | 4 | 23 | 0 |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 1 | 0 | **0** | 1 | 1 | 0 |
-| **全域總計** | **113** | **78** | **240 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **7 處** |
+| **全域總計** | **114** | **78** | **240 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **7 處** |
 
 ---
 
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
 - **常態排程監測總數**：`73` 個工作流程
-- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`0` 個
+- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`1` 個
 - **⚠️ 異常警告（連續失敗 1~3 次）**：`2` 個
-- **🟢 正常運行（最新一次執行成功）**：`71` 個
+- **🟢 正常運行（最新一次執行成功）**：`70` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
+
+#### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
+
+| # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
+|---|---|---|---|:---:|:---:|---|:---:|
+| 1 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **7 次** | `❌❌❌❌` | `2026-12-09T07:27:47` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/48252198399) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | Daily Yahoo Finance Fetch | `Actions-fetch.yaml` | **1 次** | `❌✅✅✅` | `2026-12-08T06:30:20` | [Run ↗](https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/48002768884) |
-| 2 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **1 次** | `❌✅✅✅` | `2026-12-08T08:00:10` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/48015492850) |
+| 1 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **1 次** | `❌✅✅` | `2026-12-08T14:45:07` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/48085129215) |
+| 2 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | Run Selenium On GitHub Action | `Selenium-Action.yaml` | **1 次** | `❌✅✅✅` | `2026-12-08T19:15:19` | [Run ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/48139878042) |
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
@@ -66,18 +72,16 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`13` 筆，影響 `5` 個儲存庫 / `5` 個排程工作流程
+- **腳本執行告警／失敗**：`12` 筆，影響 `5` 個儲存庫 / `5` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | 🔴 failure | Process completed with exit code 1. | 6 | 5 |
-| 2 | 🔴 failure | 2 valuation chart rows are broken or stale | 1 | 1 |
-| 3 | ⚠️ warning | CSV timestamp health warning: stale=2, broken=0 | 1 | 1 |
-| 4 | ⚠️ warning | Unable to prepare the existing repository. The repository will be recreated instead. | 1 | 1 |
-| 5 | 🔴 failure | cannot delete branch 'main' used by worktree at '/tmp/runner/work/YoutubeAudio.Fetch/YoutubeAudio.Fetch' | 1 | 1 |
-| 6 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
-| 7 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
-| 8 | ⚠️ warning | fetch timed out after 240s for wealth1974; skipping for this run | 1 | 1 |
+| 1 | 🔴 failure | Process completed with exit code 1. | 7 | 5 |
+| 2 | 🔴 failure | 191 valuation chart rows are broken or stale | 1 | 1 |
+| 3 | ⚠️ warning | fetch failed for smartmonthly-bw (exit 1) | 1 | 1 |
+| 4 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
+| 5 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
+| 6 | ⚠️ warning | fetch timed out after 240s for wealth1974; skipping for this run | 1 | 1 |
 
 ---
 
@@ -121,10 +125,10 @@
 
 ### 🛡️ 全域資安防護、Dependabot 與代碼品質觀測 (Security Posture & Code Quality)
 
-- **秘密掃描防護 (Secret Scanning)**：`75 / 75` Public 庫啟用（總計 `75` 庫；另 `38` 個 Private 庫需 GHAS 付費授權）
+- **秘密掃描防護 (Secret Scanning)**：`75 / 75` Public 庫啟用（總計 `75` 庫；另 `39` 個 Private 庫需 GHAS 付費授權）
 - **阻擋推送防護 (Push Protection)**：`75` 個儲存庫啟用
-- **Dependabot 自動安全修正**：`109` 個儲存庫啟用（Public `74 / 75` · Private `35 / 38`）
-- **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`38 / 38` Private 庫已覆蓋（秘密外洩 `0` 處 · Trivy 高/危漏洞 `3` Crit / `2` High · 設定風險 `6` 處）
+- **Dependabot 自動安全修正**：`109` 個儲存庫啟用（Public `74 / 75` · Private `35 / 39`）
+- **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`39 / 39` Private 庫已覆蓋（秘密外洩 `1` 處 · Trivy 高/危漏洞 `3` Crit / `3` High · 設定風險 `6` 處）
 - **Dependabot 待修復警報**：`7` 處（🔴 0 嚴重 · 🟠 2 高度 · 🟡 4 中度 · 🔵 1 低度）
 - **CodeQL 代碼品質與安全漏洞**：`0` 處（🔴 0 嚴重 · 🟠 0 高度 · 🟡 0 中度 · 🔵 0 低度）
 - **惡意代碼與外洩警報 (Malware / Leaks)**：`0` 處
@@ -137,14 +141,14 @@
 | 2 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **3** | 0 | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TravelAPP/security) |
 | 3 | [ZhongZheng782/Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/Synology-Photo-Tagger/security) |
 
-#### 🔒 Private 庫資安審查（SecureRepoGuard · Gitleaks + Trivy · 38/38 庫已掃描）
+#### 🔒 Private 庫資安審查（SecureRepoGuard · Gitleaks + Trivy · 39/39 庫已掃描）
 
 | # | Private 儲存庫 | Gitleaks / 秘密 | Trivy 漏洞 (C/H/M/L) | Trivy 設定 (C/H) | 詳細報告 |
 |---|---|:---:|:---:|:---:|:---:|
-| 1 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | 0 | `1/0/0/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=wenchiehlee-money/biztrends.TW) |
-| 2 | [wenchiehlee-money/TW-institutional-investment-theses](https://github.com/wenchiehlee-money/TW-institutional-investment-theses) | 0 | `1/0/0/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=wenchiehlee-money/TW-institutional-investment-theses) |
-| 3 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | 0 | `1/0/0/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=wenchiehlee-money/TW-institutional-research) |
-| 4 | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | 0 | `0/1/1/1` | `0/2` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/Llm-Cli-APIServer) |
+| 1 | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | 🔑 **1** | `0/2/1/1` | `0/2` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/Llm-Cli-APIServer) |
+| 2 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | 0 | `1/0/0/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=wenchiehlee-money/biztrends.TW) |
+| 3 | [wenchiehlee-money/TW-institutional-investment-theses](https://github.com/wenchiehlee-money/TW-institutional-investment-theses) | 0 | `1/0/0/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=wenchiehlee-money/TW-institutional-investment-theses) |
+| 4 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | 0 | `1/0/0/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=wenchiehlee-money/TW-institutional-research) |
 | 5 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | 0 | `0/1/4/0` | `0/0` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/TravelAPP) |
 | 6 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | 0 | `0/0/0/0` | `0/2` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/HomeAssistant) |
 | 7 | [ZhongZheng782/LineMonitoring](https://github.com/ZhongZheng782/LineMonitoring) | 0 | `0/0/0/0` | `0/1` | [🔐 私庫報告 ↗](https://wenchiehlee.github.io/Pipeline-Deck/private-report.html?repo=ZhongZheng782/LineMonitoring) |
@@ -212,7 +216,7 @@
 | 27 | [Python.TWSE-History](https://github.com/wenchiehlee/Python.TWSE-History) | **1** | - | 🛡️ 啟用 | 0 | `TWSE-API-Action.yaml` |
 | 28 | [SecureRepoGuard](https://github.com/wenchiehlee/SecureRepoGuard) | **1** | - | ⚪ 預設 | 0 | `daily-private-security-scan.yml` |
 | 29 | [Selenium-Action.Goodinfo-Weekly](https://github.com/wenchiehlee/Selenium-Action.Goodinfo-Weekly) | **1** | - | ⚪ 預設 | 0 | `Selenium-Action_Template.yaml` |
-| - | *其餘 3 個 Repo* | 0 | - | - | - | *(無 Actions)* |
+| - | *其餘 4 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
 ### 📁 `wenchiehlee-money` (14 個 Repo · 共 45 個 YAML)
 
