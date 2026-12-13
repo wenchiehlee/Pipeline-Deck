@@ -21,22 +21,22 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **116 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **241 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-12 12:58:44 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **242 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-13 10:47:36 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`241 / 79 / 2 / 1`**（**241** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **2** 個嚴重警報 · **1** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`242 / 79 / 2 / 0`**（**242** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **2** 個嚴重警報 · **0** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 33 | 21 | **96** | 2 | 5 | **9** |
-| [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **68** | 9 | 29 | 0 |
+| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 33 | 21 | **97** | 2 | 5 | **10** |
+| [`wenchiehlee`](https://github.com/wenchiehlee) | 34 | 29 | **68** | 9 | 29 | 0 |
 | [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 32 | 15 | **46** | 4 | 23 | 0 |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 1 | 0 | **0** | 1 | 1 | 0 |
-| **全域總計** | **116** | **79** | **241 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **9 處** |
+| **全域總計** | **117** | **79** | **242 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **10 處** |
 
 ---
 
@@ -44,22 +44,16 @@
 
 - **常態排程監測總數**：`74` 個工作流程
 - **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`2` 個
-- **⚠️ 異常警告（連續失敗 1~3 次）**：`1` 個
-- **🟢 正常運行（最新一次執行成功）**：`71` 個
+- **⚠️ 異常警告（連續失敗 1~3 次）**：`0` 個
+- **🟢 正常運行（最新一次執行成功）**：`72` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
 #### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **22 次** | `❌❌❌❌` | `2026-12-12T12:08:47` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/48972421730) |
-| 2 | [wenchiehlee-investment/TAIFEX](https://github.com/wenchiehlee-investment/TAIFEX) | Fetch TAIFEX Data | `fetch-taifex.yml` | **5 次** | `❌❌❌❌` | `2026-12-12T11:15:42` | [Run ↗](https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/48967611316) |
-
-#### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
-
-| # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
-|---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **1 次** | `❌✅✅❌` | `2026-12-11T19:56:24` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/48863481512) |
+| 1 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **27 次** | `❌❌❌❌` | `2026-12-13T09:53:41` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/49095160397) |
+| 2 | [wenchiehlee-investment/TAIFEX](https://github.com/wenchiehlee-investment/TAIFEX) | Fetch TAIFEX Data | `fetch-taifex.yml` | **7 次** | `❌❌❌❌` | `2026-12-13T09:11:21` | [Run ↗](https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/49091205815) |
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
@@ -73,14 +67,15 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`10` 筆，影響 `5` 個儲存庫 / `5` 個排程工作流程
+- **腳本執行告警／失敗**：`9` 筆，影響 `4` 個儲存庫 / `4` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | 🔴 failure | Process completed with exit code 1. | 7 | 5 |
-| 2 | 🔴 failure | 35 valuation chart rows are broken or stale | 1 | 1 |
-| 3 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
-| 4 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
+| 1 | 🔴 failure | Process completed with exit code 1. | 5 | 4 |
+| 2 | 🔴 failure | 41 valuation chart rows are broken or stale | 1 | 1 |
+| 3 | ⚠️ warning | CSV timestamp health warning: stale=6, broken=0 | 1 | 1 |
+| 4 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
+| 5 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
 
 ---
 
@@ -124,11 +119,11 @@
 
 ### 🛡️ 全域資安防護、Dependabot 與代碼品質觀測 (Security Posture & Code Quality)
 
-- **秘密掃描防護 (Secret Scanning)**：`75 / 75` Public 庫啟用（總計 `75` 庫；另 `41` 個 Private 庫需 GHAS 付費授權）
+- **秘密掃描防護 (Secret Scanning)**：`75 / 75` Public 庫啟用（總計 `75` 庫；另 `42` 個 Private 庫需 GHAS 付費授權）
 - **阻擋推送防護 (Push Protection)**：`75` 個儲存庫啟用
-- **Dependabot 自動安全修正**：`109` 個儲存庫啟用（Public `74 / 75` · Private `35 / 41`）
-- **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`41 / 41` Private 庫已覆蓋（秘密外洩 `1` 處 · Trivy 高/危漏洞 `3` Crit / `3` High · 設定風險 `6` 處）
-- **Dependabot 待修復警報**：`9` 處（🔴 0 嚴重 · 🟠 3 高度 · 🟡 5 中度 · 🔵 1 低度）
+- **Dependabot 自動安全修正**：`109` 個儲存庫啟用（Public `74 / 75` · Private `35 / 42`）
+- **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`42 / 42` Private 庫已覆蓋（秘密外洩 `1` 處 · Trivy 高/危漏洞 `3` Crit / `3` High · 設定風險 `6` 處）
+- **Dependabot 待修復警報**：`10` 處（🔴 0 嚴重 · 🟠 4 高度 · 🟡 5 中度 · 🔵 1 低度）
 - **CodeQL 代碼品質與安全漏洞**：`0` 處（🔴 0 嚴重 · 🟠 0 高度 · 🟡 0 中度 · 🔵 0 低度）
 - **惡意代碼與外洩警報 (Malware / Leaks)**：`0` 處
 
@@ -136,11 +131,11 @@
 
 | # | 組織 / 儲存庫 | Dependabot 警報 | CodeQL 漏洞 | 惡意代碼 | 嚴重等級分佈 (Crit/High/Med/Low) | 安全儀表板直達 |
 |---|---|:---:|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **5** | 0 | 0 | `🔴 0 · 🟠 2 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TravelAPP/security) |
+| 1 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **6** | 0 | 0 | `🔴 0 · 🟠 3 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TravelAPP/security) |
 | 2 | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **3** | 0 | 0 | `🔴 0 · 🟠 1 · 🟡 1 · 🔵 1` | [Security ↗](https://github.com/ZhongZheng782/Llm-Cli-APIServer/security) |
 | 3 | [ZhongZheng782/Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/Synology-Photo-Tagger/security) |
 
-#### 🔒 Private 庫資安審查（SecureRepoGuard · Gitleaks + Trivy · 41/41 庫已掃描）
+#### 🔒 Private 庫資安審查（SecureRepoGuard · Gitleaks + Trivy · 42/42 庫已掃描）
 
 | # | Private 儲存庫 | Gitleaks / 秘密 | Trivy 漏洞 (C/H/M/L) | Trivy 設定 (C/H) | 詳細報告 |
 |---|---|:---:|:---:|:---:|:---:|
@@ -155,14 +150,14 @@
 
 ---
 
-### 📁 `ZhongZheng782` (21 個 Repo · 共 96 個 YAML)
+### 📁 `ZhongZheng782` (21 個 Repo · 共 97 個 YAML)
 
 | # | 儲存庫名稱 | YAML 數 | Pages 狀態 | 資安防護 | 待處置警報 | 工作流程 YAML 清單 |
 |---|---|:---:|:---:|:---:|:---:|---|
 | 1 | [NASearch](https://github.com/ZhongZheng782/NASearch) | **16** | - | ⚪ 預設 | 0 | `check-extracted.yml`, `check-index-paths.yml`, `check-pst-duplicates.yml`, `eml-to-md.yml`, `fast-diagnostic.yml`, `fast-find.yml`, `fetch-summary.yml`, `find-pst.yml`, `full-find.yml`, `list-paths.yml`, `move-pst.yml`, `pst-convert.yml`, `run-and-print-scan.yml`, `scan-backup.yml`, `sync-report.yml`, `verify-converted.yml` |
 | 2 | [Mac-mini](https://github.com/ZhongZheng782/Mac-mini) | **13** | - | ⚪ 預設 | 0 | `bench-params.yml`, `check-log.yml`, `check-python-arch.yml`, `deploy-mlx-api.yml`, `diagnose-ocr-network.yml`, `download-mlx-model.yml`, `eval-sample.yml`, `health-mlx-api.yml`, `rebuild-global-leaderboard.yml`, `run-pipeline.yml`, `setup-tailscale.yml`, `sync-gt-srt.yml`, `test-qwen3-thinking.yml` |
-| 3 | [andy](https://github.com/ZhongZheng782/andy) | **10** | - | ⚪ 預設 | 0 | `action-runner.yml`, `calibrate-esc.yml`, `car-test.yml`, `diagnose-reverse.yml`, `runner-monitor.yml`, `setup-donkeycar-env.yml`, `setup-nginx-proxy.yml`, `setup-tailscale-funnel.yml`, `shutdown.yml`, `start-driving.yml` |
-| 4 | [HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | **10** | - | ⚪ 預設 | 0 | `check-ha-logs.yml`, `check-timetree.yml`, `configure-ha-hacs-xiaomi.yml`, `deploy-homeassistant-synology.yml`, `diagnose-lg-thinq.yml`, `diagnose-timetree-notify.yml`, `diagnose-washer-events.yml`, `update-uptimerobot-readme.yml`, `update-washer-readme.yml`, `update-xiaomi-miot-readme.yml` |
+| 3 | [HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | **11** | - | ⚪ 預設 | 0 | `check-ha-logs.yml`, `check-timetree.yml`, `configure-ha-hacs-xiaomi.yml`, `deploy-homeassistant-synology.yml`, `diagnose-lg-thinq.yml`, `diagnose-timetree-notify.yml`, `diagnose-washer-events.yml`, `update-uptimerobot-readme.yml`, `update-washer-readme.yml`, `update-xiaomi-miot-readme.yml`, `verify-secret-consistency.yml` |
+| 4 | [andy](https://github.com/ZhongZheng782/andy) | **10** | - | ⚪ 預設 | 0 | `action-runner.yml`, `calibrate-esc.yml`, `car-test.yml`, `diagnose-reverse.yml`, `runner-monitor.yml`, `setup-donkeycar-env.yml`, `setup-nginx-proxy.yml`, `setup-tailscale-funnel.yml`, `shutdown.yml`, `start-driving.yml` |
 | 5 | [wenchiehlee.quickconnect.to](https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to) | **8** | - | ⚪ 預設 | 0 | `action-runner.yml`, `portal-pages-deploy.yml`, `reboot.yml`, `setup-nas-reverse-proxy.yml`, `setup-tailscale-funnel.yml`, `sync-ddns-table.yml`, `sync-nginx-conf.yml`, `update-uptimerobot-readme.yml` |
 | 6 | [Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **6** | - | ⚪ 預設 | ⚠️ **3** | `deploy-dashboard.yml`, `deploy-synology-nas.yml`, `docker-publish.yml`, `stop-nas.yml`, `update-stats.yml`, `upgrade-python-runtime.yml` |
 | 7 | [Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | **5** | [🟢 built](https://zhongzheng782.github.io/Synology-Photo-Tagger/) | 🛡️ 啟用 | ⚠️ **1** | `deploy-pages.yml`, `probe-synology-photos-api.yml`, `probe-tailnet-mlx.yml`, `publish-image.yml`, `scout-image.yml` |
@@ -179,7 +174,7 @@
 | 18 | [invoices](https://github.com/ZhongZheng782/invoices) | **1** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml` |
 | 19 | [Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | **1** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml` |
 | 20 | [Photo-Deck](https://github.com/ZhongZheng782/Photo-Deck) | **1** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml` |
-| 21 | [TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **1** | - | ⚪ 預設 | ⚠️ **5** | `deploy-synology-nas.yml` |
+| 21 | [TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **1** | - | ⚪ 預設 | ⚠️ **6** | `deploy-synology-nas.yml` |
 | - | *其餘 12 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
 ### 📁 `wenchiehlee` (29 個 Repo · 共 68 個 YAML)
@@ -215,7 +210,7 @@
 | 27 | [Python.TWSE-History](https://github.com/wenchiehlee/Python.TWSE-History) | **1** | - | 🛡️ 啟用 | 0 | `TWSE-API-Action.yaml` |
 | 28 | [SecureRepoGuard](https://github.com/wenchiehlee/SecureRepoGuard) | **1** | - | ⚪ 預設 | 0 | `daily-private-security-scan.yml` |
 | 29 | [Selenium-Action.Goodinfo-Weekly](https://github.com/wenchiehlee/Selenium-Action.Goodinfo-Weekly) | **1** | - | ⚪ 預設 | 0 | `Selenium-Action_Template.yaml` |
-| - | *其餘 4 個 Repo* | 0 | - | - | - | *(無 Actions)* |
+| - | *其餘 5 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
 ### 📁 `wenchiehlee-money` (15 個 Repo · 共 46 個 YAML)
 
