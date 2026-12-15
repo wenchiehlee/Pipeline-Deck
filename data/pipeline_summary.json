@@ -1,35 +1,14 @@
 {
-  "generated_at": "2026-12-15T14:05:20.795788+00:00",
+  "generated_at": "2026-12-15T14:25:31.810620+00:00",
   "total_repos": 117,
   "total_repos_with_actions": 79,
   "total_workflows": 243,
   "scheduled_telemetry": {
     "total_monitored_schedules": 74,
-    "critical_consecutive_4_count": 1,
+    "critical_consecutive_4_count": 0,
     "warning_consecutive_1_to_3_count": 5,
-    "healthy_count": 68,
-    "critical_alerts": [
-      {
-        "repo": "ZhongZheng782/Yahoo.Finance",
-        "workflow_name": "Daily Yahoo Finance Fetch",
-        "file": "Actions-fetch.yaml",
-        "path": ".github/workflows/Actions-fetch.yaml",
-        "consecutive_failures": 4,
-        "recent_4_icons": "❌❌❌❌",
-        "latest_conclusion": "failure",
-        "latest_event": "push",
-        "latest_run_at": "2026-12-15T04:48:22Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49465928516",
-        "annotations": [
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Process completed with exit code 1.",
-            "job_name": "fetch"
-          }
-        ]
-      }
-    ],
+    "healthy_count": 69,
+    "critical_alerts": [],
     "warning_alerts": [
       {
         "repo": "wenchiehlee-money/GoogleAlertManager",
@@ -319,6 +298,19 @@
         "latest_event": "schedule",
         "latest_run_at": "2026-12-14T14:41:19Z",
         "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49311955669",
+        "annotations": []
+      },
+      {
+        "repo": "ZhongZheng782/Yahoo.Finance",
+        "workflow_name": "Daily Yahoo Finance Fetch",
+        "file": "Actions-fetch.yaml",
+        "path": ".github/workflows/Actions-fetch.yaml",
+        "consecutive_failures": 0,
+        "recent_4_icons": "✅❌❌❌",
+        "latest_conclusion": "success",
+        "latest_event": "push",
+        "latest_run_at": "2026-12-15T14:14:27Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49560322326",
         "annotations": []
       },
       {
@@ -751,8 +743,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "push",
-        "latest_run_at": "2026-12-15T12:52:02Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/49544280620",
+        "latest_run_at": "2026-12-15T14:25:07Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/49562553730",
         "annotations": []
       },
       {
@@ -921,9 +913,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2026-12-14T11:32:12Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/49276479311",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2026-12-15T14:05:10Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/49558432693",
         "annotations": []
       },
       {
@@ -4060,21 +4052,21 @@
     }
   },
   "runner_telemetry": {
-    "total_annotation_count": 18,
-    "affected_schedule_count": 12,
+    "total_annotation_count": 17,
+    "affected_schedule_count": 11,
     "affected_repo_count": 9,
     "runner_env_annotation_count": 4,
     "runner_env_schedule_count": 4,
     "runner_env_repo_count": 4,
-    "workflow_runtime_annotation_count": 14,
-    "workflow_runtime_schedule_count": 8,
+    "workflow_runtime_annotation_count": 13,
+    "workflow_runtime_schedule_count": 7,
     "workflow_runtime_repo_count": 6,
     "message_groups": [
       {
         "level": "failure",
         "category": "workflow_runtime",
         "message": "Process completed with exit code 1.",
-        "count": 6,
+        "count": 5,
         "repos": [
           "ZhongZheng782/Yahoo.Finance",
           "wenchiehlee-money/GoogleAlertManager",
@@ -4218,7 +4210,7 @@
         "level": "failure",
         "category": "workflow_runtime",
         "message": "Process completed with exit code 1.",
-        "count": 6,
+        "count": 5,
         "repos": [
           "ZhongZheng782/Yahoo.Finance",
           "wenchiehlee-money/GoogleAlertManager",
@@ -4300,21 +4292,6 @@
       }
     ],
     "affected_schedules": [
-      {
-        "repo": "ZhongZheng782/Yahoo.Finance",
-        "workflow_name": "Daily Yahoo Finance Fetch",
-        "file": "Actions-fetch.yaml",
-        "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49465928516",
-        "annotations": [
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Process completed with exit code 1.",
-            "job_name": "fetch",
-            "category": "workflow_runtime"
-          }
-        ]
-      },
       {
         "repo": "wenchiehlee-money/GoogleAlertManager",
         "workflow_name": "Analyze Alerts",
@@ -5426,6 +5403,19 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/Yahoo.Finance",
+              "workflow_name": "Daily Yahoo Finance Fetch",
+              "file": "Actions-fetch.yaml",
+              "path": ".github/workflows/Actions-fetch.yaml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅❌❌❌",
+              "latest_conclusion": "success",
+              "latest_event": "push",
+              "latest_run_at": "2026-12-15T14:14:27Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49560322326",
+              "annotations": []
+            },
+            {
+              "repo": "ZhongZheng782/Yahoo.Finance",
               "workflow_name": "Update Stock Lists",
               "file": "Actions-update-lists.yaml",
               "path": ".github/workflows/Actions-update-lists.yaml",
@@ -5441,26 +5431,6 @@
                   "title": "",
                   "message": "Process completed with exit code 1.",
                   "job_name": "update-lists"
-                }
-              ]
-            },
-            {
-              "repo": "ZhongZheng782/Yahoo.Finance",
-              "workflow_name": "Daily Yahoo Finance Fetch",
-              "file": "Actions-fetch.yaml",
-              "path": ".github/workflows/Actions-fetch.yaml",
-              "consecutive_failures": 4,
-              "recent_4_icons": "❌❌❌❌",
-              "latest_conclusion": "failure",
-              "latest_event": "push",
-              "latest_run_at": "2026-12-15T04:48:22Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49465928516",
-              "annotations": [
-                {
-                  "level": "failure",
-                  "title": "",
-                  "message": "Process completed with exit code 1.",
-                  "job_name": "fetch"
                 }
               ]
             },
@@ -8600,9 +8570,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2026-12-14T11:32:12Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/49276479311",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2026-12-15T14:05:10Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/49558432693",
               "annotations": []
             }
           ],
@@ -9508,8 +9478,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "push",
-              "latest_run_at": "2026-12-15T12:52:02Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/49544280620",
+              "latest_run_at": "2026-12-15T14:25:07Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/49562553730",
               "annotations": []
             },
             {

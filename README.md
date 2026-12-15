@@ -21,9 +21,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **243 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-15 14:06:45 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **243 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-15 14:26:46 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`243 / 79 / 1 / 5`**（**243** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **1** 個嚴重警報 · **5** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`243 / 79 / 0 / 5`**（**243** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **0** 個嚴重警報 · **5** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -43,16 +43,10 @@
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
 - **常態排程監測總數**：`74` 個工作流程
-- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`1` 個
+- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`0` 個
 - **⚠️ 異常警告（連續失敗 1~3 次）**：`5` 個
-- **🟢 正常運行（最新一次執行成功）**：`68` 個
+- **🟢 正常運行（最新一次執行成功）**：`69` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
-
-#### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
-
-| # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
-|---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | Daily Yahoo Finance Fetch | `Actions-fetch.yaml` | **4 次** | `❌❌❌❌` | `2026-12-15T04:48:22` | [Run ↗](https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49465928516) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
@@ -76,11 +70,11 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`14` 筆，影響 `6` 個儲存庫 / `8` 個排程工作流程
+- **腳本執行告警／失敗**：`13` 筆，影響 `6` 個儲存庫 / `7` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | 🔴 failure | Process completed with exit code 1. | 6 | 4 |
+| 1 | 🔴 failure | Process completed with exit code 1. | 5 | 4 |
 | 2 | ⚠️ warning | CSV timestamp health warning: stale=8, broken=1 | 1 | 1 |
 | 3 | 🔴 failure | Process completed with exit code 128. | 1 | 1 |
 | 4 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
