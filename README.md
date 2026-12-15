@@ -21,50 +21,48 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **242 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-14 11:33:45 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **243 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-15 14:06:45 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`242 / 79 / 3 / 5`**（**242** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **3** 個嚴重警報 · **5** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`243 / 79 / 1 / 5`**（**243** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **1** 個嚴重警報 · **5** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 33 | 21 | **97** | 2 | 5 | **11** |
+| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 33 | 21 | **98** | 2 | 5 | **11** |
 | [`wenchiehlee`](https://github.com/wenchiehlee) | 34 | 29 | **68** | 9 | 29 | 0 |
 | [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 32 | 15 | **46** | 4 | 23 | 0 |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 1 | 0 | **0** | 1 | 1 | 0 |
-| **全域總計** | **117** | **79** | **242 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **11 處** |
+| **全域總計** | **117** | **79** | **243 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **11 處** |
 
 ---
 
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
 - **常態排程監測總數**：`74` 個工作流程
-- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`3` 個
+- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`1` 個
 - **⚠️ 異常警告（連續失敗 1~3 次）**：`5` 個
-- **🟢 正常運行（最新一次執行成功）**：`66` 個
+- **🟢 正常運行（最新一次執行成功）**：`68` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
 #### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **29 次** | `❌❌❌❌` | `2026-12-14T10:28:11` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/49265224199) |
-| 2 | [wenchiehlee-investment/TAIFEX](https://github.com/wenchiehlee-investment/TAIFEX) | Fetch TAIFEX Data | `fetch-taifex.yml` | **9 次** | `❌❌❌❌` | `2026-12-14T09:34:09` | [Run ↗](https://github.com/wenchiehlee-investment/TAIFEX/actions/runs/49255554001) |
-| 3 | [wenchiehlee/Python-Actions.FinMind](https://github.com/wenchiehlee/Python-Actions.FinMind) | Daily FinMind status | `daily-finmind-status.yml` | **6 次** | `❌❌❌❌` | `2026-12-14T08:39:26` | [Run ↗](https://github.com/wenchiehlee/Python-Actions.FinMind/actions/runs/49246202523) |
+| 1 | [ZhongZheng782/Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | Daily Yahoo Finance Fetch | `Actions-fetch.yaml` | **4 次** | `❌❌❌❌` | `2026-12-15T04:48:22` | [Run ↗](https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49465928516) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | Daily Yahoo Finance Fetch | `Actions-fetch.yaml` | **3 次** | `❌❌❌✅` | `2026-12-14T08:41:58` | [Run ↗](https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49246616026) |
-| 2 | [wenchiehlee-money/GoogleAlertManager](https://github.com/wenchiehlee-money/GoogleAlertManager) | Analyze Alerts | `analyze.yml` | **2 次** | `❌❌✅✅` | `2026-12-14T11:24:33` | [Run ↗](https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/49275144900) |
-| 3 | [ZhongZheng782/Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | Update Stock Lists | `Actions-update-lists.yaml` | **1 次** | `❌✅✅✅` | `2026-12-14T07:22:40` | [Run ↗](https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49234673649) |
-| 4 | [wenchiehlee-money/GoogleAlertManager](https://github.com/wenchiehlee-money/GoogleAlertManager) | Fetch Alerts | `fetch.yml` | **1 次** | `❌✅✅✅` | `2026-12-14T02:22:30` | [Run ↗](https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/49197968833) |
-| 5 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **1 次** | `❌✅✅✅` | `2026-12-14T09:34:53` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/49255679582) |
+| 1 | [wenchiehlee-money/GoogleAlertManager](https://github.com/wenchiehlee-money/GoogleAlertManager) | Analyze Alerts | `analyze.yml` | **3 次** | `❌❌❌✅` | `2026-12-15T12:15:13` | [Run ↗](https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/49537648559) |
+| 2 | [ZhongZheng782/Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | Update Stock Lists | `Actions-update-lists.yaml` | **2 次** | `❌❌✅✅` | `2026-12-15T13:42:00` | [Run ↗](https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/49553814897) |
+| 3 | [wenchiehlee-money/GoogleAlertManager](https://github.com/wenchiehlee-money/GoogleAlertManager) | Fetch Alerts | `fetch.yml` | **2 次** | `❌❌✅✅` | `2026-12-14T18:50:05` | [Run ↗](https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/49365024654) |
+| 4 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **1 次** | `❌✅✅✅` | `2026-12-14T09:34:53` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/49255679582) |
+| 5 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | Run Selenium On GitHub Action | `Selenium-Action.yaml` | **1 次** | `❌✅✅✅` | `2026-12-15T03:06:09` | [Run ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/49452253929) |
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
@@ -78,15 +76,19 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`13` 筆，影響 `7` 個儲存庫 / `9` 個排程工作流程
+- **腳本執行告警／失敗**：`14` 筆，影響 `6` 個儲存庫 / `8` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | 🔴 failure | Process completed with exit code 1. | 9 | 6 |
-| 2 | ⚠️ warning | CSV timestamp health warning: stale=5, broken=1 | 1 | 1 |
+| 1 | 🔴 failure | Process completed with exit code 1. | 6 | 4 |
+| 2 | ⚠️ warning | CSV timestamp health warning: stale=8, broken=1 | 1 | 1 |
 | 3 | 🔴 failure | Process completed with exit code 128. | 1 | 1 |
 | 4 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
 | 5 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
+| 6 | ℹ️ notice | hit MAX_KEYFRAME_VIDEOS_PER_RUN=15, leaving the rest of the backlog for the next run | 1 | 1 |
+| 7 | ⚠️ warning | keyframe extraction failed for ai-note-101_0hQ-78CnaOk after retries, will retry on next run | 1 | 1 |
+| 8 | ⚠️ warning | keyframe extraction failed for ai-note-101_RaDXZ01MFfc after retries, will retry on next run | 1 | 1 |
+| 9 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
 
 ---
 
@@ -161,7 +163,7 @@
 
 ---
 
-### 📁 `ZhongZheng782` (21 個 Repo · 共 97 個 YAML)
+### 📁 `ZhongZheng782` (21 個 Repo · 共 98 個 YAML)
 
 | # | 儲存庫名稱 | YAML 數 | Pages 狀態 | 資安防護 | 待處置警報 | 工作流程 YAML 清單 |
 |---|---|:---:|:---:|:---:|:---:|---|
@@ -176,14 +178,14 @@
 | 9 | [wenchiehlee.quickconnect.to-Container.Manager](https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager) | **4** | - | ⚪ 預設 | 0 | `actions.yml`, `authorize-ssh-key.yml`, `deploy-on-change.yml`, `deploy.yml` |
 | 10 | [Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | **4** | - | 🛡️ 啟用 | 0 | `Actions-fetch-wayback.yaml`, `Actions-fetch.yaml`, `Actions-update-lists.yaml`, `sync-up-forecast.yml` |
 | 11 | [LineMonitoring](https://github.com/ZhongZheng782/LineMonitoring) | **3** | - | ⚪ 預設 | 0 | `collect-line-bot-logs.yml`, `deploy-synology-nas.yml`, `mac-runner-smoke.yml` |
-| 12 | [Python-Actions.GoodInfo.Analyzer](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer) | **2** | - | ⚪ 預設 | 0 | `hybrid-fetch-and-analyze.yml`, `sync.yaml` |
-| 13 | [Win11](https://github.com/ZhongZheng782/Win11) | **2** | - | 🛡️ 啟用 | 0 | `action-runner.yml`, `powershell.yml` |
-| 14 | [AI-Usage](https://github.com/ZhongZheng782/AI-Usage) | **1** | - | ⚪ 預設 | 0 | `update-usage.yml` |
-| 15 | [FamilyHealthyCheck](https://github.com/ZhongZheng782/FamilyHealthyCheck) | **1** | - | ⚪ 預設 | 0 | `daily-health-check.yml` |
-| 16 | [GoogleAnalytics](https://github.com/ZhongZheng782/GoogleAnalytics) | **1** | - | ⚪ 預設 | 0 | `daily-ga-monitor.yml` |
-| 17 | [GoPublic](https://github.com/ZhongZheng782/GoPublic) | **1** | - | 🛡️ 啟用 | 0 | `sync-up.yml` |
-| 18 | [invoices](https://github.com/ZhongZheng782/invoices) | **1** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml` |
-| 19 | [Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | **1** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml` |
+| 12 | [Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | **2** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml`, `secret-deck-portal-deploy.yml` |
+| 13 | [Python-Actions.GoodInfo.Analyzer](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer) | **2** | - | ⚪ 預設 | 0 | `hybrid-fetch-and-analyze.yml`, `sync.yaml` |
+| 14 | [Win11](https://github.com/ZhongZheng782/Win11) | **2** | - | 🛡️ 啟用 | 0 | `action-runner.yml`, `powershell.yml` |
+| 15 | [AI-Usage](https://github.com/ZhongZheng782/AI-Usage) | **1** | - | ⚪ 預設 | 0 | `update-usage.yml` |
+| 16 | [FamilyHealthyCheck](https://github.com/ZhongZheng782/FamilyHealthyCheck) | **1** | - | ⚪ 預設 | 0 | `daily-health-check.yml` |
+| 17 | [GoogleAnalytics](https://github.com/ZhongZheng782/GoogleAnalytics) | **1** | - | ⚪ 預設 | 0 | `daily-ga-monitor.yml` |
+| 18 | [GoPublic](https://github.com/ZhongZheng782/GoPublic) | **1** | - | 🛡️ 啟用 | 0 | `sync-up.yml` |
+| 19 | [invoices](https://github.com/ZhongZheng782/invoices) | **1** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml` |
 | 20 | [Photo-Deck](https://github.com/ZhongZheng782/Photo-Deck) | **1** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml` |
 | 21 | [TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **1** | - | ⚪ 預設 | ⚠️ **6** | `deploy-synology-nas.yml` |
 | - | *其餘 12 個 Repo* | 0 | - | - | - | *(無 Actions)* |
