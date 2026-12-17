@@ -21,9 +21,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **243 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-17 03:54:49 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **243 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-17 13:10:42 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`243 / 79 / 3 / 1`**（**243** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **3** 個嚴重警報 · **1** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`243 / 79 / 0 / 0`**（**243** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **0** 個嚴重警報 · **0** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -43,24 +43,12 @@
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
 - **常態排程監測總數**：`74` 個工作流程
-- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`3` 個
-- **⚠️ 異常警告（連續失敗 1~3 次）**：`1` 個
-- **🟢 正常運行（最新一次執行成功）**：`70` 個
+- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`0` 個
+- **⚠️ 異常警告（連續失敗 1~3 次）**：`0` 個
+- **🟢 正常運行（最新一次執行成功）**：`74` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
-#### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
-
-| # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
-|---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [wenchiehlee-money/GoogleAlertManager](https://github.com/wenchiehlee-money/GoogleAlertManager) | Analyze Alerts | `analyze.yml` | **8 次** | `❌❌❌❌` | `2026-12-17T03:48:47` | [Run ↗](https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/49970658245) |
-| 2 | [wenchiehlee-money/GoogleAlertManager](https://github.com/wenchiehlee-money/GoogleAlertManager) | Fetch Alerts | `fetch.yml` | **6 次** | `❌❌❌❌` | `2026-12-17T03:06:33` | [Run ↗](https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/49964828909) |
-| 3 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **4 次** | `❌❌❌❌` | `2026-12-17T01:50:48` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/49954172104) |
-
-#### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
-
-| # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
-|---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **1 次** | `❌✅✅` | `2026-12-16T14:42:29` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/49822959780) |
+> ✅ **目前全域常態排程工作流程運作狀態良好，無任何連續失敗管道。**
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
@@ -74,18 +62,20 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`12` 筆，影響 `4` 個儲存庫 / `5` 個排程工作流程
+- **腳本執行告警／失敗**：`11` 筆，影響 `5` 個儲存庫 / `5` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | 🔴 failure | Process completed with exit code 1. | 5 | 3 |
-| 2 | 🔴 failure | 33 valuation chart rows are broken or stale | 1 | 1 |
-| 3 | 🔴 failure | Process completed with exit code 128. | 1 | 1 |
-| 4 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
-| 5 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
-| 6 | ⚠️ warning | keyframe extraction failed for ai-note-101_0hQ-78CnaOk after retries, will retry on next run | 1 | 1 |
-| 7 | ⚠️ warning | keyframe extraction failed for ai-note-101_RaDXZ01MFfc after retries, will retry on next run | 1 | 1 |
-| 8 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
+| 1 | 🔴 failure | Process completed with exit code 1. | 2 | 1 |
+| 2 | 🔴 failure | Bad credentials - https://docs.github.com/rest | 1 | 1 |
+| 3 | ⚠️ warning | CDP attempt to http://192.168.31.101:9225 failed: BrowserType.connect_over_cdp: Timeout 5000ms exceeded. | 1 | 1 |
+| 4 | ⚠️ warning | CDP attempt to http://host.docker.internal:9225 failed: <urlopen error [Errno -2] Name or service not known> | 1 | 1 |
+| 5 | ⚠️ warning | CSV timestamp health warning: stale=2, broken=0 | 1 | 1 |
+| 6 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
+| 7 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
+| 8 | ⚠️ warning | keyframe extraction failed for ai-note-101_0hQ-78CnaOk after retries, will retry on next run | 1 | 1 |
+| 9 | ⚠️ warning | keyframe extraction failed for ai-note-101_RaDXZ01MFfc after retries, will retry on next run | 1 | 1 |
+| 10 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
 
 ---
 
