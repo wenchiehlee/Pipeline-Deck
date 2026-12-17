@@ -1,9 +1,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **243 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-17 13:10:42 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **243 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-17 15:18:22 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`243 / 79 / 0 / 0`**（**243** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **0** 個嚴重警報 · **0** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`243 / 79 / 0 / 1`**（**243** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **0** 個嚴重警報 · **1** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -24,29 +24,29 @@
 
 - **常態排程監測總數**：`74` 個工作流程
 - **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`0` 個
-- **⚠️ 異常警告（連續失敗 1~3 次）**：`0` 個
-- **🟢 正常運行（最新一次執行成功）**：`74` 個
+- **⚠️ 異常警告（連續失敗 1~3 次）**：`1` 個
+- **🟢 正常運行（最新一次執行成功）**：`73` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
-> ✅ **目前全域常態排程工作流程運作狀態良好，無任何連續失敗管道。**
+#### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
+
+| # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
+|---|---|---|---|:---:|:---:|---|:---:|
+| 1 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | Run Selenium On GitHub Action | `Selenium-Action.yaml` | **1 次** | `❌✅✅❌` | `2026-12-17T13:56:14` | [Run ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/50069365045) |
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
-- **Runner 環境告警**：`4` 筆，影響 `4` 個儲存庫 / `4` 個排程工作流程
+- **Runner 環境告警**：`0` 筆，影響 `0` 個儲存庫 / `0` 個排程工作流程
 
-| # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
-|---|:---:|---|:---:|:---:|
-| 1 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: astral-sh/setup-uv@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 2 | 2 |
-| 2 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, BetaHuhn/repo-file-sync-action@v1. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
-| 3 | ⚠️ warning | Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/ | 1 | 1 |
+> ✅ **常態排程最新一次執行中未偵測到任何 Runner 環境告警。**
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`11` 筆，影響 `5` 個儲存庫 / `5` 個排程工作流程
+- **腳本執行告警／失敗**：`12` 筆，影響 `6` 個儲存庫 / `6` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | 🔴 failure | Process completed with exit code 1. | 2 | 1 |
+| 1 | 🔴 failure | Process completed with exit code 1. | 3 | 2 |
 | 2 | 🔴 failure | Bad credentials - https://docs.github.com/rest | 1 | 1 |
 | 3 | ⚠️ warning | CDP attempt to http://192.168.31.101:9225 failed: BrowserType.connect_over_cdp: Timeout 5000ms exceeded. | 1 | 1 |
 | 4 | ⚠️ warning | CDP attempt to http://host.docker.internal:9225 failed: <urlopen error [Errno -2] Name or service not known> | 1 | 1 |
