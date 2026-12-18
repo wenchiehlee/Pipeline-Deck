@@ -21,9 +21,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **243 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-17 15:18:22 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **243 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-18 03:11:41 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`243 / 79 / 0 / 1`**（**243** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **0** 個嚴重警報 · **1** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`243 / 79 / 0 / 2`**（**243** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **0** 個嚴重警報 · **2** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -44,15 +44,16 @@
 
 - **常態排程監測總數**：`74` 個工作流程
 - **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`0` 個
-- **⚠️ 異常警告（連續失敗 1~3 次）**：`1` 個
-- **🟢 正常運行（最新一次執行成功）**：`73` 個
+- **⚠️ 異常警告（連續失敗 1~3 次）**：`2` 個
+- **🟢 正常運行（最新一次執行成功）**：`72` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | Run Selenium On GitHub Action | `Selenium-Action.yaml` | **1 次** | `❌✅✅❌` | `2026-12-17T13:56:14` | [Run ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/50069365045) |
+| 1 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **1 次** | `❌✅✅✅` | `2026-12-17T15:20:10` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/50086917125) |
+| 2 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | Run Selenium On GitHub Action | `Selenium-Action.yaml` | **1 次** | `❌✅✅❌` | `2026-12-17T13:56:14` | [Run ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/50069365045) |
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
@@ -62,20 +63,15 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`12` 筆，影響 `6` 個儲存庫 / `6` 個排程工作流程
+- **腳本執行告警／失敗**：`7` 筆，影響 `5` 個儲存庫 / `5` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
 | 1 | 🔴 failure | Process completed with exit code 1. | 3 | 2 |
-| 2 | 🔴 failure | Bad credentials - https://docs.github.com/rest | 1 | 1 |
-| 3 | ⚠️ warning | CDP attempt to http://192.168.31.101:9225 failed: BrowserType.connect_over_cdp: Timeout 5000ms exceeded. | 1 | 1 |
-| 4 | ⚠️ warning | CDP attempt to http://host.docker.internal:9225 failed: <urlopen error [Errno -2] Name or service not known> | 1 | 1 |
-| 5 | ⚠️ warning | CSV timestamp health warning: stale=2, broken=0 | 1 | 1 |
-| 6 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
-| 7 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
-| 8 | ⚠️ warning | keyframe extraction failed for ai-note-101_0hQ-78CnaOk after retries, will retry on next run | 1 | 1 |
-| 9 | ⚠️ warning | keyframe extraction failed for ai-note-101_RaDXZ01MFfc after retries, will retry on next run | 1 | 1 |
-| 10 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
+| 2 | ⚠️ warning | CDP attempt to http://192.168.31.101:9225 failed: BrowserType.connect_over_cdp: Timeout 5000ms exceeded. | 1 | 1 |
+| 3 | ⚠️ warning | CDP attempt to http://host.docker.internal:9225 failed: <urlopen error [Errno -2] Name or service not known> | 1 | 1 |
+| 4 | ⚠️ warning | CSV timestamp health warning: stale=2, broken=0 | 1 | 1 |
+| 5 | 🔴 failure | The self-hosted runner lost communication with the server. Verify the machine is running and has a healthy network connection. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error. | 1 | 1 |
 
 ---
 
