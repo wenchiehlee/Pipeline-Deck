@@ -148,7 +148,7 @@ def create_session(token: str) -> requests.Session:
     session.mount("http://", adapter)
     return session
 
-def fetch_org_repos(session: requests.Session, org: str):
+def fetch_org_repos(session: requests.Session, org: str, archived=None):
     """Fetch all active (non-archived) public + private repositories under an org or personal account."""
     repos = []
     seen = set()
@@ -186,8 +186,6 @@ def fetch_org_repos(session: requests.Session, org: str):
             if not isinstance(data, list) or not data:
                 break
             for r in data:
-                if r.get("archived", False):
-                    continue
                 owner_login = (r.get("owner") or {}).get("login", org)
                 if owner_login.lower() != org.lower():
                     continue
@@ -195,7 +193,13 @@ def fetch_org_repos(session: requests.Session, org: str):
                 if full_name in seen:
                     continue
                 seen.add(full_name)
+                if r.get("archived"):
+                    if archived is not None:
+                        archived.append((org, dict(full_name=full_name, archived=True,
+                                                   private=r.get("private", True))))
+                    continue
                 repos.append({
+                    "disabled": r.get("disabled", False),
                     "name": r["name"],
                     "full_name": full_name,
                     "html_url": r.get("html_url", f"https://github.com/{full_name}"),
@@ -584,10 +588,11 @@ def scan_ecosystem():
     }
 
     # Step 1: Collect non-archived repos across all organizations
+    archived = []
     all_repo_targets = []
     print("[*] Fetching active repository manifests across 7 organizations...")
     for org in TARGET_ORGS:
-        repos = fetch_org_repos(org_sessions.get(org, session), org)
+        repos = fetch_org_repos(org_sessions.get(org, session), org, archived)
         for r in repos:
             all_repo_targets.append((org, r))
         summary_data["orgs"][org] = {
@@ -897,6 +902,19 @@ def scan_ecosystem():
     rt["runner_env_message_groups"] = [g for g in all_groups_sorted if g["category"] == "runner_env"]
     rt["workflow_runtime_message_groups"] = [g for g in all_groups_sorted if g["category"] != "runner_env"]
 
+    if __package__:
+        from .document_readiness import Inventory, report
+    else:
+        from document_readiness import Inventory, report
+    root = Path(__file__).resolve().parents[1]
+    previous = root / "data" / "pipeline_summary.json"
+    history = []
+    if previous.exists():
+        history = json.loads(previous.read_text()).get("documents", {}).get("history", [])
+    exemptions = json.loads((root / "scripts/document_exemptions.json").read_text())
+    inventory = Inventory(org_sessions, all_repo_targets + archived)
+    summary_data["documents"] = report(
+        inventory, history, os.getenv("PRIVATE_REPORT_TOKEN", "").strip(), exemptions)
     return summary_data
 
 def generate_markdown(data) -> str:

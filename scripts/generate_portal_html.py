@@ -58,6 +58,14 @@ UX_DECK_REGISTRY = {
 }
 
 def generate_portal_html(data: dict, index_html_path: Path):
+    documents = data.get("documents")
+    doc_panel = ""
+    doc_nav = ""
+    if documents:
+        template = Path(__file__).with_name("document_panel.html").read_text(encoding="utf-8")
+        payload = json.dumps(documents, ensure_ascii=True).replace("<", r"\u003c")
+        doc_panel = template.replace("%%DOCUMENT_DATA%%", payload)
+        doc_nav = '<a href="#documents" class="live-url-pill">文件就緒度 ↓</a>'
     gen_dt = datetime.fromisoformat(data["generated_at"])
     utc_str = gen_dt.strftime("%Y-%m-%d %H:%M:%S UTC")
     taipei_hour = (gen_dt.hour + 8) % 24
@@ -2060,6 +2068,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
         <a href="#ecosystem-telemetry" class="live-url-pill" title="查看全域遙測統計">
           📊 全域統計 ⬇
         </a>
+        {doc_nav}
         <a href="#schedule-health" class="live-url-pill" title="查看常態排程健康度監控">
           🚨 排程健康 ⬇
         </a>
@@ -2190,6 +2199,8 @@ def generate_portal_html(data: dict, index_html_path: Path):
         </div>
       </div>
     </section>
+
+    {doc_panel}
 
     <!-- SECTION 2: 🚨 常態排程健康度與連續失敗監測 -->
     <section id="schedule-health" class="section-block">
