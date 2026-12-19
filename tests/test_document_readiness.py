@@ -78,6 +78,16 @@ class Readiness(unittest.TestCase):
         self.assertNotIn(CENTRAL, json.dumps(two))
         self.assertIn(CENTRAL, decrypt_payload(two["encrypted"], "test-credential"))
 
+    def test_hidden_rows_and_inventory_gap_are_distinct(self):
+        f = Fixture()
+        f.files[FILES[1]] += "\n[Other](https://github.com/other/restricted)"
+        result = report(f, [], "test-credential")
+        self.assertEqual(result["total"], 1)
+        self.assertEqual(result["private_count"], 1)
+        self.assertEqual(result["rows"], [])
+        self.assertEqual(result["outside_inventory"], 1)
+        self.assertNotIn("other/restricted", json.dumps(result))
+
     def test_render(self):
         data = json.loads(Path("data/pipeline_summary.json").read_text())
         data["documents"] = report(Fixture(), [], "")

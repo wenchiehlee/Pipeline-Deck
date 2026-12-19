@@ -216,6 +216,9 @@ def report(inventory, previous, token, exempt=()):
     result = dict(total=len(rows), counts=dict(counts), history=history, rows=public,
                   private_count=len(private), mapping_available=inventory.domains is not None,
                   metrics=[sum(r["checks"][i] is True for r in rows) for i in range(8)])
+    if inventory.domains is not None:
+        # Expose only the count. The central index can reference private projects.
+        result["outside_inventory"] = len(inventory.domains.keys() - inventory.repos.keys())
     if private and token:
         if __package__:
             from .encrypt_private_report import encrypt_markdown

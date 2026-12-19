@@ -58,9 +58,12 @@ for (const [state,color] of Object.entries(colors)) {
   add(card,'strong',counts[state]||0).style.color=color;
   card.onclick=()=>{statusFilter.value=state; render()};
 }
-el('scope').textContent='未封存清冊 '+data.total+' 庫（含私庫 '+data.private_count+'） · 應檢 '+eligible+' · 就緒率 '+
+el('scope').textContent='本次掃描 '+data.total+' 庫（公開 '+data.rows.length+' · 私有 '+data.private_count+'） · 應檢 '+eligible+' · 就緒率 '+
   (eligible?((counts.Ready||0)*100/eligible).toFixed(1)+'%':'—')+
   (data.mapping_available?'':' · 中央索引無法驗證，D06 未知');
+if(data.outside_inventory){
+  add(el('scope'),'div','中央索引另有 '+data.outside_inventory+' 個來源未列入本次清冊，請核對帳號範圍、權限、封存狀態及更名。');
+}
 el('metrics').textContent=[0,1,3,5].map(i=>labels[i]+' '+data.metrics[i]+'/'+eligible).join('　·　');
 for(const item of [...data.history].reverse()){
   add(el('trend'),'div',item.date+' UTC　'+item.total+' 庫　'+Object.keys(colors).map(k=>k+' '+(item[k]||0)).join(' · '));
@@ -91,7 +94,7 @@ function render(){
     const base='https://github.com/'+r.repo;
     const tr=add(body,'tr'),name=add(tr,'td');
     add(name,'a',r.repo).href=base;
-    add(name,'div',domains(r).join(' / ')+' · '+r.lifecycle,'docnote');
+    add(name,'div',domains(r).join(' / ') + (r.lifecycle==='Non-archived' ? '' : ' · '+r.lifecycle),'docnote');
     add(tr,'td',r.status).style.color=colors[r.status];
     const exempt=r.status==='Exempt';
     for(const i of [0,1,3,5]){
@@ -107,8 +110,12 @@ function render(){
       (i===7 && (!r.checks[0] || !r.checks[3]))?'':'D0'+(i+1)+' '+labels[i]+(v===null?' 未確認':' 未通過')).filter(Boolean);
     add(tr,'td',exempt?r.lifecycle:(issues.join('、')||'通過')+(r.lag===null?'':' · 落後 '+r.lag+' 天'),'docreason');
   }
-  el('size').textContent=body.children.length+' / '+rows.length+' 庫';
-  if(!body.children.length) add(add(body,'tr'),'td','沒有符合條件的儲存庫').colSpan=7;
+  const hidden=data.total-rows.length;
+  el('size').textContent='顯示 '+body.children.length+' / '+rows.length+' 個可見庫'+
+    (hidden?' · '+hidden+' 個私庫未顯示':' · 已涵蓋本次掃描全部儲存庫');
+  if(!body.children.length) add(add(body,'tr'),'td',hidden && data.encrypted
+    ? '公開庫沒有符合項目。請解鎖私庫明細後繼續搜尋。'
+    : '目前可見範圍內沒有符合項目。').colSpan=7;
 }
 el('controls').oninput=render;
 el('clear').onclick=reset;
@@ -154,7 +161,7 @@ async function decryptEnvelope(envelope, token) {
       }
 function lock(){
   rows=data.rows; reset(); field.value='';
-  message.textContent=data.encrypted?'僅顯示公開庫明細':'本次未提供私庫明細';
+  message.textContent=data.encrypted?'統計包含私庫，搜尋與篩選目前僅限公開庫。':(data.private_count?'本次未提供私庫明細':'');
   field.hidden=form.querySelector('button').hidden=!data.encrypted;
   el('lock').hidden=true;
 }
@@ -163,7 +170,12 @@ form.onsubmit=async e=>{
   e.preventDefault();
   try{
     const privateRows=JSON.parse(await decryptEnvelope(data.encrypted,field.value));
+    const query=search.value;
+    const filters=[org,domain,life,statusFilter].map(node=>node.value);
     rows=data.rows.concat(privateRows); reset();
+    search.value=query;
+    [org,domain,life,statusFilter].forEach((node,i)=>{node.value=filters[i]});
+    render();
     field.hidden=form.querySelector('button').hidden=true;
     el('lock').hidden=false; message.textContent='已解鎖本頁私庫明細';
   }catch{message.textContent='無法解鎖，請確認報表密碼與 HTTPS 連線。'}
