@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Ecosystem GitHub Actions Telemetry, Pages & Security Scanner
-Scans all repositories across the 7 key organizations:
-(ZhongZheng782, wenchiehlee, wenchiehlee-money, wenchiehlee-investment, wenchiehlee-ux, wenchiehlee-alert, wenchiehlee-life)
+Scans visible, non-archived repositories across the configured accounts:
+(ZhongZheng782, wenchiehlee, wenchiehlee-money, wenchiehlee-investment, wenchiehlee-ux, wenchiehlee-alert, wenchiehlee-life, WJLEE1020)
 Catalogues:
   1. Workflows & Schedules (Schedule health, consecutive failures, recent run history)
   2. GitHub Pages (Enabled status, live deployment URL, build status)
@@ -35,6 +35,7 @@ TARGET_ORGS = [
     "wenchiehlee-ux",
     "wenchiehlee-alert",
     "wenchiehlee-life",
+    "WJLEE1020",
 ]
 
 # wenchiehlee-money/-investment/-ux/-alert/-life are separate personal GitHub accounts
@@ -44,6 +45,7 @@ TARGET_ORGS = [
 # posture. Falls back to the default GITHUB_TOKEN/GH_TOKEN when unset.
 ORG_TOKEN_ENV_MAP = {
     "ZhongZheng782": "PAT_ZHONGZHENG782",
+    "WJLEE1020": "PAT_WJLEE1020",
     "wenchiehlee": "PAT_WENCHIEHLEE",
     "wenchiehlee-money": "PAT_WENCHIEHLEE_MONEY",
     "wenchiehlee-investment": "PAT_WENCHIEHLEE_INVESTMENT",
@@ -586,7 +588,7 @@ def scan_ecosystem():
 
     # Step 1: Collect non-archived repos across all organizations
     all_repo_targets = []
-    print("[*] Fetching active repository manifests across 7 organizations...")
+    print(f"[*] Fetching active repository manifests across {len(TARGET_ORGS)} accounts...")
     for org in TARGET_ORGS:
         repos = fetch_org_repos(org_sessions.get(org, session), org)
         for r in repos:

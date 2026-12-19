@@ -88,6 +88,18 @@ class Readiness(unittest.TestCase):
         self.assertEqual(result["outside_inventory"], 1)
         self.assertNotIn("other/restricted", json.dumps(result))
 
+    def test_organization_and_private_central_index(self):
+        from scripts.scan_ecosystem_pipelines import TARGET_ORGS, ORG_TOKEN_ENV_MAP
+        self.assertEqual(TARGET_ORGS.count("WJLEE1020"), 1)
+        self.assertEqual(ORG_TOKEN_ENV_MAP["WJLEE1020"], "PAT_WJLEE1020")
+        f = Fixture()
+        f.repos["wjlee1020/demo"] = ("WJLEE1020", dict(full_name="WJLEE1020/demo", private=True))
+        result = report(f, [], "test-only")
+        self.assertEqual(result["total"], 2)
+        self.assertFalse(result["rows"])
+        rows = json.loads(decrypt_payload(result["encrypted"], "test-only"))
+        self.assertEqual({r["repo"].lower() for r in rows}, {CENTRAL, "wjlee1020/demo"})
+
     def test_render(self):
         data = json.loads(Path("data/pipeline_summary.json").read_text())
         data["documents"] = report(Fixture(), [], "")

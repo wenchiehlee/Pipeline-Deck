@@ -16,3 +16,8 @@
 data/pipeline_summary.json 的 documents 保留最近 30 個 UTC 掃描日的彙總，同日更新覆蓋。只保留 scope 為 non-archived 的紀錄，舊版合併封存與豁免的統計不混入趨勢。公開明細不寫入文件內容或原始檢查錯誤。私庫明細沿用 PRIVATE_REPORT_TOKEN 加密，無金鑰僅計入統計。由瀏覽器在 HTTPS 下解鎖，離開前可重新鎖定。
 
 測試使用 python -m unittest discover -s tests -v。先檢查 Portal 入口、篩選與就緒原因，再修正各 Repo 文件或產生器，於下一次掃描確認改善。
+
+## 掃描與可見範圍
+
+總數包含本次工作流程可列舉的公庫與私庫。未解鎖時只搜尋公庫，解鎖後保留原搜尋條件並加入私庫。中央索引中未列入清冊的來源只顯示數量。
+WJLEE1020 使用 GitHub Actions secret PAT_WJLEE1020，未設定時沿用 ECOSYSTEM_PAT 或工作流程預設權杖。權杖須獲目標組織授權，文件檢查需要讀取儲存庫內容。若組織列出 0 庫，先確認授權範圍。報表解鎖密碼不能擴大掃描權限。

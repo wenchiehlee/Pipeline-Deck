@@ -53,10 +53,11 @@ jobs:
           # wenchiehlee-money/-investment/-ux/-life are separate personal accounts, not
           # org members, so the default token above has no admin access to their repos
           # and GitHub omits security_and_analysis for non-admin callers. Each gets its
-          # own PAT so the security posture telemetry is accurate for all 7 accounts.
+          # own PAT so the security posture telemetry is accurate for the configured accounts.
           PAT_WENCHIEHLEE_MONEY: ${{ secrets.PAT_WENCHIEHLEE_MONEY }}
           PAT_WENCHIEHLEE_INVESTMENT: ${{ secrets.PAT_WENCHIEHLEE_INVESTMENT }}
           PAT_WENCHIEHLEE_UX: ${{ secrets.PAT_WENCHIEHLEE_UX }}
+          PAT_WJLEE1020: ${{ secrets.PAT_WJLEE1020 }}
           PAT_WENCHIEHLEE_LIFE: ${{ secrets.PAT_WENCHIEHLEE_LIFE }}
           PRIVATE_REPORT_TOKEN: ${{ secrets.PRIVATE_REPORT_TOKEN }}
         run: |

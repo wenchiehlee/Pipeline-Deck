@@ -30,6 +30,7 @@ ORG_AVATARS = {
     "wenchiehlee-ux": "🦌",
     "wenchiehlee-alert": "🚨",
     "wenchiehlee-life": "🌱",
+    "WJLEE1020": "🏢",
 }
 
 # UX-Deck Mascots & Design Identity Registry (Aligned with UX-Deck 13 Mascots Matrix)
