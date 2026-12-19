@@ -1,5 +1,11 @@
 # Pipeline-Deck
 
+## 入口
+
+[專案索引](MASTER_INDEX.md) · [文件就緒度](docs/document-readiness.md) · [掃描器](scripts/scan_ecosystem_pipelines.py)
+
+## 專案說明
+
 跨生態系 GitHub Actions 排程、數據萃取管道、GitOps 同步任務與雲端自動化引擎觀測中樞。
 
 - 🌐 **線上門戶 (Live Portal)**: [https://wenchiehlee.github.io/Pipeline-Deck/](https://wenchiehlee.github.io/Pipeline-Deck/)
