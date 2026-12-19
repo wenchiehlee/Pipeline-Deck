@@ -1,22 +1,22 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **244 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-19 03:04:45 UTC`）
+> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **245 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-19 10:50:00 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`244 / 79 / 1 / 3`**（**244** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **1** 個嚴重警報 · **3** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`245 / 79 / 1 / 4`**（**245** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **1** 個嚴重警報 · **4** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 34 | 21 | **99** | 2 | 5 | **11** |
+| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 34 | 21 | **100** | 2 | 5 | **11** |
 | [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **68** | 9 | 29 | 0 |
 | [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 32 | 15 | **46** | 4 | 23 | 0 |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 1 | 0 | **0** | 1 | 1 | 0 |
-| **全域總計** | **117** | **79** | **244 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **11 處** |
+| **全域總計** | **117** | **79** | **245 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **11 處** |
 
 ---
 
@@ -24,23 +24,24 @@
 
 - **常態排程監測總數**：`74` 個工作流程
 - **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`1` 個
-- **⚠️ 異常警告（連續失敗 1~3 次）**：`3` 個
-- **🟢 正常運行（最新一次執行成功）**：`70` 個
+- **⚠️ 異常警告（連續失敗 1~3 次）**：`4` 個
+- **🟢 正常運行（最新一次執行成功）**：`69` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
 #### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | Update Washer History README | `update-washer-readme.yml` | **8 次** | `❌❌❌❌` | `2026-12-19T01:47:31` | [Run ↗](https://github.com/ZhongZheng782/HomeAssistant/actions/runs/50427506974) |
+| 1 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | Update Washer History README | `update-washer-readme.yml` | **9 次** | `❌❌❌❌` | `2026-12-19T07:13:57` | [Run ↗](https://github.com/ZhongZheng782/HomeAssistant/actions/runs/50458631113) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | Run Selenium On GitHub Action | `Selenium-Action.yaml` | **2 次** | `❌❌✅✅` | `2026-12-18T13:34:22` | [Run ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/50306111178) |
-| 2 | [ZhongZheng782/Python-Actions.GoodInfo.Analyzer](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer) | Hybrid Scrape & Stage1 Extraction (main) | `hybrid-fetch-and-analyze.yml` | **1 次** | `❌✅✅✅` | `2026-12-17T18:33:46` | [Run ↗](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/50127496667) |
-| 3 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **1 次** | `❌✅❌✅` | `2026-12-18T09:55:41` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/50270893955) |
+| 1 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **2 次** | `❌❌✅❌` | `2026-12-19T09:30:20` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/50471000463) |
+| 2 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | Run Selenium On GitHub Action | `Selenium-Action.yaml` | **2 次** | `❌❌✅✅` | `2026-12-18T13:34:22` | [Run ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/50306111178) |
+| 3 | [ZhongZheng782/Python-Actions.GoodInfo.Analyzer](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer) | Hybrid Scrape & Stage1 Extraction (main) | `hybrid-fetch-and-analyze.yml` | **1 次** | `❌✅✅✅` | `2026-12-17T18:33:46` | [Run ↗](https://github.com/ZhongZheng782/Python-Actions.GoodInfo.Analyzer/actions/runs/50127496667) |
+| 4 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **1 次** | `❌✅✅✅` | `2026-12-19T09:40:00` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/50471892403) |
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
@@ -50,29 +51,23 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`25` 筆，影響 `8` 個儲存庫 / `8` 個排程工作流程
+- **腳本執行告警／失敗**：`21` 筆，影響 `7` 個儲存庫 / `7` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | 🔴 failure | Process completed with exit code 1. | 7 | 6 |
-| 2 | ⚠️ warning | CDP attempt to http://127.0.0.1:9225 failed: <urlopen error [Errno 111] Connection refused> | 1 | 1 |
-| 3 | ⚠️ warning | CDP attempt to http://172.17.0.1:9225 failed: HTTP Error 502: Bad Gateway | 1 | 1 |
-| 4 | ⚠️ warning | CDP attempt to http://192.168.31.101:9225 failed: HTTP Error 502: Bad Gateway | 1 | 1 |
-| 5 | ⚠️ warning | CDP attempt to http://host.docker.internal:9225 failed: <urlopen error [Errno -2] Name or service not known> | 1 | 1 |
-| 6 | ⚠️ warning | Could not connect to the runner's Chromium over CDP at http://192.168.31.101:9225: BrowserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell | 1 | 1 |
-| 7 | ⚠️ warning | Unable to prepare the existing repository. The repository will be recreated instead. | 1 | 1 |
-| 8 | ⚠️ warning | [CDP] http://127.0.0.1:9225: <urlopen error [Errno 111] Connection refused> | 1 | 1 |
-| 9 | ⚠️ warning | [CDP] http://172.17.0.1:9225: <urlopen error [Errno 111] Connection refused> | 1 | 1 |
-| 10 | ⚠️ warning | [CDP] http://192.168.31.101:9225: <urlopen error [Errno 111] Connection refused> | 1 | 1 |
-| 11 | ⚠️ warning | [CDP] http://host.docker.internal:9225: <urlopen error [Errno -2] Name or service not known> | 1 | 1 |
-| 12 | 🔴 failure | [CDP] 無法連線至任何 CDP 端點: ['http://192.168.31.101:9225', 'http://host.docker.internal:9225', 'http://172.17.0.1:9225', 'http://127.0.0.1:9225'] | 1 | 1 |
-| 13 | 🔴 failure | cannot delete branch 'main' used by worktree at '/tmp/runner/work/Yahoo.Finance/Yahoo.Finance' | 1 | 1 |
-| 14 | ⚠️ warning | fetch failed for smartmonthly-bw (exit 1) | 1 | 1 |
-| 15 | ⚠️ warning | fetch timed out after 240s for ai-note-101; skipping for this run | 1 | 1 |
-| 16 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
-| 17 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run | 1 | 1 |
-| 18 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
-| 19 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
+| 1 | 🔴 failure | Process completed with exit code 1. | 9 | 7 |
+| 2 | 🔴 failure | 4 valuation chart rows are broken or stale | 1 | 1 |
+| 3 | ⚠️ warning | [CDP] http://127.0.0.1:9225: <urlopen error [Errno 111] Connection refused> | 1 | 1 |
+| 4 | ⚠️ warning | [CDP] http://172.17.0.1:9225: <urlopen error [Errno 111] Connection refused> | 1 | 1 |
+| 5 | ⚠️ warning | [CDP] http://192.168.31.101:9225: <urlopen error [Errno 111] Connection refused> | 1 | 1 |
+| 6 | ⚠️ warning | [CDP] http://host.docker.internal:9225: <urlopen error [Errno -2] Name or service not known> | 1 | 1 |
+| 7 | 🔴 failure | [CDP] 無法連線至任何 CDP 端點: ['http://192.168.31.101:9225', 'http://host.docker.internal:9225', 'http://172.17.0.1:9225', 'http://127.0.0.1:9225'] | 1 | 1 |
+| 8 | ⚠️ warning | fetch failed for smartmonthly-bw (exit 1) | 1 | 1 |
+| 9 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
+| 10 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run | 1 | 1 |
+| 11 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run | 1 | 1 |
+| 12 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
+| 13 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
 
 ---
 
@@ -147,13 +142,13 @@
 
 ---
 
-### 📁 `ZhongZheng782` (21 個 Repo · 共 99 個 YAML)
+### 📁 `ZhongZheng782` (21 個 Repo · 共 100 個 YAML)
 
 | # | 儲存庫名稱 | YAML 數 | Pages 狀態 | 資安防護 | 待處置警報 | 工作流程 YAML 清單 |
 |---|---|:---:|:---:|:---:|:---:|---|
 | 1 | [NASearch](https://github.com/ZhongZheng782/NASearch) | **16** | - | ⚪ 預設 | 0 | `check-extracted.yml`, `check-index-paths.yml`, `check-pst-duplicates.yml`, `eml-to-md.yml`, `fast-diagnostic.yml`, `fast-find.yml`, `fetch-summary.yml`, `find-pst.yml`, `full-find.yml`, `list-paths.yml`, `move-pst.yml`, `pst-convert.yml`, `run-and-print-scan.yml`, `scan-backup.yml`, `sync-report.yml`, `verify-converted.yml` |
-| 2 | [Mac-mini](https://github.com/ZhongZheng782/Mac-mini) | **13** | - | ⚪ 預設 | 0 | `bench-params.yml`, `check-log.yml`, `check-python-arch.yml`, `deploy-mlx-api.yml`, `diagnose-ocr-network.yml`, `download-mlx-model.yml`, `eval-sample.yml`, `health-mlx-api.yml`, `rebuild-global-leaderboard.yml`, `run-pipeline.yml`, `setup-tailscale.yml`, `sync-gt-srt.yml`, `test-qwen3-thinking.yml` |
-| 3 | [HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | **12** | - | ⚪ 預設 | 0 | `check-ha-logs.yml`, `check-timetree.yml`, `configure-ha-hacs-xiaomi.yml`, `deploy-homeassistant-synology.yml`, `diagnose-lg-thinq.yml`, `diagnose-timetree-notify.yml`, `diagnose-washer-events.yml`, `homeassistant-secretdeck-compare.yml`, `update-uptimerobot-readme.yml`, `update-washer-readme.yml`, `update-xiaomi-miot-readme.yml`, `verify-secret-consistency.yml` |
+| 2 | [HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | **13** | - | ⚪ 預設 | 0 | `accept-homeassistant-secretdeck-recovery.yml`, `check-ha-logs.yml`, `check-timetree.yml`, `configure-ha-hacs-xiaomi.yml`, `deploy-homeassistant-synology.yml`, `diagnose-lg-thinq.yml`, `diagnose-timetree-notify.yml`, `diagnose-washer-events.yml`, `homeassistant-secretdeck-compare.yml`, `update-uptimerobot-readme.yml`, `update-washer-readme.yml`, `update-xiaomi-miot-readme.yml`, `verify-secret-consistency.yml` |
+| 3 | [Mac-mini](https://github.com/ZhongZheng782/Mac-mini) | **13** | - | ⚪ 預設 | 0 | `bench-params.yml`, `check-log.yml`, `check-python-arch.yml`, `deploy-mlx-api.yml`, `diagnose-ocr-network.yml`, `download-mlx-model.yml`, `eval-sample.yml`, `health-mlx-api.yml`, `rebuild-global-leaderboard.yml`, `run-pipeline.yml`, `setup-tailscale.yml`, `sync-gt-srt.yml`, `test-qwen3-thinking.yml` |
 | 4 | [andy](https://github.com/ZhongZheng782/andy) | **10** | - | ⚪ 預設 | 0 | `action-runner.yml`, `calibrate-esc.yml`, `car-test.yml`, `diagnose-reverse.yml`, `runner-monitor.yml`, `setup-donkeycar-env.yml`, `setup-nginx-proxy.yml`, `setup-tailscale-funnel.yml`, `shutdown.yml`, `start-driving.yml` |
 | 5 | [wenchiehlee.quickconnect.to](https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to) | **8** | - | ⚪ 預設 | 0 | `action-runner.yml`, `portal-pages-deploy.yml`, `reboot.yml`, `setup-nas-reverse-proxy.yml`, `setup-tailscale-funnel.yml`, `sync-ddns-table.yml`, `sync-nginx-conf.yml`, `update-uptimerobot-readme.yml` |
 | 6 | [Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **6** | - | ⚪ 預設 | ⚠️ **4** | `deploy-dashboard.yml`, `deploy-synology-nas.yml`, `docker-publish.yml`, `stop-nas.yml`, `update-stats.yml`, `upgrade-python-runtime.yml` |
