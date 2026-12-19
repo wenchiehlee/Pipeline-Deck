@@ -32,6 +32,22 @@ class Readiness(unittest.TestCase):
         self.assertFalse(entry(chr(96)*3+"md\n## 入口\n"+chr(96)*3)[0])
         self.assertTrue(entry("# Name\n\n## 入口\n- [Map](./MASTER_INDEX.md)")[0])
 
+    def test_pipeline_scope(self):
+        targets = [("org", dict(full_name="org/"+name, archived=flag, private=private))
+                   for name, flag, private in [("public-old", True, False),
+                                               ("private-old", True, True),
+                                               ("approved", False, False)]]
+        inventory = Inventory({}, targets)
+        yesterday = dict(date="2025-01-02", total=1, scope="non-archived", Exempt=1)
+        old = dict(date="2025-01-01", total=3, Exempt=3)
+        result = report(inventory, [old, yesterday], "", ["org/approved"])
+        self.assertEqual(result["total"], 1)
+        self.assertEqual(result["counts"], {"Exempt": 1})
+        self.assertEqual(result["private_count"], 0)
+        self.assertEqual([r["repo"] for r in result["rows"]], ["org/approved"])
+        self.assertEqual(result["history"][:-1], [yesterday])
+        self.assertEqual(result["history"][-1]["total"], 1)
+
     def test_states(self):
         f = Fixture()
         self.assertEqual(f.scan()[0]["status"], "Ready")

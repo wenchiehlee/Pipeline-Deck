@@ -21,7 +21,7 @@
 <p id="doc-scope" class="docnote"></p>
 <p id="doc-metrics" class="docnote"></p>
 <details><summary>檢查規則與近 30 次每日紀錄</summary>
-<p class="docnote">D01 README、D02 第一節為「入口」、D03 入口連結、D04 MASTER_INDEX、D05 首個連結指向 MASTER_INDEX、D06 中央對照、D07 GitHub 跨庫連結、D08 文件時效。較舊文件落後最新提交超過 90 天時提醒複查。未封存不等於已核准使用。未驗證的連結標為未知。</p>
+<p class="docnote">D01 README、D02 第一節為「入口」、D03 入口連結、D04 MASTER_INDEX、D05 首個連結指向 MASTER_INDEX、D06 中央對照、D07 GitHub 跨庫連結、D08 文件時效。較舊文件落後最新提交超過 90 天時提醒複查。封存庫不列入清冊或歷史統計。Exempt 僅限核准豁免。未封存不等於已核准使用。未驗證的連結標為未知。</p>
 <div id="doc-trend" class="docnote"></div></details>
 <form class="docline" id="doc-access">
 <input aria-label="私庫報表密碼" type="password" autocomplete="off" placeholder="Private report token">
@@ -58,7 +58,7 @@ for (const [state,color] of Object.entries(colors)) {
   add(card,'strong',counts[state]||0).style.color=color;
   card.onclick=()=>{statusFilter.value=state; render()};
 }
-el('scope').textContent='清冊 '+data.total+' 庫（含私庫 '+data.private_count+'） · 應檢 '+eligible+' · 就緒率 '+
+el('scope').textContent='未封存清冊 '+data.total+' 庫（含私庫 '+data.private_count+'） · 應檢 '+eligible+' · 就緒率 '+
   (eligible?((counts.Ready||0)*100/eligible).toFixed(1)+'%':'—')+
   (data.mapping_available?'':' · 中央索引無法驗證，D06 未知');
 el('metrics').textContent=[0,1,3,5].map(i=>labels[i]+' '+data.metrics[i]+'/'+eligible).join('　·　');

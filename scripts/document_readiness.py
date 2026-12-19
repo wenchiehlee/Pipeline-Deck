@@ -76,7 +76,8 @@ def status(checks):
 class Inventory:
     def __init__(self, sessions, targets):
         self.sessions = sessions
-        self.repos = {r["full_name"].lower(): (org, r) for org, r in targets}
+        self.repos = {r["full_name"].lower(): (org, r) for org, r in targets
+                      if not r.get("archived")}
 
     def get(self, slug, endpoint, **params):
         org, repo = self.repos[slug]
@@ -157,8 +158,8 @@ class Inventory:
         domains = sorted(self.domains.get(slug, [])) if self.domains else []
         row = dict(repo=repo["full_name"], domains=domains, lifecycle="Unclassified",
                    checks=[None]*8, status="Unknown", lag=None)
-        if repo.get("archived") or slug in self.exempt:
-            row.update(status="Exempt", lifecycle="Archived" if repo.get("archived") else "Exempt")
+        if slug in self.exempt:
+            row.update(status="Exempt", lifecycle="Exempt")
             return row
         if repo.get("disabled"):
             row["lifecycle"] = "Disabled"
@@ -208,8 +209,10 @@ def report(inventory, previous, token, exempt=()):
         repo = inventory.repos[row["repo"].lower()][1]
         (private if repo.get("private", True) else public).append(row)
     today = datetime.now(timezone.utc).date().isoformat()
-    history = [r for r in previous if r["date"] < today][-29:]
-    history.append(dict(date=today, total=len(rows), **counts))
+    # Older totals combined archived and manually exempt repositories.
+    history = [r for r in previous
+               if r.get("scope") == "non-archived" and r["date"] < today][-29:]
+    history.append(dict(date=today, scope="non-archived", total=len(rows), **counts))
     result = dict(total=len(rows), counts=dict(counts), history=history, rows=public,
                   private_count=len(private), mapping_available=inventory.domains is not None,
                   metrics=[sum(r["checks"][i] is True for r in rows) for i in range(8)])

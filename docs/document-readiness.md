@@ -1,6 +1,6 @@
 # Document Readiness｜文件就緒度
 
-[Portal](https://wenchiehlee.github.io/Pipeline-Deck/#documents) 沿用每日 08:00（台北）與手動、指定路徑推送的遙測流程。由既有 GitHub API 清冊掃描預設分支，包含無工作流程的 Repo。統計以本次可見的 owner/repo 去重，無權列出的 Repo 無法計入。封存項目單獨列入文件統計，不改動 CI/CD 分母。GitHub CLI 備援清冊僅提供未封存項目。
+[Portal](https://wenchiehlee.github.io/Pipeline-Deck/#documents) 沿用每日 08:00（台北）與手動、指定路徑推送的遙測流程。由既有 GitHub API 清冊掃描預設分支，包含無工作流程的 Repo。統計以本次可見的 owner/repo 去重，無權列出的 Repo 無法計入。沿用 Pipeline 未封存清冊，封存庫不進入掃描、統計、篩選、明細或歷史。
 
 ## 驗證口徑
 
@@ -9,10 +9,10 @@
 - D07 檢查 MASTER_INDEX.md 的 GitHub 行內跨庫連結，無跨庫連結時不要求新增。僅核對清冊中的 repo 及可解析的 blob/tree 路徑。外部未知、錨點、無存取權等不宣告通過。每庫最多核對 30 個入口及 100 個跨庫連結。參照式連結、HTML 與動態內容不在目前解析範圍。
 - D08 以最新提交與較早更新的文件之間的整天數估算落差，超過 90 天提醒複查。這是維護訊號，無法判定文件內容或業務資料是否過期。
 
-兩份文件任一確認缺少為 Missing。文件存在但有未通過項目為 Partial。無法確認而無已知缺失為 Unknown。全部通過為 Ready。封存或明確豁免為 Exempt。僅 Exempt 不計入就緒率分母，未封存不授予業務使用資格。scripts/document_exemptions.json 可登錄經核准的公開 owner/repo 與審核依據，禁止填入敏感資訊。
+兩份文件任一確認缺少為 Missing。文件存在但有未通過項目為 Partial。無法確認而無已知缺失為 Unknown。全部通過為 Ready。未封存且明確核准豁免為 Exempt。僅 Exempt 不計入就緒率分母，未封存不授予業務使用資格。scripts/document_exemptions.json 可登錄經核准的公開 owner/repo 與審核依據，禁止填入敏感資訊。
 
 ## 維護
 
-data/pipeline_summary.json 的 documents 保留最近 30 個 UTC 掃描日的彙總，同日更新覆蓋。公開明細不寫入文件內容或原始檢查錯誤。私庫明細沿用 PRIVATE_REPORT_TOKEN 加密，無金鑰僅計入統計。由瀏覽器在 HTTPS 下解鎖，離開前可重新鎖定。
+data/pipeline_summary.json 的 documents 保留最近 30 個 UTC 掃描日的彙總，同日更新覆蓋。只保留 scope 為 non-archived 的紀錄，舊版合併封存與豁免的統計不混入趨勢。公開明細不寫入文件內容或原始檢查錯誤。私庫明細沿用 PRIVATE_REPORT_TOKEN 加密，無金鑰僅計入統計。由瀏覽器在 HTTPS 下解鎖，離開前可重新鎖定。
 
 測試使用 python -m unittest discover -s tests -v。先檢查 Portal 入口、篩選與就緒原因，再修正各 Repo 文件或產生器，於下一次掃描確認改善。

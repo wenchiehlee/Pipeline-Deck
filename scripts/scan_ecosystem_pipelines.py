@@ -148,7 +148,7 @@ def create_session(token: str) -> requests.Session:
     session.mount("http://", adapter)
     return session
 
-def fetch_org_repos(session: requests.Session, org: str, archived=None):
+def fetch_org_repos(session: requests.Session, org: str):
     """Fetch all active (non-archived) public + private repositories under an org or personal account."""
     repos = []
     seen = set()
@@ -194,9 +194,6 @@ def fetch_org_repos(session: requests.Session, org: str, archived=None):
                     continue
                 seen.add(full_name)
                 if r.get("archived"):
-                    if archived is not None:
-                        archived.append((org, dict(full_name=full_name, archived=True,
-                                                   private=r.get("private", True))))
                     continue
                 repos.append({
                     "disabled": r.get("disabled", False),
@@ -588,11 +585,10 @@ def scan_ecosystem():
     }
 
     # Step 1: Collect non-archived repos across all organizations
-    archived = []
     all_repo_targets = []
     print("[*] Fetching active repository manifests across 7 organizations...")
     for org in TARGET_ORGS:
-        repos = fetch_org_repos(org_sessions.get(org, session), org, archived)
+        repos = fetch_org_repos(org_sessions.get(org, session), org)
         for r in repos:
             all_repo_targets.append((org, r))
         summary_data["orgs"][org] = {
@@ -912,7 +908,7 @@ def scan_ecosystem():
     if previous.exists():
         history = json.loads(previous.read_text()).get("documents", {}).get("history", [])
     exemptions = json.loads((root / "scripts/document_exemptions.json").read_text())
-    inventory = Inventory(org_sessions, all_repo_targets + archived)
+    inventory = Inventory(org_sessions, all_repo_targets)
     summary_data["documents"] = report(
         inventory, history, os.getenv("PRIVATE_REPORT_TOKEN", "").strip(), exemptions)
     return summary_data
