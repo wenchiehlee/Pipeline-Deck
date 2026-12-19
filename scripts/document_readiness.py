@@ -217,6 +217,12 @@ def report(inventory, previous, token, exempt=()):
                   private_count=len(private), mapping_available=inventory.domains is not None,
                   metrics=[sum(r["checks"][i] is True for r in rows) for i in range(8)])
     if inventory.domains is not None:
+        mapped = [r for r in rows if r["domains"]]
+        states = Counter(r["status"] for r in mapped)
+        result["mapped"] = dict(total=len(mapped), counts=dict(states),
+                                private_count=sum(bool(r["domains"]) for r in private),
+                                metrics=[sum(r["checks"][i] is True for r in mapped) for i in range(8)])
+        history[-1]["mapped"] = dict(total=len(mapped), **states)
         # Expose only the count. The central index can reference private projects.
         result["outside_inventory"] = len(inventory.domains.keys() - inventory.repos.keys())
     if private and token:

@@ -25,6 +25,19 @@ class Fixture(Inventory):
 
 
 class Readiness(unittest.TestCase):
+    def test_mapped_scope(self):
+        f = Fixture()
+        f.repos["example/demo"] = ("org", dict(full_name="example/demo", private=False))
+        result = report(f, [], "")
+        self.assertEqual(result["total"], 2)
+        self.assertEqual(result["mapped"]["total"], 1)
+        self.assertEqual(result["mapped"]["private_count"], 1)
+        self.assertEqual(result["mapped"]["counts"], {"Ready": 1})
+        self.assertEqual(result["history"][-1]["mapped"]["Ready"], 1)
+        self.assertNotIn(CENTRAL, json.dumps(result))
+        f.files.clear()
+        self.assertNotIn("mapped", report(f, [], ""))
+
     def test_entry(self):
         self.assertFalse(entry("# Name\n## Stats\n## 入口")[0])
         self.assertFalse(entry("~~~md\n## 入口\n~~~")[0])
