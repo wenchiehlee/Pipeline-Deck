@@ -1,9 +1,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **120 個活躍儲存庫**（排除已封存庫），其中 **80 個儲存庫** 具備自動化工作流，累計運行 **250 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-19 13:12:32 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **120 個活躍儲存庫**（排除已封存庫），其中 **80 個儲存庫** 具備自動化工作流，累計運行 **250 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-19 14:39:58 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`250 / 80 / 1 / 3`**（**250** 個工作流程 YAML · **80** 個活躍 Actions 庫 · **1** 個嚴重警報 · **3** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`250 / 80 / 0 / 3`**（**250** 個工作流程 YAML · **80** 個活躍 Actions 庫 · **0** 個嚴重警報 · **3** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -24,16 +24,10 @@
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
 - **常態排程監測總數**：`77` 個工作流程
-- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`1` 個
+- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`0` 個
 - **⚠️ 異常警告（連續失敗 1~3 次）**：`3` 個
-- **🟢 正常運行（最新一次執行成功）**：`73` 個
+- **🟢 正常運行（最新一次執行成功）**：`74` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
-
-#### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
-
-| # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
-|---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/HomeAssistant](https://github.com/ZhongZheng782/HomeAssistant) | Update Washer History README | `update-washer-readme.yml` | **9 次** | `❌❌❌❌` | `2026-12-19T07:13:57` | [Run ↗](https://github.com/ZhongZheng782/HomeAssistant/actions/runs/50458631113) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
@@ -51,11 +45,11 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`20` 筆，影響 `6` 個儲存庫 / `6` 個排程工作流程
+- **腳本執行告警／失敗**：`19` 筆，影響 `5` 個儲存庫 / `5` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | 🔴 failure | Process completed with exit code 1. | 8 | 6 |
+| 1 | 🔴 failure | Process completed with exit code 1. | 7 | 5 |
 | 2 | 🔴 failure | 4 valuation chart rows are broken or stale | 1 | 1 |
 | 3 | ⚠️ warning | [CDP] http://127.0.0.1:9225: <urlopen error [Errno 111] Connection refused> | 1 | 1 |
 | 4 | ⚠️ warning | [CDP] http://172.17.0.1:9225: <urlopen error [Errno 111] Connection refused> | 1 | 1 |
