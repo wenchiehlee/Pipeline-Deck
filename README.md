@@ -21,9 +21,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **7 大核心組織**，共有 **117 個活躍儲存庫**（排除已封存庫），其中 **79 個儲存庫** 具備自動化工作流，累計運行 **245 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-19 12:53:10 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **120 個活躍儲存庫**（排除已封存庫），其中 **80 個儲存庫** 具備自動化工作流，累計運行 **250 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-19 12:55:58 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`245 / 79 / 1 / 4`**（**245** 個工作流程 YAML · **79** 個活躍 Actions 庫 · **1** 個嚴重警報 · **4** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`250 / 80 / 1 / 4`**（**250** 個工作流程 YAML · **80** 個活躍 Actions 庫 · **1** 個嚴重警報 · **4** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -36,16 +36,17 @@
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 1 | 0 | **0** | 1 | 1 | 0 |
-| **全域總計** | **117** | **79** | **245 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **11 處** |
+| [`WJLEE1020`](https://github.com/WJLEE1020) | 3 | 1 | **5** | 0 | 0 | 0 |
+| **全域總計** | **120** | **80** | **250 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **11 處** |
 
 ---
 
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
-- **常態排程監測總數**：`74` 個工作流程
+- **常態排程監測總數**：`77` 個工作流程
 - **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`1` 個
 - **⚠️ 異常警告（連續失敗 1~3 次）**：`4` 個
-- **🟢 正常運行（最新一次執行成功）**：`69` 個
+- **🟢 正常運行（最新一次執行成功）**：`72` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
 #### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
@@ -131,9 +132,9 @@
 
 ### 🛡️ 全域資安防護、Dependabot 與代碼品質觀測 (Security Posture & Code Quality)
 
-- **秘密掃描防護 (Secret Scanning)**：`75 / 75` Public 庫啟用（總計 `75` 庫；另 `42` 個 Private 庫需 GHAS 付費授權）
+- **秘密掃描防護 (Secret Scanning)**：`75 / 75` Public 庫啟用（總計 `75` 庫；另 `45` 個 Private 庫需 GHAS 付費授權）
 - **阻擋推送防護 (Push Protection)**：`75` 個儲存庫啟用
-- **Dependabot 自動安全修正**：`109` 個儲存庫啟用（Public `74 / 75` · Private `35 / 42`）
+- **Dependabot 自動安全修正**：`112` 個儲存庫啟用（Public `74 / 75` · Private `38 / 45`）
 - **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`42 / 42` Private 庫已覆蓋（秘密外洩 `1` 處 · Trivy 高/危漏洞 `3` Crit / `3` High · 設定風險 `7` 處）
 - **Dependabot 待修復警報**：`11` 處（🔴 0 嚴重 · 🟠 5 高度 · 🟡 5 中度 · 🔵 1 低度）
 - **CodeQL 代碼品質與安全漏洞**：`0` 處（🔴 0 嚴重 · 🟠 0 高度 · 🟡 0 中度 · 🔵 0 低度）
@@ -281,5 +282,12 @@
 | # | 儲存庫名稱 | YAML 數 | Pages 狀態 | 資安防護 | 待處置警報 | 工作流程 YAML 清單 |
 |---|---|:---:|:---:|:---:|:---:|---|
 | - | *其餘 1 個 Repo* | 0 | - | - | - | *(無 Actions)* |
+
+### 📁 `WJLEE1020` (1 個 Repo · 共 5 個 YAML)
+
+| # | 儲存庫名稱 | YAML 數 | Pages 狀態 | 資安防護 | 待處置警報 | 工作流程 YAML 清單 |
+|---|---|:---:|:---:|:---:|:---:|---|
+| 1 | [GoogleSheet.Banks](https://github.com/WJLEE1020/GoogleSheet.Banks) | **5** | - | ⚪ 預設 | 0 | `fugle_stock.yml`, `park_kpi_weekly.yml`, `premarket_report.yml`, `taiex_crash_top50.yml`, `update_historical.yml` |
+| - | *其餘 2 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
 <!-- PIPELINE_SUMMARY_END -->
