@@ -28,6 +28,6 @@ WJLEE1020 使用 GitHub Actions secret PAT_WJLEE1020，未設定時沿用 ECOSYS
 
 ## Deck Family
 
-每日掃描依中央索引的 Deck Family 表將完整 owner/repo 納入領域對照。公開 README 與頁尾共用同一份 cards。只有標為 Portal 且確認公開的庫會產生 Pages 與 Repo 連結。授權項目只公開名稱與頁內解鎖入口。NAS 位址只放在加密報表，解鎖後由 NAS 導覽頁連到 GitHub 授權的研究報表。其他成員不列入公開導覽。
+每日掃描依中央索引的 Deck Family 表將完整 owner/repo 納入領域對照。公開 README 與頁尾共用同一份 cards。只有 Portal 欄標為 Pages 且確認公開的庫會產生 Pages 與 Repo 連結。NAS · 授權項目只公開名稱與頁內解鎖入口。NAS 位址只放在加密報表，解鎖後由 NAS 導覽頁連到 GitHub 授權的研究報表。其他成員不列入公開導覽。
 
 清單缺失或格式錯誤時，掃描發出警告，README 保留前次清單，頁尾停用導覽。修改表格時應執行文件測試並檢查產生頁面。

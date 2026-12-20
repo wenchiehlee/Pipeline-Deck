@@ -3,6 +3,7 @@ import re
 
 HEADER = "| Deck | Repository | Family | Domain | 公開導覽 |"
 PORTAL_HEADER = HEADER.replace("Domain |", "Domain | Portal |")
+COMPACT_HEADER = "| Deck | Repository | Family | Domain | Portal |"
 PAGES = "https://wenchiehlee.github.io/Pipeline-Deck/"
 
 
@@ -11,7 +12,7 @@ def registry(text):
     if not section:
         return {}
     lines = section.strip().splitlines()
-    header = PORTAL_HEADER if PORTAL_HEADER in lines else HEADER
+    header = next((h for h in (COMPACT_HEADER, PORTAL_HEADER, HEADER) if h in lines), None)
     if header not in lines:
         raise ValueError("Missing Deck Family header")
     rows = {}
@@ -20,7 +21,15 @@ def registry(text):
         if not line.startswith("|") or not line.endswith("|"):
             raise ValueError("Malformed Deck Family table")
         cells = [v.strip() for v in line[1:-1].split("|")]
-        if header == PORTAL_HEADER:
+        if header == COMPACT_HEADER:
+            name, link, family, domain, portal = cells
+            mode = "—"
+            if portal.startswith("[Pages]("):
+                mode = "Portal"
+            elif portal.startswith("[NAS · 授權]("):
+                mode = "授權"
+                portal = portal.replace("[NAS · 授權]", "[NAS]", 1)
+        elif header == PORTAL_HEADER:
             name, link, family, domain, portal, mode = cells
         else:
             # Legacy snapshots predate the separate Portal column.
@@ -30,7 +39,7 @@ def registry(text):
                 mode = "授權"
         match = re.fullmatch(r"\[([\w.-]+/[\w.-]+)\]\(https://github.com/\1\)", link)
         url = None
-        if mode == "Portal" and header == PORTAL_HEADER:
+        if mode == "Portal" and header != HEADER:
             pages = re.fullmatch(r"\[Pages\]\((https://[A-Za-z0-9-]+\.github\.io/[\w.-]+/)\)", portal)
             if not pages:
                 raise ValueError("Expected a GitHub Pages URL")

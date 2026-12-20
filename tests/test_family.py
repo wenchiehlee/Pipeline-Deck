@@ -63,3 +63,17 @@ class Family(unittest.TestCase):
         self.assertEqual(entries['a/private'][4], 'https://nas.example.ts.net/test-deck/')
         with self.assertRaises(ValueError):
             registry(table.replace('test-deck/)', 'test-deck/#repo=b/other)'))
+
+    def test_single_portal_column(self):
+        from scripts.deck_family import COMPACT_HEADER
+        text = TABLE.replace(HEADER, COMPACT_HEADER).replace(
+            'Hub | Portal', 'Hub | [Pages](https://a.github.io/custom/)'
+        ).replace('[授權]', '[NAS · 授權]').replace(
+            '股票分析 | —', '股票分析 | [NAS](https://hidden.example.ts.net/internal/)')
+        entries = registry(text)
+        repos = {k: ("org", dict(full_name=k, private=k != 'a/alias')) for k in entries}
+        cards = public_cards(entries, repos)
+        self.assertEqual([c['name'] for c in cards], ['Example-Deck', 'Test-Deck'])
+        self.assertEqual(cards[0]['portal'], 'https://a.github.io/custom/')
+        self.assertNotIn('ts.net', json.dumps(cards))
+        self.assertEqual(entries['a/private'][4], 'https://nas.example.ts.net/test-deck/')
