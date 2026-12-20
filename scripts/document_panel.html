@@ -26,6 +26,7 @@
 <details><summary>檢查規則與近 30 次每日紀錄</summary>
 <p class="docnote">D01 README、D02 第一節為「入口」、D03 入口連結、D04 MASTER_INDEX、D05 首個連結指向 MASTER_INDEX、D06 中央對照、D07 GitHub 跨庫連結、D08 文件時效。較舊文件落後最新提交超過 90 天時提醒複查。封存庫不列入清冊或歷史統計。Exempt 僅限核准豁免。未封存不等於已核准使用。未驗證的連結標為未知。</p>
 <div id="doc-trend" class="docnote"></div></details>
+<div id="doc-gates" class="docline"></div>
 <form class="docline" id="doc-access">
 <input aria-label="私庫報表密碼" type="password" autocomplete="off" placeholder="Private report token">
 <button>解鎖私庫明細</button><button type="button" id="doc-lock">鎖定</button>
@@ -178,7 +179,23 @@ async function decryptEnvelope(envelope, token) {
         );
         return new TextDecoder("utf-8").decode(plainBuf);
       }
+function gates(rows){
+  el('gates').replaceChildren();
+  for(const card of (data.cards||[]).filter(c=>c.restricted)){
+    const box=add(el('gates'),'div','','docnote');
+    box.id=card.name.toLowerCase();
+    box.style.scrollMarginTop='90px';
+    const row=rows.find(r=>r.deck===card.name);
+    if(row && row.deck_url){
+      const link=add(box,'a','開啟 '+card.name+' NAS Portal（報表需 GitHub 授權）');
+      link.href=row.deck_url; link.rel='noreferrer noopener';
+    }else{
+      box.textContent=card.name+(data.encrypted?' · 請在下方解鎖私庫明細以開啟研究首頁。':' · 本次未提供授權入口。');
+    }
+  }
+}
 function lock(){
+  gates([]);
   available=data.rows; refresh(); field.value='';
   message.textContent=data.encrypted?'統計包含私庫，搜尋與篩選目前僅限公開庫。':(data.private_count?'本次未提供私庫明細':'');
   field.hidden=form.querySelector('button').hidden=!data.encrypted;
@@ -191,7 +208,7 @@ form.onsubmit=async e=>{
     const privateRows=JSON.parse(await decryptEnvelope(data.encrypted,field.value));
     const query=search.value;
     const filters=[org,domain,life,statusFilter].map(node=>node.value);
-    available=data.rows.concat(privateRows); refresh();
+    available=data.rows.concat(privateRows); refresh(); gates(privateRows);
     search.value=query;
     [org,domain,life,statusFilter].forEach((node,i)=>{node.value=filters[i]});
     render();

@@ -9,6 +9,11 @@ import posixpath
 import re
 from urllib.parse import unquote, urlsplit, quote
 
+if __package__:
+    from .deck_family import registry, public_cards
+else:
+    from deck_family import registry, public_cards
+
 CENTRAL = "zhongzheng782/repo-map"
 FILES = ("README.md", "MASTER_INDEX.md")
 STATES = ("Ready", "Partial", "Missing", "Unknown", "Exempt")
@@ -30,7 +35,7 @@ def visible(text):
             yield line
 
 
-def mapping(text):
+def mapping(text, decks=None):
     if not text:
         return None
     result = {}
@@ -42,6 +47,10 @@ def mapping(text):
         if domain:
             for slug in GITHUB.findall(line):
                 result.setdefault(slug.lower().removesuffix(".git"), set()).add(domain)
+    for slug, (_, _, domain, _) in (registry(text) if decks is None else decks).items():
+        if domain not in DOMAINS:
+            raise ValueError("Unknown Deck domain")
+        result.setdefault(slug, set()).add(domain)
     return result if CENTRAL in result else None
 
 
@@ -193,8 +202,13 @@ class Inventory:
 
     def scan(self, exempt=()):
         self.exempt = {s.lower() for s in exempt}
+        self.decks = {}
         try:
-            self.domains = mapping(self.document(CENTRAL, FILES[1]))
+            text = self.document(CENTRAL, FILES[1]) or ""
+            decks = registry(text)
+            self.domains = mapping(text, decks)
+            if self.domains:
+                self.decks = decks
         except Exception:
             self.domains = None
         with ThreadPoolExecutor(max_workers=4) as pool:
@@ -225,6 +239,13 @@ def report(inventory, previous, token, exempt=()):
         history[-1]["mapped"] = dict(total=len(mapped), **states)
         # Expose only the count. The central index can reference private projects.
         result["outside_inventory"] = len(inventory.domains.keys() - inventory.repos.keys())
+    if inventory.decks:
+        result["cards"] = public_cards(inventory.decks, inventory.repos)
+        for row in private:
+            deck = inventory.decks.get(row["repo"].lower())
+            if deck and deck[3].startswith("https://"):
+                row["deck"] = deck[0]
+                row["deck_url"] = deck[3] + "#repo=" + quote(row["repo"], safe="/")
     if private and token:
         if __package__:
             from .encrypt_private_report import encrypt_markdown

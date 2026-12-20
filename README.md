@@ -14,13 +14,21 @@
 
 ## Deck Family
 
-- 🦌 **UX-Deck** ([Portal](https://wenchiehlee-ux.github.io/UX-Deck/) · [Repo](https://github.com/wenchiehlee-ux/UX-Deck)) — UX resources and presentation.
-- 🐇 **Skill-Deck** ([Portal](https://wenchiehlee.github.io/skills/) · [Repo](https://github.com/wenchiehlee/skills)) — skills and related resources.
-- 📊 **Analytics-Deck** ([Portal](https://wenchiehlee.github.io/Analytics-Deck/) · [Repo](https://github.com/wenchiehlee/Analytics-Deck)) — telemetry and analytics observability hub across ecosystem endpoints.
-- ⚙️ **Pipeline-Deck** ([Portal](https://wenchiehlee.github.io/Pipeline-Deck/) · [Repo](https://github.com/wenchiehlee/Pipeline-Deck)) — pipeline workflows and automation resources.
-- 📈 **Data-Deck** ([Portal](https://wenchiehlee-money.github.io/biztrends.TW/) · [Repo](https://github.com/wenchiehlee-money/biztrends.TW)) — Taiwan industry cycles, market trends, and data resources.
-- 🧠 **Llm-Deck** ([Portal](https://wenchiehlee.github.io/llm/) · [Repo](https://github.com/wenchiehlee/llm)) — unified LLM client library, multi-provider fallback & smart routing.
-- 🐳 **Docker-Deck** ([Portal](https://wenchiehlee.github.io/dockers/) · [Repo](https://github.com/wenchiehlee/dockers)) — Docker image discovery and usage.
+公開導覽由每日清冊產生。授權入口需先解鎖，再依 GitHub 權限開啟。
+
+<!-- DECK_START -->
+
+| Deck | Family | Links |
+| --- | --- | --- |
+| UX-Deck | DevOps | [Portal](https://wenchiehlee-ux.github.io/UX-Deck/) · [Repo](https://github.com/wenchiehlee-ux/UX-Deck) |
+| Skill-Deck | DevOps | [Portal](https://wenchiehlee.github.io/skills/) · [Repo](https://github.com/wenchiehlee/skills) |
+| Analytics-Deck | DevOps | [Portal](https://wenchiehlee.github.io/Analytics-Deck/) · [Repo](https://github.com/wenchiehlee/Analytics-Deck) |
+| Pipeline-Deck | DevOps | [Portal](https://wenchiehlee.github.io/Pipeline-Deck/) · [Repo](https://github.com/wenchiehlee/Pipeline-Deck) |
+| Llm-Deck | DevOps | [Portal](https://wenchiehlee.github.io/llm/) · [Repo](https://github.com/wenchiehlee/llm) |
+| Docker-Deck | DevOps | [Portal](https://wenchiehlee.github.io/dockers/) · [Repo](https://github.com/wenchiehlee/dockers) |
+| Data-Deck | Investment | [授權入口](https://wenchiehlee.github.io/Pipeline-Deck/#data-deck) |
+
+<!-- DECK_END -->
 
 ---
 

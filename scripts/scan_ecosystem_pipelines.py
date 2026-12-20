@@ -1331,6 +1331,15 @@ def main():
     # 3. Update README.md
     readme_path = base_dir / "README.md"
     update_readme(md_content, readme_path)
+    if __package__:
+        from .deck_family import update_family
+    else:
+        from deck_family import update_family
+    cards = summary_data["documents"].get("cards")
+    if cards is not None:
+        update_family(readme_path, cards)
+    else:
+        print("::warning::Deck registry unavailable. Keeping previous README links.")
 
     # 4. GitHub Actions Step Summary
     update_github_step_summary(md_content)

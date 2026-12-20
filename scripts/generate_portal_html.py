@@ -807,6 +807,48 @@ def generate_portal_html(data: dict, index_html_path: Path):
         </div>
 """
 
+    # Presentation overrides only. Membership and destinations come from the scan.
+    styles = {
+        "UX-Deck": ('ux', '🦌', 'Design', '吉祥物庫', '13 Mascots', '中心端點', '9+ Hubs · AA'),
+        "Skill-Deck": ('skill', '🐇', 'Registry', '技能模組', '60+ Skills', '即時索引', 'Auto-Sync'),
+        "Analytics-Deck": ('analytics', '📊', 'Telemetry', '總瀏覽量', '20.5k Views', '觀測艙位', '13 Pods · 4x/D'),
+        "Pipeline-Deck": ('pipeline', '⚙️', 'CI/CD & Sec', '工作流程', f"{data['total_workflows']} WFs · {total_portals} 門戶", '資安防護', f"{sec_repos} 庫 · {total_alerts} 警報"),
+        "Data-Deck": ('data', '📈', 'Finance', '市場產業', '34+ Sectors', '數據管道', 'FinMind & GoodInfo'),
+        "Llm-Deck": ('llm', '🧠', 'Models', '路由客戶端', 'Multi-Provider', '容錯機制', 'Smart Fallback'),
+        "Docker-Deck": ('docker', '🐳', 'Images', '容器鏡像', 'Discovery Hub', '部署引擎', 'GHCR & Compose'),
+    }
+    cards = (documents or {}).get("cards", [])
+    rendered = []
+    family_icons = ""
+    for card in cards:
+        name = html.escape(card["name"])
+        family = html.escape(card["family"])
+        theme, icon, tag, l1, v1, l2, v2 = styles.get(
+            name, ("ux", "🔗", family, "Family", family, "Deck", name))
+        family_icons += icon
+        actions = []
+        for key, label in (("portal", "授權入口" if card.get("restricted") else "Portal"),
+                           ("repo", "Repo")):
+            if key in card:
+                url = html.escape(card[key], quote=True)
+                actions.append(f'<a class="deck-btn deck-btn-{key}" href="{url}" '
+                               f'target="_blank" rel="noopener noreferrer">{label}</a>')
+        rendered.append(f"""
+        <article class="deck-card theme-{theme}">
+          <div class="deck-card-head">
+            <span class="deck-avatar">{icon}</span>
+            <span class="deck-card-title">{name}</span>
+            <span class="deck-tag">{tag}</span>
+          </div>
+          <div class="deck-numbers-compact">
+            <div class="stat-line"><span class="stat-lbl">{l1}</span><span class="stat-val">{v1}</span></div>
+            <div class="stat-line"><span class="stat-lbl">{l2}</span><span class="stat-val">{v2}</span></div>
+          </div>
+          <div class="deck-actions-compact">{''.join(actions)}</div>
+          <div class="deck-card-bottom-line"><span>⚡ CI/CD:</span> <strong>{ns_quartet}</strong></div>
+        </article>""")
+    family_cards = "".join(rendered) or '<p>本次無可用的公開清單。</p>'
+
     html_content = f"""<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
@@ -1864,7 +1906,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
 
     .deck-cards-row {{
       display: grid;
-      grid-template-columns: repeat(7, minmax(0, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
       gap: 6px;
       margin-bottom: 1.5rem;
     }}
@@ -2086,7 +2128,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
           📁 組織探索 ⬇
         </a>
         <a href="#deck-family" class="live-url-pill" style="border-color: #c4b5fd; background: #faf5ff; color: #6d28d9;" title="前往底部 7 大 Deck 家族導航卡片 ⬇">
-          🦌🐇📊⚙️📈🧠🐳 7 大 Deck ⬇
+          {family_icons} 7 大 Deck ⬇
         </a>
       </div>
     </header>
@@ -2441,8 +2483,8 @@ def generate_portal_html(data: dict, index_html_path: Path):
     <footer id="deck-family" class="deck-family-footer">
       <div class="deck-family-header-strip">
         <div class="deck-family-title-wrap">
-          <span>🦌🐇📊⚙️📈🧠🐳</span>
-          <span>7 大 Deck 家族導航門戶</span>
+          <span>{family_icons}</span>
+          <span>Deck Family · {len(cards)} 個公開導覽入口</span>
         </div>
         <div class="deck-family-header-pill">
           <span>🌐</span>
@@ -2451,229 +2493,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
       </div>
 
       <div class="deck-cards-row">
-        <!-- 1. UX-Deck -->
-        <article class="deck-card theme-ux">
-          <div class="deck-card-head">
-            <span class="deck-avatar">🦌</span>
-            <span class="deck-card-title">UX-Deck</span>
-            <span class="deck-tag">Design</span>
-          </div>
-          <div class="deck-numbers-compact">
-            <div class="stat-line">
-              <span class="stat-lbl">吉祥物庫</span>
-              <span class="stat-val">13 Mascots</span>
-            </div>
-            <div class="stat-line">
-              <span class="stat-lbl">中心端點</span>
-              <span class="stat-val">9+ Hubs · AA</span>
-            </div>
-          </div>
-          <div class="deck-actions-compact">
-            <a href="https://wenchiehlee-ux.github.io/UX-Deck/" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-portal">
-              <span>Portal</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-            </a>
-            <a href="https://github.com/wenchiehlee-ux/UX-Deck" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-repo">
-              <span>Repo</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-          <div class="deck-card-bottom-line">
-            <span>⚡ CI/CD:</span> <strong>{ns_quartet}</strong>
-          </div>
-        </article>
-
-        <!-- 2. Skill-Deck -->
-        <article class="deck-card theme-skill">
-          <div class="deck-card-head">
-            <span class="deck-avatar">🐇</span>
-            <span class="deck-card-title">Skill-Deck</span>
-            <span class="deck-tag">Registry</span>
-          </div>
-          <div class="deck-numbers-compact">
-            <div class="stat-line">
-              <span class="stat-lbl">技能模組</span>
-              <span class="stat-val">60+ Skills</span>
-            </div>
-            <div class="stat-line">
-              <span class="stat-lbl">即時索引</span>
-              <span class="stat-val">Auto-Sync</span>
-            </div>
-          </div>
-          <div class="deck-actions-compact">
-            <a href="https://wenchiehlee.github.io/skills/" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-portal">
-              <span>Portal</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-            </a>
-            <a href="https://github.com/wenchiehlee/skills" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-repo">
-              <span>Repo</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-          <div class="deck-card-bottom-line">
-            <span>⚡ CI/CD:</span> <strong>{ns_quartet}</strong>
-          </div>
-        </article>
-
-        <!-- 3. Analytics-Deck -->
-        <article class="deck-card theme-analytics">
-          <div class="deck-card-head">
-            <span class="deck-avatar">📊</span>
-            <span class="deck-card-title">Analytics-Deck</span>
-            <span class="deck-tag">Telemetry</span>
-          </div>
-          <div class="deck-numbers-compact">
-            <div class="stat-line">
-              <span class="stat-lbl">總瀏覽量</span>
-              <span class="stat-val">20.5k Views</span>
-            </div>
-            <div class="stat-line">
-              <span class="stat-lbl">觀測艙位</span>
-              <span class="stat-val">13 Pods · 4x/D</span>
-            </div>
-          </div>
-          <div class="deck-actions-compact">
-            <a href="https://wenchiehlee.github.io/Analytics-Deck/" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-portal">
-              <span>Portal</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-            </a>
-            <a href="https://github.com/wenchiehlee/Analytics-Deck" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-repo">
-              <span>Repo</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-          <div class="deck-card-bottom-line">
-            <span>⚡ CI/CD:</span> <strong>{ns_quartet}</strong>
-          </div>
-        </article>
-
-        <!-- 4. Pipeline-Deck -->
-        <article class="deck-card theme-pipeline" style="border-color: #c4b5fd; box-shadow: 0 0 0 1px #c4b5fd;">
-          <div class="deck-card-head">
-            <span class="deck-avatar">⚙️</span>
-            <span class="deck-card-title">Pipeline-Deck</span>
-            <span class="deck-tag">CI/CD & Sec</span>
-          </div>
-          <div class="deck-numbers-compact">
-            <div class="stat-line">
-              <span class="stat-lbl">工作流程</span>
-              <span class="stat-val">{data['total_workflows']} WFs · {total_portals} 門戶</span>
-            </div>
-            <div class="stat-line">
-              <span class="stat-lbl">資安防護</span>
-              <span class="stat-val">{sec_repos} 庫 · {total_alerts} 警報</span>
-            </div>
-          </div>
-          <div class="deck-actions-compact">
-            <a href="https://wenchiehlee.github.io/Pipeline-Deck/" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-portal" style="background:#7c3aed; border-color:#7c3aed;">
-              <span>Current</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="4"/></svg>
-            </a>
-            <a href="https://github.com/wenchiehlee/Pipeline-Deck" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-repo">
-              <span>Repo</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-          <div class="deck-card-bottom-line">
-            <span>⚡ CI/CD:</span> <strong>{ns_quartet}</strong>
-          </div>
-        </article>
-
-        <!-- 5. Data-Deck -->
-        <article class="deck-card theme-data">
-          <div class="deck-card-head">
-            <span class="deck-avatar">📈</span>
-            <span class="deck-card-title">Data-Deck</span>
-            <span class="deck-tag">Finance</span>
-          </div>
-          <div class="deck-numbers-compact">
-            <div class="stat-line">
-              <span class="stat-lbl">市場產業</span>
-              <span class="stat-val">34+ Sectors</span>
-            </div>
-            <div class="stat-line">
-              <span class="stat-lbl">數據管道</span>
-              <span class="stat-val">FinMind & GoodInfo</span>
-            </div>
-          </div>
-          <div class="deck-actions-compact">
-            <a href="https://wenchiehlee-money.github.io/biztrends.TW/" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-portal">
-              <span>Portal</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-            </a>
-            <a href="https://github.com/wenchiehlee-money/biztrends.TW" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-repo">
-              <span>Repo</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-          <div class="deck-card-bottom-line">
-            <span>⚡ CI/CD:</span> <strong>{ns_quartet}</strong>
-          </div>
-        </article>
-
-        <!-- 6. Llm-Deck -->
-        <article class="deck-card theme-llm">
-          <div class="deck-card-head">
-            <span class="deck-avatar">🧠</span>
-            <span class="deck-card-title">Llm-Deck</span>
-            <span class="deck-tag">Models</span>
-          </div>
-          <div class="deck-numbers-compact">
-            <div class="stat-line">
-              <span class="stat-lbl">路由客戶端</span>
-              <span class="stat-val">Multi-Provider</span>
-            </div>
-            <div class="stat-line">
-              <span class="stat-lbl">容錯機制</span>
-              <span class="stat-val">Smart Fallback</span>
-            </div>
-          </div>
-          <div class="deck-actions-compact">
-            <a href="https://wenchiehlee.github.io/llm/" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-portal">
-              <span>Portal</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-            </a>
-            <a href="https://github.com/wenchiehlee/llm" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-repo">
-              <span>Repo</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-          <div class="deck-card-bottom-line">
-            <span>⚡ CI/CD:</span> <strong>{ns_quartet}</strong>
-          </div>
-        </article>
-
-        <!-- 7. Docker-Deck -->
-        <article class="deck-card theme-docker">
-          <div class="deck-card-head">
-            <span class="deck-avatar">🐳</span>
-            <span class="deck-card-title">Docker-Deck</span>
-            <span class="deck-tag">Images</span>
-          </div>
-          <div class="deck-numbers-compact">
-            <div class="stat-line">
-              <span class="stat-lbl">容器鏡像</span>
-              <span class="stat-val">Discovery Hub</span>
-            </div>
-            <div class="stat-line">
-              <span class="stat-lbl">部署引擎</span>
-              <span class="stat-val">GHCR & Compose</span>
-            </div>
-          </div>
-          <div class="deck-actions-compact">
-            <a href="https://wenchiehlee.github.io/dockers/" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-portal">
-              <span>Portal</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-            </a>
-            <a href="https://github.com/wenchiehlee/dockers" target="_blank" rel="noopener noreferrer" class="deck-btn deck-btn-repo">
-              <span>Repo</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </a>
-          </div>
-          <div class="deck-card-bottom-line">
-            <span>⚡ CI/CD:</span> <strong>{ns_quartet}</strong>
-          </div>
-        </article>
+        {family_cards}
       </div>
 
       <div class="deck-family-bottom-bar">
