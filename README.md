@@ -8,8 +8,6 @@
 
 跨生態系 GitHub Actions 排程、數據萃取管道、GitOps 同步任務與雲端自動化引擎觀測中樞。
 
-- 🌐 **線上門戶 (Live Portal)**: [https://wenchiehlee.github.io/Pipeline-Deck/](https://wenchiehlee.github.io/Pipeline-Deck/)
-
 ---
 
 ## Deck Family
