@@ -1,15 +1,15 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **120 個活躍儲存庫**（排除已封存庫），其中 **81 個儲存庫** 具備自動化工作流，累計運行 **250 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-20 02:51:24 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **120 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **251 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-20 06:05:44 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`250 / 81 / 0 / 2`**（**250** 個工作流程 YAML · **81** 個活躍 Actions 庫 · **0** 個嚴重警報 · **2** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`251 / 82 / 0 / 2`**（**251** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **0** 個嚴重警報 · **2** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 34 | 22 | **100** | 2 | 5 | **11** |
+| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 34 | 23 | **101** | 2 | 5 | **11** |
 | [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **68** | 9 | 29 | 0 |
 | [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 32 | 15 | **46** | 4 | 23 | 0 |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 |
@@ -17,7 +17,7 @@
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 1 | 0 | **0** | 1 | 1 | 0 |
 | [`WJLEE1020`](https://github.com/WJLEE1020) | 3 | 1 | **5** | 0 | 0 | 0 |
-| **全域總計** | **120** | **81** | **250 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **11 處** |
+| **全域總計** | **120** | **82** | **251 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **11 處** |
 
 ---
 
@@ -135,7 +135,7 @@
 
 ---
 
-### 📁 `ZhongZheng782` (22 個 Repo · 共 100 個 YAML)
+### 📁 `ZhongZheng782` (23 個 Repo · 共 101 個 YAML)
 
 | # | 儲存庫名稱 | YAML 數 | Pages 狀態 | 資安防護 | 待處置警報 | 工作流程 YAML 清單 |
 |---|---|:---:|:---:|:---:|:---:|---|
@@ -159,9 +159,10 @@
 | 18 | [invoices](https://github.com/ZhongZheng782/invoices) | **1** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml` |
 | 19 | [Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | **1** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml` |
 | 20 | [Photo-Deck](https://github.com/ZhongZheng782/Photo-Deck) | **1** | - | ⚪ 預設 | 0 | `portal-pages-deploy.yml` |
-| 21 | [Secret-Deck](https://github.com/ZhongZheng782/Secret-Deck) | **1** | - | ⚪ 預設 | 0 | `secret-deck-portal-deploy.yml` |
-| 22 | [TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **1** | - | ⚪ 預設 | ⚠️ **6** | `deploy-synology-nas.yml` |
-| - | *其餘 12 個 Repo* | 0 | - | - | - | *(無 Actions)* |
+| 21 | [repo-map](https://github.com/ZhongZheng782/repo-map) | **1** | - | ⚪ 預設 | 0 | `data-deck-nas.yml` |
+| 22 | [Secret-Deck](https://github.com/ZhongZheng782/Secret-Deck) | **1** | - | ⚪ 預設 | 0 | `secret-deck-portal-deploy.yml` |
+| 23 | [TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **1** | - | ⚪ 預設 | ⚠️ **6** | `deploy-synology-nas.yml` |
+| - | *其餘 11 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
 ### 📁 `wenchiehlee` (29 個 Repo · 共 68 個 YAML)
 
