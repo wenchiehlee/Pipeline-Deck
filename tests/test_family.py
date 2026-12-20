@@ -47,3 +47,19 @@ class Family(unittest.TestCase):
         private = json.loads(decrypt_payload(result["encrypted"], "test-only"))
         self.assertIn("https://nas.example.ts.net/test-deck/#repo=a/private", json.dumps(private))
         self.assertEqual([r["repo"] for r in private if r.get("deck")], ["a/private"])
+
+    def test_explicit_portals_do_not_grant_publication(self):
+        from scripts.deck_family import PORTAL_HEADER
+        table = TABLE.replace(HEADER, PORTAL_HEADER).replace(
+            'Hub | Portal', 'Hub | [Pages](https://a.github.io/custom/) | Portal'
+        ).replace('[授權]', '[NAS]').replace('test-deck/) |', 'test-deck/) | 授權 |').replace(
+            '股票分析 | —', '股票分析 | [NAS](https://hidden.example.ts.net/internal/) | —')
+        entries = registry(table)
+        repos = {k: ("org", dict(full_name=k, private=k != 'a/alias')) for k in entries}
+        cards = public_cards(entries, repos)
+        self.assertEqual(cards[0]['portal'], 'https://a.github.io/custom/')
+        self.assertEqual(len(cards), 2)
+        self.assertNotIn('ts.net', json.dumps(cards))
+        self.assertEqual(entries['a/private'][4], 'https://nas.example.ts.net/test-deck/')
+        with self.assertRaises(ValueError):
+            registry(table.replace('test-deck/)', 'test-deck/#repo=b/other)'))

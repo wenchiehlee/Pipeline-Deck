@@ -47,7 +47,7 @@ def mapping(text, decks=None):
         if domain:
             for slug in GITHUB.findall(line):
                 result.setdefault(slug.lower().removesuffix(".git"), set()).add(domain)
-    for slug, (_, _, domain, _) in (registry(text) if decks is None else decks).items():
+    for slug, (_, _, domain, _, _) in (registry(text) if decks is None else decks).items():
         if domain not in DOMAINS:
             raise ValueError("Unknown Deck domain")
         result.setdefault(slug, set()).add(domain)
@@ -243,9 +243,9 @@ def report(inventory, previous, token, exempt=()):
         result["cards"] = public_cards(inventory.decks, inventory.repos)
         for row in private:
             deck = inventory.decks.get(row["repo"].lower())
-            if deck and deck[3].startswith("https://"):
+            if deck and deck[3] == "授權":
                 row["deck"] = deck[0]
-                row["deck_url"] = deck[3] + "#repo=" + quote(row["repo"], safe="/")
+                row["deck_url"] = deck[4]
     if private and token:
         if __package__:
             from .encrypt_private_report import encrypt_markdown
