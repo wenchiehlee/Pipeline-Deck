@@ -33,9 +33,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **264 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-26 03:50:43 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **264 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-27 03:25:39 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`264 / 82 / 2 / 8`**（**264** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **2** 個嚴重警報 · **8** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`264 / 82 / 2 / 9`**（**264** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **2** 個嚴重警報 · **9** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -57,29 +57,30 @@
 
 - **常態排程監測總數**：`78` 個工作流程
 - **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`2` 個
-- **⚠️ 異常警告（連續失敗 1~3 次）**：`8` 個
-- **🟢 正常運行（最新一次執行成功）**：`68` 個
+- **⚠️ 異常警告（連續失敗 1~3 次）**：`9` 個
+- **🟢 正常運行（最新一次執行成功）**：`67` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
 #### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | Daily Update Financials & Valuation | `daily_update.yml` | **22 次** | `❌❌❌❌` | `2026-12-25T23:45:56` | [Run ↗](https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/51866232643) |
-| 2 | [wenchiehlee-money/ChatGPT](https://github.com/wenchiehlee-money/ChatGPT) | Update ChatGPT content manifest | `update-content-manifest.yml` | **4 次** | `❌❌❌❌` | `2026-12-26T00:20:35` | [Run ↗](https://github.com/wenchiehlee-money/ChatGPT/actions/runs/51870035741) |
+| 1 | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | Daily Update Financials & Valuation | `daily_update.yml` | **27 次** | `❌❌❌❌` | `2026-12-27T02:09:40` | [Run ↗](https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/52042453274) |
+| 2 | [wenchiehlee-money/ChatGPT](https://github.com/wenchiehlee-money/ChatGPT) | Update ChatGPT content manifest | `update-content-manifest.yml` | **6 次** | `❌❌❌❌` | `2026-12-27T00:50:15` | [Run ↗](https://github.com/wenchiehlee-money/ChatGPT/actions/runs/52033972352) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [wenchiehlee-money/TW-Margin-Monitor](https://github.com/wenchiehlee-money/TW-Margin-Monitor) | Daily margin monitoring | `daily.yml` | **2 次** | `❌❌✅✅` | `2026-12-26T03:12:57` | [Run ↗](https://github.com/wenchiehlee-money/TW-Margin-Monitor/actions/runs/51888785144) |
-| 2 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **2 次** | `❌❌✅✅` | `2026-12-26T01:26:38` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/51877394146) |
-| 3 | [ZhongZheng782/Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | Daily Gmail credit-card statement archive | `gmail-creditcard-label-sync.yml` | **1 次** | `❌✅✅❌` | `2026-12-25T15:37:26` | [Run ↗](https://github.com/ZhongZheng782/Mail-Deck/actions/runs/51808290598) |
-| 4 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Daily Data Gap Scan | `daily-gap-scan.yml` | **1 次** | `❌✅✅✅` | `2026-12-25T08:45:07` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/51757484428) |
-| 5 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Update README Status | `update-readme.yml` | **1 次** | `❌✅✅✅` | `2026-12-25T07:49:31` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/51750267777) |
-| 6 | [wenchiehlee-money/TW-institutional-investment-theses](https://github.com/wenchiehlee-money/TW-institutional-investment-theses) | Daily LLM Triage | `daily-llm-triage.yml` | **1 次** | `❌✅✅✅` | `2026-12-25T09:19:40` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-investment-theses/actions/runs/51761914732) |
-| 7 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily LLM Triage | `daily-llm-triage.yml` | **1 次** | `❌✅✅✅` | `2026-12-25T08:48:39` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/51757936215) |
-| 8 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **1 次** | `❌✅✅❌` | `2026-12-25T10:55:48` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/51773864823) |
+| 1 | [wenchiehlee-money/TW-Margin-Monitor](https://github.com/wenchiehlee-money/TW-Margin-Monitor) | Daily margin monitoring | `daily.yml` | **3 次** | `❌❌❌✅` | `2026-12-27T02:41:52` | [Run ↗](https://github.com/wenchiehlee-money/TW-Margin-Monitor/actions/runs/52045887385) |
+| 2 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **3 次** | `❌❌❌✅` | `2026-12-27T00:57:47` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/52034798540) |
+| 3 | [ZhongZheng782/Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | Daily Gmail credit-card statement archive | `gmail-creditcard-label-sync.yml` | **2 次** | `❌❌✅✅` | `2026-12-26T14:49:45` | [Run ↗](https://github.com/ZhongZheng782/Mail-Deck/actions/runs/51963674793) |
+| 4 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Daily Data Gap Scan | `daily-gap-scan.yml` | **2 次** | `❌❌✅✅` | `2026-12-26T08:22:15` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/51921197838) |
+| 5 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Update README Status | `update-readme.yml` | **2 次** | `❌❌✅✅` | `2026-12-26T07:29:58` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/51915722445) |
+| 6 | [wenchiehlee-money/TW-institutional-investment-theses](https://github.com/wenchiehlee-money/TW-institutional-investment-theses) | Daily LLM Triage | `daily-llm-triage.yml` | **2 次** | `❌❌✅✅` | `2026-12-26T08:54:07` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-investment-theses/actions/runs/51924561038) |
+| 7 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily LLM Triage | `daily-llm-triage.yml` | **2 次** | `❌❌✅✅` | `2026-12-26T08:26:32` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/51921651620) |
+| 8 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **2 次** | `❌❌✅✅` | `2026-12-26T10:27:44` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/51934656569) |
+| 9 | [wenchiehlee-money/GoogleAlertManager](https://github.com/wenchiehlee-money/GoogleAlertManager) | Analyze Alerts | `analyze.yml` | **1 次** | `❌✅✅✅` | `2026-12-27T03:16:13` | [Run ↗](https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/52049427296) |
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
@@ -89,18 +90,17 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`20` 筆，影響 `10` 個儲存庫 / `12` 個排程工作流程
+- **腳本執行告警／失敗**：`20` 筆，影響 `10` 個儲存庫 / `13` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
 | 1 | 🔴 failure | The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings | 8 | 6 |
-| 2 | 🔴 failure | Process completed with exit code 1. | 6 | 3 |
-| 3 | ⚠️ warning | fetch failed for smartmonthly-bw (exit 1) | 1 | 1 |
-| 4 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
-| 5 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run | 1 | 1 |
-| 6 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run | 1 | 1 |
-| 7 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
-| 8 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
+| 2 | 🔴 failure | Process completed with exit code 1. | 7 | 3 |
+| 3 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
+| 4 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run | 1 | 1 |
+| 5 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run | 1 | 1 |
+| 6 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
+| 7 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
 
 ---
 
@@ -147,7 +147,7 @@
 - **秘密掃描防護 (Secret Scanning)**：`75 / 75` Public 庫啟用（總計 `75` 庫；另 `46` 個 Private 庫需 GHAS 付費授權）
 - **阻擋推送防護 (Push Protection)**：`75` 個儲存庫啟用
 - **Dependabot 自動安全修正**：`112` 個儲存庫啟用（Public `74 / 75` · Private `38 / 46`）
-- **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`42 / 43` Private 庫已覆蓋（秘密外洩 `1` 處 · Trivy 高/危漏洞 `3` Crit / `4` High · 設定風險 `18` 處）
+- **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`43 / 43` Private 庫已覆蓋（秘密外洩 `1` 處 · Trivy 高/危漏洞 `3` Crit / `4` High · 設定風險 `18` 處）
 - **Dependabot 待修復警報**：`20` 處（🔴 0 嚴重 · 🟠 8 高度 · 🟡 10 中度 · 🔵 2 低度）
 - **CodeQL 代碼品質與安全漏洞**：`0` 處（🔴 0 嚴重 · 🟠 0 高度 · 🟡 0 中度 · 🔵 0 低度）
 - **惡意代碼與外洩警報 (Malware / Leaks)**：`0` 處
@@ -165,7 +165,7 @@
 | 7 | [ZhongZheng782/Mac-mini](https://github.com/ZhongZheng782/Mac-mini) | **1** | 0 | 0 | `🔴 0 · 🟠 1 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/Mac-mini/security) |
 | 8 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security) |
 
-#### 🔒 Private 庫資安審查（SecureRepoGuard · Gitleaks + Trivy · 42/43 庫已掃描）
+#### 🔒 Private 庫資安審查（SecureRepoGuard · Gitleaks + Trivy · 43/43 庫已掃描）
 
 | # | Private 儲存庫 | Gitleaks / 秘密 | Trivy 漏洞 (C/H/M/L) | Trivy 設定 (C/H) | 詳細報告 |
 |---|---|:---:|:---:|:---:|:---:|
