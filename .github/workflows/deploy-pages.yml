@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "index.html"
+      - "deck-bar.js"
       - "private-report.html"
       - "data/**"
       - "docs/**"
@@ -62,6 +63,15 @@ jobs:
           PRIVATE_REPORT_TOKEN: ${{ secrets.PRIVATE_REPORT_TOKEN }}
         run: |
           python scripts/scan_ecosystem_pipelines.py
+
+      - name: Refresh the Deck Bar list
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.ECOSYSTEM_PAT || secrets.GITHUB_TOKEN }}
+          PAT_WENCHIEHLEE_MONEY: ${{ secrets.PAT_WENCHIEHLEE_MONEY }}
+          PAT_WENCHIEHLEE_UX: ${{ secrets.PAT_WENCHIEHLEE_UX }}
+          PAT_WENCHIEHLEE_LIFE: ${{ secrets.PAT_WENCHIEHLEE_LIFE }}
+        run: python scripts/deck_list.py
 
       - name: Commit and push updated telemetry data
         run: |
