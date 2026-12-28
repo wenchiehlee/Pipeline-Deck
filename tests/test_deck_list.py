@@ -133,13 +133,29 @@ class DeckBarInBrowser(unittest.TestCase):
         self.assertIn('aria-expanded="false"', out)
         self.assertLess(out.index("Open-Deck"), out.index("Investment Family"))
 
-    def test_family_button_expands_without_life_members(self):
-        click = 'r.querySelectorAll("button").forEach(function(b){b.click()})'
-        out = self.dom("Open-Deck", public_list(NEW, "v1", FLAGS), click)
-        self.assertIn('aria-expanded="true"', out)
-        self.assertNotIn('aria-expanded="false"', out)
+    @staticmethod
+    def press(label):
+        return ('[].find.call(r.querySelectorAll("button"),function(b){'
+                f'return b.textContent.indexOf("{label}")===0}}).click()')
+
+    def test_opening_a_family_closes_the_current_one(self):
+        out = self.dom("Open-Deck", public_list(NEW, "v1", FLAGS), self.press("Investment"))
+        self.assertIn("Data-Deck", out)
+        self.assertNotIn("Open-Deck", out)
+        self.assertIn(">DevOps Family</button>", out)
+        self.assertNotIn(">Investment Family</button>", out)
+
+    def test_current_family_can_be_reopened(self):
+        presses = self.press("Investment") + ";" + self.press("DevOps")
+        out = self.dom("Open-Deck", public_list(NEW, "v1", FLAGS), presses)
+        self.assertIn('aria-current="page"', out)
+        self.assertNotIn("Data-Deck", out)
+
+    def test_life_shows_no_members(self):
+        out = self.dom("Open-Deck", public_list(NEW, "v1", FLAGS), self.press("Life"))
         self.assertIn("私人家族，不公開成員", out)
         self.assertNotIn("Mail-Deck", out)
+        self.assertNotIn("Open-Deck", out)
 
     def test_private_page_shows_its_family(self):
         out = self.dom("Mail-Deck", full_list(NEW, "v1"))

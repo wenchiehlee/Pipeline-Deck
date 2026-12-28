@@ -18,8 +18,7 @@
     ".name{font-weight:700}.tag{margin-left:6px;font-size:12px;color:#6d28d9}" +
     ".links{display:flex;gap:10px;margin-top:4px}a{color:#006d63}" +
     ".status,.note{color:#53667b}.family{cursor:pointer;font-weight:700}" +
-    "a:focus-visible,button:focus-visible{outline:3px solid #6d28d9;outline-offset:2px}" +
-    ".members{display:contents}.members[hidden]{display:none}" +
+    "a:focus-visible,button:focus-visible,.card:focus-visible{outline:3px solid #6d28d9;outline-offset:2px}" +
     "@media(max-width:520px){nav{flex-direction:column}}";
 
   function el(tag, className, text) {
@@ -63,25 +62,33 @@
     })[0];
     var ordered = own ? [own].concat(list.families.filter(function (f) { return f !== own; }))
       : list.families;
-    ordered.forEach(function (family) {
-      if (family === own) {
-        family.decks.forEach(function (deck) { nav.appendChild(card(deck)); });
-        return;
+    // One family is open at a time: its cards come first, the others stay as entry buttons.
+    function show(open, focus) {
+      nav.textContent = "";
+      var first = null;
+      if (open && open.private) {
+        first = nav.appendChild(el("span", "card note", "私人家族，不公開成員"));
+      } else if (open) {
+        open.decks.forEach(function (deck) {
+          var node = nav.appendChild(card(deck));
+          first = first || node;
+        });
       }
-      var button = el("button", "family", family.label);
-      button.type = "button";
-      button.setAttribute("aria-expanded", "false");
-      var members = el("div", "members");
-      members.hidden = true;
-      if (family.private) members.appendChild(el("span", "card note", "私人家族，不公開成員"));
-      else family.decks.forEach(function (deck) { members.appendChild(card(deck)); });
-      button.addEventListener("click", function () {
-        members.hidden = !members.hidden;
-        button.setAttribute("aria-expanded", String(!members.hidden));
+      ordered.forEach(function (family) {
+        if (family === open) return;
+        var button = el("button", "family", family.label);
+        button.type = "button";
+        button.setAttribute("aria-expanded", "false");
+        button.addEventListener("click", function () { show(family, true); });
+        nav.appendChild(button);
       });
-      nav.appendChild(button);
-      nav.appendChild(members);
-    });
+      // The pressed button is gone; keep keyboard users at the cards it opened.
+      if (focus && first) {
+        first.setAttribute("tabindex", "-1");
+        first.focus();
+      }
+    }
+    show(own, false);
     nav.setAttribute("data-version", list.version);
   }
 
