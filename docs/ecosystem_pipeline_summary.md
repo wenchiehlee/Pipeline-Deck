@@ -1,31 +1,31 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **264 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-28 03:54:21 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **265 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-28 14:47:30 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`264 / 82 / 4 / 9`**（**264** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **4** 個嚴重警報 · **9** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`265 / 82 / 9 / 5`**（**265** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **9** 個嚴重警報 · **5** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 | [`ZhongZheng782`](https://github.com/ZhongZheng782) | 34 | 23 | **113** | 2 | 5 | **17** |
-| [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **68** | 9 | 29 | **1** |
+| [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **69** | 9 | 29 | **1** |
 | [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 32 | 15 | **46** | 4 | 23 | **3** |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 2 | 0 | **0** | 1 | 1 | 0 |
 | [`WJLEE1020`](https://github.com/WJLEE1020) | 3 | 1 | **6** | 0 | 0 | 0 |
-| **全域總計** | **121** | **82** | **264 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **21 處** |
+| **全域總計** | **121** | **82** | **265 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **21 處** |
 
 ---
 
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
-- **常態排程監測總數**：`77` 個工作流程
-- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`4` 個
-- **⚠️ 異常警告（連續失敗 1~3 次）**：`9` 個
+- **常態排程監測總數**：`78` 個工作流程
+- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`9` 個
+- **⚠️ 異常警告（連續失敗 1~3 次）**：`5` 個
 - **🟢 正常運行（最新一次執行成功）**：`64` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
@@ -33,24 +33,25 @@
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | Daily Update Financials & Valuation | `daily_update.yml` | **30 次** | `❌❌❌❌` | `2026-12-27T23:32:33` | [Run ↗](https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/52188654590) |
-| 2 | [wenchiehlee-money/ChatGPT](https://github.com/wenchiehlee-money/ChatGPT) | Update ChatGPT content manifest | `update-content-manifest.yml` | **8 次** | `❌❌❌❌` | `2026-12-28T00:50:39` | [Run ↗](https://github.com/wenchiehlee-money/ChatGPT/actions/runs/52197841660) |
-| 3 | [wenchiehlee-money/TW-Margin-Monitor](https://github.com/wenchiehlee-money/TW-Margin-Monitor) | Daily margin monitoring | `daily.yml` | **4 次** | `❌❌❌❌` | `2026-12-28T03:01:31` | [Run ↗](https://github.com/wenchiehlee-money/TW-Margin-Monitor/actions/runs/52213733440) |
-| 4 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **4 次** | `❌❌❌❌` | `2026-12-28T01:25:48` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/52202161944) |
+| 1 | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | Daily Update Financials & Valuation | `daily_update.yml` | **32 次** | `❌❌❌❌` | `2026-12-28T09:12:28` | [Run ↗](https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/52263627005) |
+| 2 | [wenchiehlee-money/ChatGPT](https://github.com/wenchiehlee-money/ChatGPT) | Update ChatGPT content manifest | `update-content-manifest.yml` | **9 次** | `❌❌❌❌` | `2026-12-28T06:44:43` | [Run ↗](https://github.com/wenchiehlee-money/ChatGPT/actions/runs/52241909447) |
+| 3 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Daily Data Gap Scan | `daily-gap-scan.yml` | **4 次** | `❌❌❌❌` | `2026-12-28T09:30:47` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/52266646669) |
+| 4 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Update README Status | `update-readme.yml` | **4 次** | `❌❌❌❌` | `2026-12-28T08:27:40` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/52256755383) |
+| 5 | [wenchiehlee-money/TW-Margin-Monitor](https://github.com/wenchiehlee-money/TW-Margin-Monitor) | Daily margin monitoring | `daily.yml` | **4 次** | `❌❌❌❌` | `2026-12-28T03:01:31` | [Run ↗](https://github.com/wenchiehlee-money/TW-Margin-Monitor/actions/runs/52213733440) |
+| 6 | [wenchiehlee-money/TW-institutional-investment-theses](https://github.com/wenchiehlee-money/TW-institutional-investment-theses) | Daily LLM Triage | `daily-llm-triage.yml` | **4 次** | `❌❌❌❌` | `2026-12-28T10:06:56` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-investment-theses/actions/runs/52272460527) |
+| 7 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily LLM Triage | `daily-llm-triage.yml` | **4 次** | `❌❌❌❌` | `2026-12-28T09:34:49` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/52267305184) |
+| 8 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **4 次** | `❌❌❌❌` | `2026-12-28T01:25:48` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/52202161944) |
+| 9 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **4 次** | `❌❌❌❌` | `2026-12-28T12:04:00` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/52291005030) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
 | 1 | [ZhongZheng782/Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | Daily Gmail credit-card statement archive | `gmail-creditcard-label-sync.yml` | **3 次** | `❌❌❌✅` | `2026-12-27T15:14:57` | [Run ↗](https://github.com/ZhongZheng782/Mail-Deck/actions/runs/52128551922) |
-| 2 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Daily Data Gap Scan | `daily-gap-scan.yml` | **3 次** | `❌❌❌✅` | `2026-12-27T08:28:22` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/52081487871) |
-| 3 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Update README Status | `update-readme.yml` | **3 次** | `❌❌❌✅` | `2026-12-27T07:28:59` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/52075205187) |
-| 4 | [wenchiehlee-money/TW-institutional-investment-theses](https://github.com/wenchiehlee-money/TW-institutional-investment-theses) | Daily LLM Triage | `daily-llm-triage.yml` | **3 次** | `❌❌❌✅` | `2026-12-27T09:11:35` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-investment-theses/actions/runs/52086243137) |
-| 5 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily LLM Triage | `daily-llm-triage.yml` | **3 次** | `❌❌❌✅` | `2026-12-27T08:31:59` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/52081888441) |
-| 6 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **3 次** | `❌❌❌✅` | `2026-12-27T10:36:10` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/52095858822) |
-| 7 | [ZhongZheng782/Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | Update Stock Lists | `Actions-update-lists.yaml` | **1 次** | `❌✅✅✅` | `2026-12-27T21:53:41` | [Run ↗](https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/52177113310) |
-| 8 | [wenchiehlee-money/InvestorConference](https://github.com/wenchiehlee-money/InvestorConference) | Sync Yahoo Finance Consensus | `sync-yahoo-finance-consensus.yml` | **1 次** | `❌✅✅✅` | `2026-12-28T00:01:18` | [Run ↗](https://github.com/wenchiehlee-money/InvestorConference/actions/runs/52191841037) |
-| 9 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | Run Selenium On GitHub Action | `Selenium-Action.yaml` | **1 次** | `❌✅✅❌` | `2026-12-27T14:09:52` | [Run ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/52120568494) |
+| 2 | [ZhongZheng782/Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | Update Stock Lists | `Actions-update-lists.yaml` | **1 次** | `❌✅✅✅` | `2026-12-27T21:53:41` | [Run ↗](https://github.com/ZhongZheng782/Yahoo.Finance/actions/runs/52177113310) |
+| 3 | [wenchiehlee-money/InvestorConference](https://github.com/wenchiehlee-money/InvestorConference) | Sync Yahoo Finance Consensus | `sync-yahoo-finance-consensus.yml` | **1 次** | `❌✅✅✅` | `2026-12-28T00:01:18` | [Run ↗](https://github.com/wenchiehlee-money/InvestorConference/actions/runs/52191841037) |
+| 4 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Update Cycle Indices | `update_indices.yml` | **1 次** | `❌` | `2026-12-28T09:19:56` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/52264847011) |
+| 5 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | Run Selenium On GitHub Action | `Selenium-Action.yaml` | **1 次** | `❌✅✅❌` | `2026-12-27T14:09:52` | [Run ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/actions/runs/52120568494) |
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
@@ -60,11 +61,11 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`22` 筆，影響 `13` 個儲存庫 / `15` 個排程工作流程
+- **腳本執行告警／失敗**：`23` 筆，影響 `13` 個儲存庫 / `16` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | 🔴 failure | The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings | 8 | 6 |
+| 1 | 🔴 failure | The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings | 9 | 6 |
 | 2 | 🔴 failure | Process completed with exit code 1. | 7 | 4 |
 | 3 | 🔴 failure | Process completed with exit code 128. | 1 | 1 |
 | 4 | 🔴 failure | Process completed with exit code 22. | 1 | 1 |
@@ -189,7 +190,7 @@
 | 23 | [TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **1** | - | ⚪ 預設 | ⚠️ **10** | `deploy-synology-nas.yml` |
 | - | *其餘 11 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
-### 📁 `wenchiehlee` (29 個 Repo · 共 68 個 YAML)
+### 📁 `wenchiehlee` (29 個 Repo · 共 69 個 YAML)
 
 | # | 儲存庫名稱 | YAML 數 | Pages 狀態 | 資安防護 | 待處置警報 | 工作流程 YAML 清單 |
 |---|---|:---:|:---:|:---:|:---:|---|
@@ -209,15 +210,15 @@
 | 14 | [twstock](https://github.com/wenchiehlee/twstock) | **3** | - | 🛡️ 啟用 | 0 | `sync-up-名單清單.yml`, `sync-up-配置檔案.yml`, `twstock-Action.yaml` |
 | 15 | [GoPublic](https://github.com/wenchiehlee/GoPublic) | **2** | - | 🛡️ 啟用 | 0 | `sync-up-名單清單.yml`, `sync-up-配置檔案.yml` |
 | 16 | [llm](https://github.com/wenchiehlee/llm) | **2** | [🟢 built](https://wenchiehlee.github.io/llm/) | 🛡️ 啟用 | 0 | `deploy-pages.yml`, `update-stats.yml` |
-| 17 | [wenchiehlee.github.io](https://github.com/wenchiehlee/wenchiehlee.github.io) | **2** | [🟢 built](https://wenchiehlee.github.io/) | 🛡️ 啟用 | 0 | `deploy-pages.yml`, `jekyll.yml` |
-| 18 | [whisper](https://github.com/wenchiehlee/whisper) | **2** | - | 🛡️ 啟用 | 0 | `python-publish.yml`, `test.yml` |
-| 19 | [wjlee-barco](https://github.com/wenchiehlee/wjlee-barco) | **2** | - | 🛡️ 啟用 | 0 | `WP-post-workflow.yml`, `blog-post-workflow.yml` |
-| 20 | [AI-Benchmark](https://github.com/wenchiehlee/AI-Benchmark) | **1** | - | 🛡️ 啟用 | 0 | `benchmark.yml` |
-| 21 | [Analytics-Deck](https://github.com/wenchiehlee/Analytics-Deck) | **1** | [🟢 built](https://wenchiehlee.github.io/Analytics-Deck/) | 🛡️ 啟用 | 0 | `deploy-pages.yml` |
-| 22 | [chromium](https://github.com/wenchiehlee/chromium) | **1** | - | 🛡️ 啟用 | 0 | `docker-publish.yml` |
-| 23 | [dockers](https://github.com/wenchiehlee/dockers) | **1** | [🟢 built](https://wenchiehlee.github.io/dockers/) | 🛡️ 啟用 | 0 | `deploy-pages.yml` |
-| 24 | [influxdb-action](https://github.com/wenchiehlee/influxdb-action) | **1** | - | 🛡️ 啟用 | 0 | `action.yml` |
-| 25 | [Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | **1** | [🟢 built](https://wenchiehlee.github.io/Pipeline-Deck/) | 🛡️ 啟用 | 0 | `deploy-pages.yml` |
+| 17 | [Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | **2** | [🟢 built](https://wenchiehlee.github.io/Pipeline-Deck/) | 🛡️ 啟用 | 0 | `deck-list.yml`, `deploy-pages.yml` |
+| 18 | [wenchiehlee.github.io](https://github.com/wenchiehlee/wenchiehlee.github.io) | **2** | [🟢 built](https://wenchiehlee.github.io/) | 🛡️ 啟用 | 0 | `deploy-pages.yml`, `jekyll.yml` |
+| 19 | [whisper](https://github.com/wenchiehlee/whisper) | **2** | - | 🛡️ 啟用 | 0 | `python-publish.yml`, `test.yml` |
+| 20 | [wjlee-barco](https://github.com/wenchiehlee/wjlee-barco) | **2** | - | 🛡️ 啟用 | 0 | `WP-post-workflow.yml`, `blog-post-workflow.yml` |
+| 21 | [AI-Benchmark](https://github.com/wenchiehlee/AI-Benchmark) | **1** | - | 🛡️ 啟用 | 0 | `benchmark.yml` |
+| 22 | [Analytics-Deck](https://github.com/wenchiehlee/Analytics-Deck) | **1** | [🟢 built](https://wenchiehlee.github.io/Analytics-Deck/) | 🛡️ 啟用 | 0 | `deploy-pages.yml` |
+| 23 | [chromium](https://github.com/wenchiehlee/chromium) | **1** | - | 🛡️ 啟用 | 0 | `docker-publish.yml` |
+| 24 | [dockers](https://github.com/wenchiehlee/dockers) | **1** | [🟢 built](https://wenchiehlee.github.io/dockers/) | 🛡️ 啟用 | 0 | `deploy-pages.yml` |
+| 25 | [influxdb-action](https://github.com/wenchiehlee/influxdb-action) | **1** | - | 🛡️ 啟用 | 0 | `action.yml` |
 | 26 | [Python-Actions.ChatGPTAutomation](https://github.com/wenchiehlee/Python-Actions.ChatGPTAutomation) | **1** | - | 🛡️ 啟用 | 0 | `Actions.yaml` |
 | 27 | [Python.TWSE-History](https://github.com/wenchiehlee/Python.TWSE-History) | **1** | - | 🛡️ 啟用 | 0 | `TWSE-API-Action.yaml` |
 | 28 | [SecureRepoGuard](https://github.com/wenchiehlee/SecureRepoGuard) | **1** | - | ⚪ 預設 | 0 | `daily-private-security-scan.yml` |
