@@ -807,48 +807,6 @@ def generate_portal_html(data: dict, index_html_path: Path):
         </div>
 """
 
-    # Presentation overrides only. Membership and destinations come from the scan.
-    styles = {
-        "UX-Deck": ('ux', '🦌', 'Design', '吉祥物庫', '13 Mascots', '中心端點', '9+ Hubs · AA'),
-        "Skill-Deck": ('skill', '🐇', 'Registry', '技能模組', '60+ Skills', '即時索引', 'Auto-Sync'),
-        "Analytics-Deck": ('analytics', '📊', 'Telemetry', '總瀏覽量', '20.5k Views', '觀測艙位', '13 Pods · 4x/D'),
-        "Pipeline-Deck": ('pipeline', '⚙️', 'CI/CD & Sec', '工作流程', f"{data['total_workflows']} WFs · {total_portals} 門戶", '資安防護', f"{sec_repos} 庫 · {total_alerts} 警報"),
-        "Data-Deck": ('data', '📈', 'Finance', '市場產業', '34+ Sectors', '數據管道', 'FinMind & GoodInfo'),
-        "Llm-Deck": ('llm', '🧠', 'Models', '路由客戶端', 'Multi-Provider', '容錯機制', 'Smart Fallback'),
-        "Docker-Deck": ('docker', '🐳', 'Images', '容器鏡像', 'Discovery Hub', '部署引擎', 'GHCR & Compose'),
-    }
-    cards = (documents or {}).get("cards", [])
-    rendered = []
-    family_icons = ""
-    for card in cards:
-        name = html.escape(card["name"])
-        family = html.escape(card["family"])
-        theme, icon, tag, l1, v1, l2, v2 = styles.get(
-            name, ("ux", "🔗", family, "Family", family, "Deck", name))
-        family_icons += icon
-        actions = []
-        for key, label in (("portal", "授權入口" if card.get("restricted") else "Portal"),
-                           ("repo", "Repo")):
-            if key in card:
-                url = html.escape(card[key], quote=True)
-                actions.append(f'<a class="deck-btn deck-btn-{key}" href="{url}" '
-                               f'target="_blank" rel="noopener noreferrer">{label}</a>')
-        rendered.append(f"""
-        <article class="deck-card theme-{theme}">
-          <div class="deck-card-head">
-            <span class="deck-avatar">{icon}</span>
-            <span class="deck-card-title">{name}</span>
-            <span class="deck-tag">{tag}</span>
-          </div>
-          <div class="deck-numbers-compact">
-            <div class="stat-line"><span class="stat-lbl">{l1}</span><span class="stat-val">{v1}</span></div>
-            <div class="stat-line"><span class="stat-lbl">{l2}</span><span class="stat-val">{v2}</span></div>
-          </div>
-          <div class="deck-actions-compact">{''.join(actions)}</div>
-          <div class="deck-card-bottom-line"><span>⚡ CI/CD:</span> <strong>{ns_quartet}</strong></div>
-        </article>""")
-    family_cards = "".join(rendered) or '<p>本次無可用的公開清單。</p>'
-
     html_content = f"""<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
@@ -2127,8 +2085,8 @@ def generate_portal_html(data: dict, index_html_path: Path):
         <a href="#org-explorer" class="live-url-pill" title="查看 {total_orgs_count} 大組織工作流探索">
           📁 組織探索 ⬇
         </a>
-        <a href="#deck-family" class="live-url-pill" style="border-color: #c4b5fd; background: #faf5ff; color: #6d28d9;" title="前往底部 7 大 Deck 家族導航卡片 ⬇">
-          {family_icons} 7 大 Deck ⬇
+        <a href="#deck-family" class="live-url-pill" style="border-color: #c4b5fd; background: #faf5ff; color: #6d28d9;" title="前往底部 Deck 導覽 ⬇">
+          Deck 導覽 ⬇
         </a>
       </div>
     </header>
@@ -2480,25 +2438,9 @@ def generate_portal_html(data: dict, index_html_path: Path):
     </section>
 
     <!-- DECK FAMILY FOOTER -->
-    <footer id="deck-family" class="deck-family-footer">
-      <div class="deck-family-header-strip">
-        <div class="deck-family-title-wrap">
-          <span>{family_icons}</span>
-          <span>Deck Family · {len(cards)} 個公開導覽入口</span>
-        </div>
-        <div class="deck-family-header-pill">
-          <span>🌐</span>
-          <span>Pipeline-Deck 全域維運指標：{ns_quartet}</span>
-        </div>
-      </div>
-
-      <div class="deck-cards-row">
-        {family_cards}
-      </div>
-
-      <div class="deck-family-bottom-bar">
-        <span>⚙️ Pipeline-Deck 數據同步管道 · 定期全域快照：<code>0 0 * * * UTC</code> · 北極星核心指標：<code>{ns_quartet}</code></span>
-      </div>
+    <footer id="deck-family">
+      <div data-deck-bar></div>
+      <script src="./deck-bar.js" data-deck="Pipeline-Deck" defer></script>
     </footer>
 
     <!-- STUDIO FOOTER -->
