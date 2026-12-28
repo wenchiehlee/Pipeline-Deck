@@ -130,8 +130,8 @@ class DeckBarInBrowser(unittest.TestCase):
         self.assertIn('aria-current="page"', out)
         self.assertIn('data-version="v1"', out)
         self.assertIn("Life Family", out)
-        self.assertIn('aria-expanded="false"', out)
-        self.assertLess(out.index("Open-Deck"), out.index("Investment Family"))
+        self.assertIn('aria-pressed="true">DevOps Family', out)
+        self.assertNotIn("Data-Deck", out)
 
     @staticmethod
     def press(label):
@@ -142,8 +142,8 @@ class DeckBarInBrowser(unittest.TestCase):
         out = self.dom("Open-Deck", public_list(NEW, "v1", FLAGS), self.press("Investment"))
         self.assertIn("Data-Deck", out)
         self.assertNotIn("Open-Deck", out)
-        self.assertIn(">DevOps Family</button>", out)
-        self.assertNotIn(">Investment Family</button>", out)
+        self.assertIn('aria-pressed="true">Investment Family', out)
+        self.assertIn('aria-pressed="false">DevOps Family', out)
 
     def test_current_family_can_be_reopened(self):
         presses = self.press("Investment") + ";" + self.press("DevOps")
@@ -160,7 +160,7 @@ class DeckBarInBrowser(unittest.TestCase):
     def test_private_page_shows_its_family(self):
         out = self.dom("Mail-Deck", full_list(NEW, "v1"))
         self.assertIn("Current", out)
-        self.assertLess(out.index("Mail-Deck"), out.index("DevOps Family"))
+        self.assertIn('aria-pressed="true">Life Family', out)
 
     def test_missing_list_keeps_page(self):
         self.assertIn("暫時無法載入", self.dom("Open-Deck", None))

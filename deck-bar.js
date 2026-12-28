@@ -9,17 +9,36 @@
   var current = script.getAttribute("data-deck") || "";
   var source = new URL(script.getAttribute("data-list") || "data/decks.json", script.src).href;
   var STATUS = { not_deployed: "未部署", blocked: "受阻" };
-  var CSS = ":host{display:block;margin:24px auto;padding:0 16px;max-width:1200px;" +
-    "font:14px/1.5 system-ui,sans-serif;color:#142f42}" +
-    "nav{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}" +
-    ".card,.family{box-sizing:border-box;background:#fff;border:1px solid #dbe4ed;border-radius:12px;" +
-    "padding:10px 14px;color:inherit;font:inherit}" +
-    ".card{min-width:150px}.card[aria-current]{border:2px solid #6d28d9;background:#faf5ff}" +
-    ".name{font-weight:700}.tag{margin-left:6px;font-size:12px;color:#6d28d9}" +
-    ".links{display:flex;gap:10px;margin-top:4px}a{color:#006d63}" +
-    ".status,.note{color:#53667b}.family{cursor:pointer;font-weight:700}" +
-    "a:focus-visible,button:focus-visible,.card:focus-visible{outline:3px solid #6d28d9;outline-offset:2px}" +
-    "@media(max-width:520px){nav{flex-direction:column}}";
+  var CSS = [
+    ":host{display:block;max-width:1200px;margin:28px auto;padding:0 16px;text-align:left;" +
+      "font:14px/1.4 system-ui,-apple-system,'Segoe UI','Noto Sans TC',sans-serif;color:#0f172a}",
+    "*{box-sizing:border-box}",
+    "nav{background:#f8fafc;border:1px solid #e2e8f0;border-radius:16px;padding:14px}",
+    ".tabs{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;background:#e9eef5;border-radius:999px}",
+    ".tab{appearance:none;border:0;background:transparent;color:#475569;cursor:pointer;margin:0;" +
+      "font:600 13px/1 inherit;font-family:inherit;padding:8px 14px;border-radius:999px}",
+    ".tab:hover{color:#0f172a}",
+    ".tab[aria-pressed=true]{background:#fff;color:#0f172a;box-shadow:0 1px 3px #0f172a26}",
+    ".grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}",
+    ".card{position:relative;display:flex;flex-direction:column;gap:10px;min-width:0;padding:12px;background:#fff;" +
+      "border:1px solid #e2e8f0;border-radius:12px;transition:transform .15s,box-shadow .15s}",
+    ".card:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0f172a14}",
+    ".card[aria-current]{border-color:#2563eb;box-shadow:0 0 0 1px #2563eb;background:#f5f8ff}",
+    ".head{display:flex;align-items:center;gap:6px;min-width:0}",
+    ".name{flex:1;font-weight:700;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+    ".tag{position:absolute;top:-8px;right:10px;font-size:10.5px;font-weight:700;padding:2px 6px;border-radius:999px;background:#2563eb;color:#fff}",
+    ".links{display:flex;gap:6px;margin-top:auto}",
+    "a,.status{flex:1;text-align:center;font-size:12px;font-weight:600;padding:6px 4px;border-radius:7px;" +
+      "border:1px solid #cbd5e1;text-decoration:none;white-space:nowrap}",
+    "a{background:#fff;color:#334155}a:hover{background:#f1f5f9}",
+    "a.primary{background:#2563eb;border-color:#2563eb;color:#fff}a.primary:hover{background:#1d4ed8}",
+    ".status{border-style:dashed;color:#64748b}",
+    ".note{display:block;color:#64748b;padding:14px 4px 2px}",
+    "a:focus-visible,button:focus-visible{outline:3px solid #6d28d9;outline-offset:2px}",
+    "@media(max-width:520px){.tabs{display:flex;flex-wrap:nowrap;border-radius:12px}" +
+      ".tab{flex:1;line-height:1.25;padding:8px 4px;font-size:12px;border-radius:9px}}",
+    "@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}"
+  ].join("");
 
   function el(tag, className, text) {
     var node = document.createElement(tag);
@@ -28,9 +47,9 @@
     return node;
   }
 
-  function link(label, url, deck) {
+  function link(label, url, deck, className) {
     if (typeof url !== "string" || url.indexOf("https://") !== 0) return null;
-    var a = el("a", "", label);
+    var a = el("a", className, label);
     a.href = url;
     a.setAttribute("aria-label", deck + " " + label);
     return a;
@@ -38,7 +57,10 @@
 
   function card(deck) {
     var box = el("div", "card");
-    var head = el("div", "name", deck.icon + " " + deck.id);
+    var head = el("div", "head");
+    head.appendChild(el("span", "", deck.icon));
+    var name = head.appendChild(el("span", "name", deck.id));
+    name.title = deck.id;
     if (deck.id === current) {
       box.setAttribute("aria-current", "page");
       head.appendChild(el("span", "tag", "Current"));
@@ -46,10 +68,9 @@
     box.appendChild(head);
     var links = el("div", "links");
     var portal = deck.status === "live" &&
-      link(deck.restricted ? "授權入口" : "Portal", deck.portal, deck.id);
-    if (portal) links.appendChild(portal);
-    else links.appendChild(el("span", "status", STATUS[deck.status] || "無 Portal"));
-    var repo = link("Repo", deck.repo, deck.id);
+      link(deck.restricted ? "授權入口" : "Portal", deck.portal, deck.id, "primary");
+    links.appendChild(portal || el("span", "status", STATUS[deck.status] || "無 Portal"));
+    var repo = link("Repo", deck.repo, deck.id, "");
     if (repo) links.appendChild(repo);
     box.appendChild(links);
     return box;
@@ -60,35 +81,34 @@
     var own = list.families.filter(function (family) {
       return family.decks.some(function (deck) { return deck.id === current; });
     })[0];
-    var ordered = own ? [own].concat(list.families.filter(function (f) { return f !== own; }))
-      : list.families;
-    // One family is open at a time: its cards come first, the others stay as entry buttons.
-    function show(open, focus) {
-      nav.textContent = "";
-      var first = null;
-      if (open && open.private) {
-        first = nav.appendChild(el("span", "card note", "私人家族，不公開成員"));
-      } else if (open) {
-        open.decks.forEach(function (deck) {
-          var node = nav.appendChild(card(deck));
-          first = first || node;
-        });
-      }
-      ordered.forEach(function (family) {
-        if (family === open) return;
-        var button = el("button", "family", family.label);
-        button.type = "button";
-        button.setAttribute("aria-expanded", "false");
-        button.addEventListener("click", function () { show(family, true); });
-        nav.appendChild(button);
+    var tabs = el("div", "tabs");
+    var panel = el("div");
+    var buttons = [];
+
+    // One family is open at a time. The tabs stay put; only the cards below change.
+    function show(open) {
+      buttons.forEach(function (button, i) {
+        button.setAttribute("aria-pressed", String(list.families[i] === open));
       });
-      // The pressed button is gone; keep keyboard users at the cards it opened.
-      if (focus && first) {
-        first.setAttribute("tabindex", "-1");
-        first.focus();
+      panel.textContent = "";
+      if (!open) return;
+      if (open.private) {
+        panel.appendChild(el("span", "note", "🔒 私人家族，不公開成員"));
+        return;
       }
+      var grid = panel.appendChild(el("div", "grid"));
+      open.decks.forEach(function (deck) { grid.appendChild(card(deck)); });
     }
-    show(own, false);
+
+    list.families.forEach(function (family) {
+      var button = el("button", "tab", family.label);
+      button.type = "button";
+      button.addEventListener("click", function () { show(family); });
+      buttons.push(tabs.appendChild(button));
+    });
+    nav.appendChild(tabs);
+    nav.appendChild(panel);
+    show(own);
     nav.setAttribute("data-version", list.version);
   }
 
