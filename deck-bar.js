@@ -30,6 +30,7 @@
     ".tag{position:absolute;top:-8px;right:10px;font-size:10.5px;font-weight:700;padding:2px 6px;border-radius:999px;background:#2563eb;color:#fff}",
     "dl{margin:0}dt{color:#64748b;font-size:11px}dd{margin:0 0 4px;font-size:14px;font-weight:700;overflow-wrap:anywhere}",
     ".empty{color:#94a3b8;font-size:12px}",
+    ".asof{color:#94a3b8;font-size:10.5px;margin-top:auto}.asof+.links{margin-top:0}",
     ".links{display:flex;gap:6px;margin-top:auto}",
     "a,.status{flex:1;text-align:center;font-size:12px;font-weight:600;padding:6px 4px;border-radius:7px;" +
       "border:1px solid #cbd5e1;text-decoration:none;white-space:nowrap}",
@@ -75,6 +76,7 @@
       metrics.appendChild(el("dd", "", metric.value));
     });
     box.appendChild(metrics.firstChild ? metrics : el("span", "empty", "尚無指標"));
+    if (metrics.firstChild && deck.as_of) box.appendChild(el("span", "asof", "資料日期 " + deck.as_of));
     var links = el("div", "links");
     var portal = deck.status === "live" &&
       link(deck.restricted ? "授權入口" : "Portal", deck.portal, deck.id, "primary");

@@ -7,6 +7,7 @@ import csv
 import io
 import json
 import re
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 MANUAL = Path(__file__).resolve().parents[1] / "data" / "deck_metrics_manual.json"
@@ -15,6 +16,7 @@ MANUAL = Path(__file__).resolve().parents[1] / "data" / "deck_metrics_manual.jso
 class Repo:
     def __init__(self, get, slug):
         self.get, self.slug = get, slug
+        self.as_of = None  # set when the figures describe an earlier moment than today
 
     def read(self, path=""):
         result = self.get(self.slug, path)
@@ -100,6 +102,7 @@ def kol(r):
 
 def photo(r):
     summary = r.json("reports/mobilebackup-pixel-current.summary.json")
+    r.as_of = summary["scan_time_utc"][:10]
     return [metric("已掃描檔案", summary["manifest_file_count"]), metric("最後更新", r.pushed())]
 
 
@@ -109,19 +112,28 @@ SOURCES = {"UX-Deck": ux, "Skill-Deck": skill, "Analytics-Deck": analytics,
 
 
 def add_metrics(result, slugs, get, previous=None):
-    """Attach figures in place. A Deck that cannot be read keeps its previous figures."""
-    old = {d["id"]: d.get("metrics") for f in (previous or {}).get("families", []) for d in f["decks"]}
+    """Attach figures and the date they were taken.
+
+    A Deck that cannot be read keeps its previous figures together with their old date.
+    """
+    today = datetime.now(timezone(timedelta(hours=8))).date().isoformat()
+    old = {d["id"]: d for f in (previous or {}).get("families", []) for d in f["decks"]}
     manual = json.loads(MANUAL.read_text(encoding="utf-8")) if MANUAL.exists() else {}
     for family in result["families"]:
         for deck in family["decks"]:
             name = deck["id"]
-            figures = manual.get(name)
+            snapshot = manual.get(name, {})
+            figures, as_of = snapshot.get("metrics"), snapshot.get("as_of")
             if name in SOURCES:
                 try:
-                    figures = SOURCES[name](Repo(get, slugs[name]))
+                    repo = Repo(get, slugs[name])
+                    figures = SOURCES[name](repo)
+                    as_of = repo.as_of or today
                 except Exception as error:  # one unreadable Deck must not stop the list
                     # The message can carry private paths, so only the type is logged.
                     print("No new figures for %s (%s)" % (name, type(error).__name__))
-                    figures = old.get(name)
+                    figures, as_of = old.get(name, {}).get("metrics"), old.get(name, {}).get("as_of")
             if figures:
                 deck["metrics"] = figures
+                if as_of:
+                    deck["as_of"] = as_of
