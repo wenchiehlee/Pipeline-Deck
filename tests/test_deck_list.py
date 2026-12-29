@@ -42,14 +42,17 @@ PRIVATE_WORDS = ("Mail-Deck", "a/mail", "Secret-Deck", "a/secret", "nas.example"
 
 
 class DeckList(unittest.TestCase):
-    def test_public_list_names_every_deck_without_private_links(self):
+    def test_public_list_links_live_private_decks(self):
         result = public_list(NEW, "v1", FLAGS)
         decks = {d["id"]: d for f in result["families"] for d in f["decks"]}
         self.assertEqual(set(decks), {"Open-Deck", "Data-Deck", "Secret-Deck", "Mail-Deck"})
-        for name in ("Secret-Deck", "Mail-Deck"):
-            self.assertEqual(set(decks[name]), {"id", "icon", "status"})
-        text = json.dumps(result)
-        for word in ("a/mail", "a/secret", "a/data", "nas.example"):
+        self.assertEqual(decks["Secret-Deck"]["portal"], "https://nas.example.ts.net/secret-deck/")
+        self.assertEqual(decks["Mail-Deck"]["repo"], "https://github.com/a/mail")
+        self.assertEqual(set(decks["Data-Deck"]), {"id", "icon", "status", "portal", "restricted"})
+
+    def test_unreadable_private_deck_has_no_links(self):
+        text = json.dumps(public_list(NEW, "v1", {"a/open": False}))
+        for word in ("a/mail", "a/secret", "nas.example"):
             self.assertNotIn(word, text)
 
     def test_links_need_a_confirmed_public_repo(self):
@@ -153,11 +156,10 @@ class DeckBarInBrowser(unittest.TestCase):
         self.assertIn('aria-current="page"', out)
         self.assertNotIn("Data-Deck", out)
 
-    def test_private_deck_is_listed_without_links(self):
+    def test_live_private_deck_has_portal_and_repo(self):
         out = self.dom("Open-Deck", public_list(NEW, "v1", FLAGS), self.press("Life"))
-        self.assertIn("Mail-Deck", out)
-        self.assertIn(">私人</span>", out)
-        self.assertNotIn("<a ", out)
+        self.assertIn('aria-label="Mail-Deck Portal"', out)
+        self.assertIn('aria-label="Mail-Deck Repo"', out)
 
     def test_private_page_shows_its_family(self):
         out = self.dom("Mail-Deck", full_list(NEW, "v1"))

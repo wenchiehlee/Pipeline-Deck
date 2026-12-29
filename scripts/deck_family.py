@@ -204,7 +204,10 @@ def full_list(text, version):
 
 
 def public_list(text, version, private_flags):
-    """Every Deck by name. Links only where they are safe to publish.
+    """Every Deck by name, with links for the ones that are running.
+
+    A live private Deck publishes its private-network and repository addresses (owner's
+    choice); both still require sign-in or network access to open.
 
     private_flags maps a lowercase slug to GitHub's private flag; unknown counts as private.
     """
@@ -218,5 +221,7 @@ def public_list(text, version, private_flags):
                 deck["portal"] = e["url"]
         elif e["visibility"] == "restricted" and private is True and e["status"] == "live":
             deck.update(portal=PAGES + "#" + e["name"].lower(), restricted=True)
+        elif e["visibility"] == "private" and private is True and e["status"] == "live":
+            deck.update(portal=e["url"], repo="https://github.com/" + e["slug"])
         decks.append((e["family"], deck))
     return dict(schema=1, version=version, scope="public", families=_families(decks))
