@@ -1,7 +1,7 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **265 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-29 05:52:14 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **265 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-29 06:57:33 UTC`）
 >
 > 🎯 **北極星核心維運指標 (North Star Quartet)**：**`265 / 82 / 9 / 2`**（**265** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **9** 個嚴重警報 · **2** 個異常警告）
 
@@ -33,7 +33,7 @@
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | Daily Update Financials & Valuation | `daily_update.yml` | **34 次** | `❌❌❌❌` | `2026-12-29T02:49:41` | [Run ↗](https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/52436084334) |
+| 1 | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | Daily Update Financials & Valuation | `daily_update.yml` | **35 次** | `❌❌❌❌` | `2026-12-29T04:31:02` | [Run ↗](https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/52449283882) |
 | 2 | [wenchiehlee-money/ChatGPT](https://github.com/wenchiehlee-money/ChatGPT) | Update ChatGPT content manifest | `update-content-manifest.yml` | **10 次** | `❌❌❌❌` | `2026-12-29T00:15:53` | [Run ↗](https://github.com/wenchiehlee-money/ChatGPT/actions/runs/52415367097) |
 | 3 | [wenchiehlee-money/TW-Margin-Monitor](https://github.com/wenchiehlee-money/TW-Margin-Monitor) | Daily margin monitoring | `daily.yml` | **5 次** | `❌❌❌❌` | `2026-12-29T04:47:11` | [Run ↗](https://github.com/wenchiehlee-money/TW-Margin-Monitor/actions/runs/52451344264) |
 | 4 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **5 次** | `❌❌❌❌` | `2026-12-29T03:49:26` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/52443918477) |
@@ -58,11 +58,11 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`34` 筆，影響 `17` 個儲存庫 / `24` 個排程工作流程
+- **腳本執行告警／失敗**：`35` 筆，影響 `17` 個儲存庫 / `25` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | ⚠️ warning | Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version. | 14 | 8 |
+| 1 | ⚠️ warning | Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version. | 15 | 8 |
 | 2 | 🔴 failure | The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings | 9 | 6 |
 | 3 | 🔴 failure | Process completed with exit code 1. | 6 | 3 |
 | 4 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
