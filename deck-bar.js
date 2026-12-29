@@ -69,7 +69,8 @@
     var links = el("div", "links");
     var portal = deck.status === "live" &&
       link(deck.restricted ? "授權入口" : "Portal", deck.portal, deck.id, "primary");
-    links.appendChild(portal || el("span", "status", STATUS[deck.status] || "無 Portal"));
+    // A working Deck without a public address is a private one.
+    links.appendChild(portal || el("span", "status", STATUS[deck.status] || "私人"));
     var repo = link("Repo", deck.repo, deck.id, "");
     if (repo) links.appendChild(repo);
     box.appendChild(links);
@@ -92,10 +93,6 @@
       });
       panel.textContent = "";
       if (!open) return;
-      if (open.private) {
-        panel.appendChild(el("span", "note", "🔒 私人家族，不公開成員"));
-        return;
-      }
       var grid = panel.appendChild(el("div", "grid"));
       open.decks.forEach(function (deck) { grid.appendChild(card(deck)); });
     }

@@ -67,14 +67,12 @@ def main():
     else:
         flags = {}
         for entry in entries(text):
-            if entry["family"] == "Life":
-                continue
             repo = get(entry["slug"])
             if repo and not repo.get("archived") and not repo.get("disabled"):
                 flags[entry["slug"].lower()] = repo.get("private") is not False
         result = public_list(text, version, flags)
-        if not any(f["decks"] for f in result["families"]):
-            raise RuntimeError("No Deck is visible; keeping the previous list")
+        if not any("repo" in d for f in result["families"] for d in f["decks"]):
+            raise RuntimeError("No repository is readable; keeping the previous list")
     output = args.output or ROOT / "data" / "decks.json"
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = output.with_name(output.name + ".tmp")

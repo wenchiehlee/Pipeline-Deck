@@ -10,7 +10,10 @@ FAMILIES = ("DevOps", "Investment", "Life")
 VISIBILITY = {"公開": "public", "授權": "restricted", "私人": "private"}
 STATUS = {"已上線": "live", "未部署": "not_deployed", "受阻": "blocked"}
 ICONS = {"UX-Deck": "🦌", "Skill-Deck": "🐇", "Analytics-Deck": "📊", "Pipeline-Deck": "⚙️",
-         "Data-Deck": "📈", "Llm-Deck": "🧠", "Docker-Deck": "🐳"}
+         "Data-Deck": "📈", "Llm-Deck": "🧠", "Docker-Deck": "🐳",
+         "Secret-Deck": "🔑", "Company-Deck": "🏢", "Theme-Deck": "🧩", "KOL-Deck": "🎤",
+         "Map-Deck": "🗺️", "Mail-Deck": "✉️", "Photo-Deck": "📷", "Book-Deck": "📚",
+         "Music-Deck": "🎵"}
 
 
 def _section(text):
@@ -179,17 +182,12 @@ def update_family(path, cards):
                     encoding="utf-8")
 
 
-def _families(decks, public):
+def _families(decks):
     families = []
     for family in FAMILIES:
-        node = dict(id=family, label=family + " Family",
-                    decks=[deck for name, deck in decks if name == family])
-        if public and family == "Life":
-            # Public pages learn that the family exists and nothing about its members.
-            node = dict(id=family, label="Life Family · 私人", private=True, decks=[])
-        elif not node["decks"]:
-            continue
-        families.append(node)
+        members = [deck for name, deck in decks if name == family]
+        if members:
+            families.append(dict(id=family, label=family + " Family", decks=members))
     return families
 
 
@@ -202,16 +200,17 @@ def full_list(text, version):
         if e["status"] == "live":
             deck["portal"] = e["url"]
         decks.append((e["family"], deck))
-    return dict(schema=1, version=version, scope="full", families=_families(decks, False))
+    return dict(schema=1, version=version, scope="full", families=_families(decks))
 
 
 def public_list(text, version, private_flags):
-    """private_flags maps a lowercase slug to GitHub's private flag; unknown slugs are omitted."""
+    """Every Deck by name. Links only where they are safe to publish.
+
+    private_flags maps a lowercase slug to GitHub's private flag; unknown counts as private.
+    """
     decks = []
     for e in entries(text):
         private = private_flags.get(e["slug"].lower())
-        if e["family"] == "Life" or private is None:
-            continue
         deck = dict(id=e["name"], icon=e["icon"], status=e["status"])
         if e["visibility"] == "public" and private is False:
             deck["repo"] = "https://github.com/" + e["slug"]
@@ -219,7 +218,5 @@ def public_list(text, version, private_flags):
                 deck["portal"] = e["url"]
         elif e["visibility"] == "restricted" and private is True and e["status"] == "live":
             deck.update(portal=PAGES + "#" + e["name"].lower(), restricted=True)
-        else:
-            continue
         decks.append((e["family"], deck))
-    return dict(schema=1, version=version, scope="public", families=_families(decks, True))
+    return dict(schema=1, version=version, scope="public", families=_families(decks))

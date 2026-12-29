@@ -42,17 +42,19 @@ PRIVATE_WORDS = ("Mail-Deck", "a/mail", "Secret-Deck", "a/secret", "nas.example"
 
 
 class DeckList(unittest.TestCase):
-    def test_public_list_hides_private_and_life(self):
+    def test_public_list_names_every_deck_without_private_links(self):
         result = public_list(NEW, "v1", FLAGS)
-        text = json.dumps(result, ensure_ascii=False)
-        for word in PRIVATE_WORDS + ("a/data",):
+        decks = {d["id"]: d for f in result["families"] for d in f["decks"]}
+        self.assertEqual(set(decks), {"Open-Deck", "Data-Deck", "Secret-Deck", "Mail-Deck"})
+        for name in ("Secret-Deck", "Mail-Deck"):
+            self.assertEqual(set(decks[name]), {"id", "icon", "status"})
+        text = json.dumps(result)
+        for word in ("a/mail", "a/secret", "a/data", "nas.example"):
             self.assertNotIn(word, text)
-        life = result["families"][-1]
-        self.assertEqual((life["id"], life["private"], life["decks"]), ("Life", True, []))
 
-    def test_public_needs_confirmed_public_repo(self):
+    def test_links_need_a_confirmed_public_repo(self):
         for flags in ({}, {"a/open": True}):
-            self.assertNotIn("Open-Deck", json.dumps(public_list(NEW, "v1", flags)))
+            self.assertNotIn("a.github.io/open", json.dumps(public_list(NEW, "v1", flags)))
 
     def test_full_list_has_every_deck(self):
         text = json.dumps(full_list(NEW, "v1"))
@@ -64,7 +66,7 @@ class DeckList(unittest.TestCase):
         self.assertEqual(states, {"Open-Deck": ("live", "public"),
                                   "Kol-Deck": ("not_deployed", "public"),
                                   "Photo-Deck": ("blocked", "private")})
-        self.assertNotIn("Photo", json.dumps(public_list(OLD, "v1", FLAGS)))
+        self.assertNotIn("nas.example", json.dumps(public_list(OLD, "v1", FLAGS)))
 
     def test_new_table_feeds_existing_footer(self):
         repos = {k: ("o", dict(full_name=k, private=v)) for k, v in FLAGS.items()}
@@ -151,11 +153,11 @@ class DeckBarInBrowser(unittest.TestCase):
         self.assertIn('aria-current="page"', out)
         self.assertNotIn("Data-Deck", out)
 
-    def test_life_shows_no_members(self):
+    def test_private_deck_is_listed_without_links(self):
         out = self.dom("Open-Deck", public_list(NEW, "v1", FLAGS), self.press("Life"))
-        self.assertIn("私人家族，不公開成員", out)
-        self.assertNotIn("Mail-Deck", out)
-        self.assertNotIn("Open-Deck", out)
+        self.assertIn("Mail-Deck", out)
+        self.assertIn(">私人</span>", out)
+        self.assertNotIn("<a ", out)
 
     def test_private_page_shows_its_family(self):
         out = self.dom("Mail-Deck", full_list(NEW, "v1"))

@@ -48,6 +48,11 @@
           "status": "live",
           "repo": "https://github.com/wenchiehlee/dockers",
           "portal": "https://wenchiehlee.github.io/dockers/"
+        },
+        {
+          "id": "Secret-Deck",
+          "icon": "🔑",
+          "status": "live"
         }
       ]
     },
@@ -61,14 +66,54 @@
           "status": "live",
           "portal": "https://wenchiehlee.github.io/Pipeline-Deck/#data-deck",
           "restricted": true
+        },
+        {
+          "id": "Company-Deck",
+          "icon": "🏢",
+          "status": "not_deployed"
+        },
+        {
+          "id": "Theme-Deck",
+          "icon": "🧩",
+          "status": "not_deployed"
+        },
+        {
+          "id": "KOL-Deck",
+          "icon": "🎤",
+          "status": "not_deployed"
         }
       ]
     },
     {
       "id": "Life",
-      "label": "Life Family · 私人",
-      "private": true,
-      "decks": []
+      "label": "Life Family",
+      "decks": [
+        {
+          "id": "Map-Deck",
+          "icon": "🗺️",
+          "status": "not_deployed"
+        },
+        {
+          "id": "Mail-Deck",
+          "icon": "✉️",
+          "status": "live"
+        },
+        {
+          "id": "Photo-Deck",
+          "icon": "📷",
+          "status": "blocked"
+        },
+        {
+          "id": "Book-Deck",
+          "icon": "📚",
+          "status": "not_deployed"
+        },
+        {
+          "id": "Music-Deck",
+          "icon": "🎵",
+          "status": "not_deployed"
+        }
+      ]
     }
   ]
 }
