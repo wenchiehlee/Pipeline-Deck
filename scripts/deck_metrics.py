@@ -52,8 +52,10 @@ def metric(label, value):
 
 
 def ux(r):
-    return [metric("UX 技能", r.count(r"skills/[^/]+/metadata\.json")),
-            metric("設計 profile", len(r.json("tokens/design-tokens.json")["profiles"]))]
+    # The same two totals the UX-Deck home page states.
+    totals = re.search(r"共 (\d+) 個發布目標）與 (\d+) 組專案吉祥物", r.text("index.html"))
+    return [metric("發布目標", totals and int(totals[1])),
+            metric("專案吉祥物", totals and int(totals[2]))]
 
 
 def skill(r):

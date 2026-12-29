@@ -1,5 +1,5 @@
 /* Deck Bar. Add to a portal:
- *   <script src=".../deck-bar.js" data-deck="UX-Deck" defer></script>
+ *   <script src=".../deck-bar.js" data-deck="UX-Deck" defer><\/script>
  * data-list overrides the list address (default: data/decks.json beside this file).
  * The bar mounts in [data-deck-bar] if the page has one, else at the end of <body>.
  */
@@ -7,7 +7,8 @@
   "use strict";
   var script = document.currentScript;
   var current = script.getAttribute("data-deck") || "";
-  var source = new URL(script.getAttribute("data-list") || "data/decks.json", script.src).href;
+  var source = new URL(script.getAttribute("data-list") || "data/decks.json",
+    script.src || document.baseURI).href;
   var STATUS = { not_deployed: "未部署", blocked: "受阻" };
   var CSS = [
     ":host{display:block;max-width:1200px;margin:28px auto;padding:0 16px;text-align:left;" +

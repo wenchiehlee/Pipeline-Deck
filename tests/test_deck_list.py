@@ -48,7 +48,8 @@ class DeckList(unittest.TestCase):
         self.assertEqual(set(decks), {"Open-Deck", "Data-Deck", "Secret-Deck", "Mail-Deck"})
         self.assertEqual(decks["Secret-Deck"]["portal"], "https://nas.example.ts.net/secret-deck/")
         self.assertEqual(decks["Mail-Deck"]["repo"], "https://github.com/a/mail")
-        self.assertEqual(set(decks["Data-Deck"]), {"id", "icon", "status", "portal", "restricted"})
+        self.assertEqual(decks["Data-Deck"]["portal"], "https://nas.example.ts.net/data-deck/")
+        self.assertEqual(decks["Data-Deck"]["repo"], "https://github.com/a/data")
 
     def test_unreadable_private_deck_has_no_links(self):
         text = json.dumps(public_list(NEW, "v1", {"a/open": False}))

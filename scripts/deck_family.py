@@ -219,9 +219,7 @@ def public_list(text, version, private_flags):
             deck["repo"] = "https://github.com/" + e["slug"]
             if e["status"] == "live":
                 deck["portal"] = e["url"]
-        elif e["visibility"] == "restricted" and private is True and e["status"] == "live":
-            deck.update(portal=PAGES + "#" + e["name"].lower(), restricted=True)
-        elif e["visibility"] == "private" and private is True and e["status"] == "live":
+        elif e["visibility"] != "public" and private is True and e["status"] == "live":
             deck.update(portal=e["url"], repo="https://github.com/" + e["slug"])
         decks.append((e["family"], deck))
     return dict(schema=1, version=version, scope="public", families=_families(decks))
