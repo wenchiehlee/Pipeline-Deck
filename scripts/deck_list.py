@@ -13,8 +13,10 @@ import requests
 
 if __package__:
     from .deck_family import entries, full_list, public_list
+    from .deck_metrics import add_metrics
 else:
     from deck_family import entries, full_list, public_list
+    from deck_metrics import add_metrics
 
 CENTRAL = "ZhongZheng782/repo-map"
 API = "https://api.github.com/repos/"
@@ -73,6 +75,9 @@ def main():
         result = public_list(text, version, flags)
         if not any("repo" in d for f in result["families"] for d in f["decks"]):
             raise RuntimeError("No repository is readable; keeping the previous list")
+        published = ROOT / "data" / "decks.json"
+        previous = json.loads(published.read_text(encoding="utf-8")) if published.exists() else None
+        add_metrics(result, {e["name"]: e["slug"] for e in entries(text)}, get, previous)
     output = args.output or ROOT / "data" / "decks.json"
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = output.with_name(output.name + ".tmp")

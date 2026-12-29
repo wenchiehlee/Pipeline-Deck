@@ -27,6 +27,8 @@
     ".head{display:flex;align-items:center;gap:6px;min-width:0}",
     ".name{flex:1;font-weight:700;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
     ".tag{position:absolute;top:-8px;right:10px;font-size:10.5px;font-weight:700;padding:2px 6px;border-radius:999px;background:#2563eb;color:#fff}",
+    "dl{margin:0}dt{color:#64748b;font-size:11px}dd{margin:0 0 4px;font-size:14px;font-weight:700;overflow-wrap:anywhere}",
+    ".empty{color:#94a3b8;font-size:12px}",
     ".links{display:flex;gap:6px;margin-top:auto}",
     "a,.status{flex:1;text-align:center;font-size:12px;font-weight:600;padding:6px 4px;border-radius:7px;" +
       "border:1px solid #cbd5e1;text-decoration:none;white-space:nowrap}",
@@ -66,6 +68,12 @@
       head.appendChild(el("span", "tag", "Current"));
     }
     box.appendChild(head);
+    var metrics = el("dl");
+    (Array.isArray(deck.metrics) ? deck.metrics : []).forEach(function (metric) {
+      metrics.appendChild(el("dt", "", metric.label));
+      metrics.appendChild(el("dd", "", metric.value));
+    });
+    box.appendChild(metrics.firstChild ? metrics : el("span", "empty", "尚無指標"));
     var links = el("div", "links");
     var portal = deck.status === "live" &&
       link(deck.restricted ? "授權入口" : "Portal", deck.portal, deck.id, "primary");
