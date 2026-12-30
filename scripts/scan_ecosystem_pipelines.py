@@ -88,6 +88,14 @@ SYNOLOGY_PORTALS = [
 
 def load_env_file():
     """Load key-value pairs from .env if present."""
+    import sys as _sys
+    _sys.path.append("/app/projects/Secret-Deck/scripts")
+    try:
+        from secret_loader import load_from_secret
+    except ImportError:
+        pass
+    else:
+        load_from_secret()
     base_dir = Path(__file__).resolve().parent.parent
     env_file = base_dir / ".env"
     if env_file.exists():
