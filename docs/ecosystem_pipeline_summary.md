@@ -1,15 +1,15 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **267 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-30 02:31:56 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **267 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2026-12-30 04:08:51 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`267 / 82 / 9 / 2`**（**267** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **9** 個嚴重警報 · **2** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`267 / 82 / 9 / 1`**（**267** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **9** 個嚴重警報 · **1** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 34 | 23 | **115** | 2 | 5 | **17** |
+| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 34 | 23 | **115** | 2 | 5 | **18** |
 | [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **69** | 9 | 29 | **5** |
 | [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 32 | 15 | **46** | 4 | 23 | **3** |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 |
@@ -17,7 +17,7 @@
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 2 | 0 | **0** | 1 | 1 | 0 |
 | [`WJLEE1020`](https://github.com/WJLEE1020) | 3 | 1 | **6** | 0 | 0 | 0 |
-| **全域總計** | **121** | **82** | **267 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **25 處** |
+| **全域總計** | **121** | **82** | **267 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **26 處** |
 
 ---
 
@@ -25,8 +25,8 @@
 
 - **常態排程監測總數**：`78` 個工作流程
 - **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`9` 個
-- **⚠️ 異常警告（連續失敗 1~3 次）**：`2` 個
-- **🟢 正常運行（最新一次執行成功）**：`67` 個
+- **⚠️ 異常警告（連續失敗 1~3 次）**：`1` 個
+- **🟢 正常運行（最新一次執行成功）**：`68` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
 
 #### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
@@ -35,10 +35,10 @@
 |---|---|---|---|:---:|:---:|---|:---:|
 | 1 | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | Daily Update Financials & Valuation | `daily_update.yml` | **38 次** | `❌❌❌❌` | `2026-12-30T01:14:09` | [Run ↗](https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/52652745795) |
 | 2 | [wenchiehlee-money/ChatGPT](https://github.com/wenchiehlee-money/ChatGPT) | Update ChatGPT content manifest | `update-content-manifest.yml` | **12 次** | `❌❌❌❌` | `2026-12-30T00:23:01` | [Run ↗](https://github.com/wenchiehlee-money/ChatGPT/actions/runs/52645214054) |
-| 3 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **6 次** | `❌❌❌❌` | `2026-12-30T02:00:00` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/52659090138) |
-| 4 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Daily Data Gap Scan | `daily-gap-scan.yml` | **5 次** | `❌❌❌❌` | `2026-12-29T09:15:32` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/52489182098) |
-| 5 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Update README Status | `update-readme.yml` | **5 次** | `❌❌❌❌` | `2026-12-29T08:34:36` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/52482780045) |
-| 6 | [wenchiehlee-money/TW-Margin-Monitor](https://github.com/wenchiehlee-money/TW-Margin-Monitor) | Daily margin monitoring | `daily.yml` | **5 次** | `❌❌❌❌` | `2026-12-29T04:47:11` | [Run ↗](https://github.com/wenchiehlee-money/TW-Margin-Monitor/actions/runs/52451344264) |
+| 3 | [wenchiehlee-money/TW-Margin-Monitor](https://github.com/wenchiehlee-money/TW-Margin-Monitor) | Daily margin monitoring | `daily.yml` | **6 次** | `❌❌❌❌` | `2026-12-30T03:36:14` | [Run ↗](https://github.com/wenchiehlee-money/TW-Margin-Monitor/actions/runs/52672281517) |
+| 4 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily Watchlists | `daily-watchlists.yml` | **6 次** | `❌❌❌❌` | `2026-12-30T02:00:00` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/52659090138) |
+| 5 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Daily Data Gap Scan | `daily-gap-scan.yml` | **5 次** | `❌❌❌❌` | `2026-12-29T09:15:32` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/52489182098) |
+| 6 | [wenchiehlee-money/TAIEX.TW](https://github.com/wenchiehlee-money/TAIEX.TW) | Update README Status | `update-readme.yml` | **5 次** | `❌❌❌❌` | `2026-12-29T08:34:36` | [Run ↗](https://github.com/wenchiehlee-money/TAIEX.TW/actions/runs/52482780045) |
 | 7 | [wenchiehlee-money/TW-institutional-investment-theses](https://github.com/wenchiehlee-money/TW-institutional-investment-theses) | Daily LLM Triage | `daily-llm-triage.yml` | **5 次** | `❌❌❌❌` | `2026-12-29T09:51:20` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-investment-theses/actions/runs/52495020643) |
 | 8 | [wenchiehlee-money/TW-institutional-research](https://github.com/wenchiehlee-money/TW-institutional-research) | Daily LLM Triage | `daily-llm-triage.yml` | **5 次** | `❌❌❌❌` | `2026-12-29T09:19:08` | [Run ↗](https://github.com/wenchiehlee-money/TW-institutional-research/actions/runs/52489773069) |
 | 9 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Check Data Health | `check-data-health.yml` | **4 次** | `❌❌❌❌` | `2026-12-29T11:27:32` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/52510752350) |
@@ -47,8 +47,7 @@
 
 | # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
 |---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | Daily channel fetch | `daily-channel-fetch.yml` | **1 次** | `❌✅✅✅` | `2026-12-29T23:28:21` | [Run ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/actions/runs/52636924594) |
-| 2 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Update Cycle Indices | `update_indices.yml` | **1 次** | `❌` | `2026-12-28T09:19:56` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/52264847011) |
+| 1 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | Update Cycle Indices | `update_indices.yml` | **1 次** | `❌` | `2026-12-28T09:19:56` | [Run ↗](https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/52264847011) |
 
 #### ⚙️ Runner 環境告警（Node.js 棄用 / Runner 映像 / Action 設定）
 
@@ -58,34 +57,18 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`40` 筆，影響 `17` 個儲存庫 / `28` 個排程工作流程
+- **腳本執行告警／失敗**：`38` 筆，影響 `17` 個儲存庫 / `28` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
 | 1 | ⚠️ warning | Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version. | 19 | 9 |
 | 2 | 🔴 failure | The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings | 9 | 6 |
 | 3 | 🔴 failure | Process completed with exit code 1. | 5 | 2 |
-| 4 | 🔴 failure | Command failed: git push https://***@github.com/wenchiehlee-money/biztrends.TW.git --force
-remote: 
-remote: GitHub found 1 vulnerability on wenchiehlee-money/biztrends.TW's default branch (1 moderate). To find out more, visit:        
-remote:      https://github.com/wenchiehlee-money/biztrends.TW/security/dependabot/52        
-remote: 
-To https://github.com/wenchiehlee-money/biztrends.TW.git
- ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at ac772c0d94770c43e8e378575811cbaa157b95d7 but expected 1720c6ba969a46da1b1ed48db63b8903b7839bd7)
-error: failed to push some refs to 'https://github.com/wenchiehlee-money/biztrends.TW.git'
- | 1 | 1 |
-| 5 | 🔴 failure | Command failed: git push https://***@github.com/wenchiehlee-money/biztrends.TW.git --force
-remote: fatal error in commit_refs_rules        
-To https://github.com/wenchiehlee-money/biztrends.TW.git
- ! [remote rejected] main -> main (fatal error in commit_refs_rules
-)
-error: failed to push some refs to 'https://github.com/wenchiehlee-money/biztrends.TW.git'
- | 1 | 1 |
-| 6 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
-| 7 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run | 1 | 1 |
-| 8 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run | 1 | 1 |
-| 9 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
-| 10 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
+| 4 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
+| 5 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run | 1 | 1 |
+| 6 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run | 1 | 1 |
+| 7 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
+| 8 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
 
 ---
 
@@ -133,7 +116,7 @@ error: failed to push some refs to 'https://github.com/wenchiehlee-money/biztren
 - **阻擋推送防護 (Push Protection)**：`75` 個儲存庫啟用
 - **Dependabot 自動安全修正**：`112` 個儲存庫啟用（Public `74 / 75` · Private `38 / 46`）
 - **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`43 / 43` Private 庫已覆蓋（秘密外洩 `1` 處 · Trivy 高/危漏洞 `3` Crit / `4` High · 設定風險 `18` 處）
-- **Dependabot 待修復警報**：`21` 處（🔴 0 嚴重 · 🟠 8 高度 · 🟡 11 中度 · 🔵 2 低度）
+- **Dependabot 待修復警報**：`22` 處（🔴 0 嚴重 · 🟠 8 高度 · 🟡 12 中度 · 🔵 2 低度）
 - **CodeQL 代碼品質與安全漏洞**：`4` 處（🔴 0 嚴重 · 🟠 4 高度 · 🟡 0 中度 · 🔵 0 低度）
 - **惡意代碼與外洩警報 (Malware / Leaks)**：`0` 處
 
@@ -141,7 +124,7 @@ error: failed to push some refs to 'https://github.com/wenchiehlee-money/biztren
 
 | # | 組織 / 儲存庫 | Dependabot 警報 | CodeQL 漏洞 | 惡意代碼 | 嚴重等級分佈 (Crit/High/Med/Low) | 安全儀表板直達 |
 |---|---|:---:|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **10** | 0 | 0 | `🔴 0 · 🟠 4 · 🟡 6 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TravelAPP/security) |
+| 1 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **11** | 0 | 0 | `🔴 0 · 🟠 4 · 🟡 7 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TravelAPP/security) |
 | 2 | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **5** | 0 | 0 | `🔴 0 · 🟠 2 · 🟡 1 · 🔵 2` | [Security ↗](https://github.com/ZhongZheng782/Llm-Cli-APIServer/security) |
 | 3 | [wenchiehlee/Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | 0 | **4** | 0 | `🔴 0 · 🟠 4 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Pipeline-Deck/security) |
 | 4 | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/biztrends.TW/security) |
@@ -200,7 +183,7 @@ error: failed to push some refs to 'https://github.com/wenchiehlee-money/biztren
 | 20 | [GoogleAnalytics](https://github.com/ZhongZheng782/GoogleAnalytics) | **1** | - | ⚪ 預設 | 0 | `daily-ga-monitor.yml` |
 | 21 | [GoPublic](https://github.com/ZhongZheng782/GoPublic) | **1** | - | 🛡️ 啟用 | 0 | `sync-up.yml` |
 | 22 | [Secret-Deck](https://github.com/ZhongZheng782/Secret-Deck) | **1** | - | ⚪ 預設 | 0 | `secret-deck-portal-deploy.yml` |
-| 23 | [TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **1** | - | ⚪ 預設 | ⚠️ **10** | `deploy-synology-nas.yml` |
+| 23 | [TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **1** | - | ⚪ 預設 | ⚠️ **11** | `deploy-synology-nas.yml` |
 | - | *其餘 11 個 Repo* | 0 | - | - | - | *(無 Actions)* |
 
 ### 📁 `wenchiehlee` (29 個 Repo · 共 69 個 YAML)
