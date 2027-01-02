@@ -20,7 +20,7 @@
       "font:600 13px/1 inherit;font-family:inherit;padding:8px 14px;border-radius:999px}",
     ".tab:hover{color:#0f172a}",
     ".tab[aria-pressed=true]{background:#fff;color:#0f172a;box-shadow:0 1px 3px #0f172a26}",
-    ".grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:12px}",
+    ".grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin-top:12px}",
     ".card{position:relative;display:flex;flex-direction:column;gap:8px;min-width:0;padding:10px;background:#fff;" +
       "border:1px solid #e2e8f0;border-radius:12px;transition:transform .15s,box-shadow .15s}",
     ".card:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0f172a14}",
@@ -39,6 +39,7 @@
     ".status{border-style:dashed;color:#64748b}",
     ".note{display:block;color:#64748b;padding:14px 4px 2px}",
     "a:focus-visible,button:focus-visible{outline:3px solid #6d28d9;outline-offset:2px}",
+    "@media(max-width:1240px) and (min-width:960px){.grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:6px}.card{padding:8px}.name{font-size:12px}}",
     "@media(max-width:520px){.tabs{display:flex;flex-wrap:nowrap;border-radius:12px}" +
       ".tab{flex:1;line-height:1.25;padding:8px 4px;font-size:12px;border-radius:9px}}",
     "@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}"
