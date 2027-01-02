@@ -1,9 +1,9 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **268 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2027-01-02 04:03:36 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **268 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2027-01-02 04:52:28 UTC`）
 >
-> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`268 / 82 / 2 / 3`**（**268** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **2** 個嚴重警報 · **3** 個異常警告）
+> 🎯 **北極星核心維運指標 (North Star Quartet)**：**`268 / 82 / 0 / 3`**（**268** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **0** 個嚴重警報 · **3** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
@@ -24,17 +24,10 @@
 ### 🚨 常態排程健康度與連續失敗監測 (Scheduled Consecutive Failures)
 
 - **常態排程監測總數**：`78` 個工作流程
-- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`2` 個
+- **🚨 嚴重警報（連續失敗 ≥ 4 次）**：`0` 個
 - **⚠️ 異常警告（連續失敗 1~3 次）**：`3` 個
-- **🟢 正常運行（最新一次執行成功）**：`73` 個
+- **🟢 正常運行（最新一次執行成功）**：`75` 個
 - **恢復判定**：排程 workflow 的排程、push 或手動執行中，較新的成功會清除先前連續失敗。
-
-#### 🔴 嚴重警報：常態排程連續失敗 ≥ 4 次清單
-
-| # | 儲存庫 | 工作流程名稱 | YAML 檔案 | 連續失敗次數 | 最近 4 次結果（含 push/手動） | 最新失敗時間 | 執行日誌 |
-|---|---|---|---|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | Build and deploy Mail-Deck portal to Synology | `portal-pages-deploy.yml` | **4 次** | `❌❌❌❌` | `2027-01-02T03:43:45` | [Run ↗](https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53243707218) |
-| 2 | [wenchiehlee/Selenium-Actions.Auction](https://github.com/wenchiehlee/Selenium-Actions.Auction) | Run Selenium On GitHub Action | `Selenium-Action.yaml` | **4 次** | `❌❌❌❌` | `2027-01-01T21:16:29` | [Run ↗](https://github.com/wenchiehlee/Selenium-Actions.Auction/actions/runs/53200904789) |
 
 #### 🟡 異常警告：常態排程最新一次失敗（連續失敗 1~3 次）
 
@@ -52,20 +45,21 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`35` 筆，影響 `14` 個儲存庫 / `23` 個排程工作流程
+- **腳本執行告警／失敗**：`34` 筆，影響 `14` 個儲存庫 / `23` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
 | 1 | ⚠️ warning | Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version. | 19 | 9 |
-| 2 | 🔴 failure | Process completed with exit code 1. | 8 | 6 |
+| 2 | 🔴 failure | Process completed with exit code 1. | 6 | 5 |
 | 3 | 🔴 failure | 1452 valuation chart rows are broken or stale | 1 | 1 |
-| 4 | ⚠️ warning | CSV timestamp health warning: stale=3, broken=0 | 1 | 1 |
-| 5 | 🔴 failure | The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings | 1 | 1 |
-| 6 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
-| 7 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run | 1 | 1 |
-| 8 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run | 1 | 1 |
-| 9 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
-| 10 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
+| 4 | 🔴 failure | Bad credentials - https://docs.github.com/rest | 1 | 1 |
+| 5 | ⚠️ warning | CSV timestamp health warning: stale=3, broken=0 | 1 | 1 |
+| 6 | 🔴 failure | The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings | 1 | 1 |
+| 7 | ⚠️ warning | fetch timed out after 240s for jimainotebook; skipping for this run | 1 | 1 |
+| 8 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ; skipping for this run | 1 | 1 |
+| 9 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg; skipping for this run | 1 | 1 |
+| 10 | ⚠️ warning | fetch timed out after 240s for themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw; skipping for this run | 1 | 1 |
+| 11 | ⚠️ warning | keyframe extraction failed for fubonsec_4Nf_LrVXyFg after retries, will retry on next run | 1 | 1 |
 
 ---
 
