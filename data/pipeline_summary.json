@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-02T09:58:55.441183+00:00",
+  "generated_at": "2027-01-02T11:36:58.126589+00:00",
   "total_repos": 121,
   "total_repos_with_actions": 82,
   "total_workflows": 268,
   "scheduled_telemetry": {
     "total_monitored_schedules": 78,
     "critical_consecutive_4_count": 0,
-    "warning_consecutive_1_to_3_count": 1,
-    "healthy_count": 77,
+    "warning_consecutive_1_to_3_count": 2,
+    "healthy_count": 76,
     "critical_alerts": [],
     "warning_alerts": [
       {
@@ -39,6 +39,38 @@
             "title": "",
             "message": "Process completed with exit code 1.",
             "job_name": "update"
+          }
+        ]
+      },
+      {
+        "repo": "wenchiehlee-money/biztrends.TW",
+        "workflow_name": "Check Data Health",
+        "file": "check-data-health.yml",
+        "path": ".github/workflows/check-data-health.yml",
+        "consecutive_failures": 1,
+        "recent_4_icons": "❌✅❌❌",
+        "latest_conclusion": "failure",
+        "latest_event": "schedule",
+        "latest_run_at": "2027-01-02T10:40:55Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/53286002747",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "check"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "check"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "994 valuation chart rows are broken or stale",
+            "job_name": "check"
           }
         ]
       }
@@ -206,11 +238,11 @@
         "file": "portal-pages-deploy.yml",
         "path": ".github/workflows/portal-pages-deploy.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅✅❌❌",
+        "recent_4_icons": "✅✅✅❌",
         "latest_conclusion": "success",
-        "latest_event": "workflow_dispatch",
-        "latest_run_at": "2027-01-02T06:01:13Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53257447295",
+        "latest_event": "schedule",
+        "latest_run_at": "2027-01-02T10:54:24Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53287384640",
         "annotations": []
       },
       {
@@ -245,11 +277,11 @@
         "file": "daily-llm-triage.yml",
         "path": ".github/workflows/daily-llm-triage.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅❌❌❌",
+        "recent_4_icons": "✅✅❌❌",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2027-01-01T10:00:50Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/TW-institutional-investment-theses/actions/runs/53122748967",
+        "latest_run_at": "2027-01-02T09:27:45Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/TW-institutional-investment-theses/actions/runs/53278409401",
         "annotations": []
       },
       {
@@ -258,11 +290,11 @@
         "file": "daily-llm-triage.yml",
         "path": ".github/workflows/daily-llm-triage.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅❌❌❌",
+        "recent_4_icons": "✅✅❌❌",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2027-01-01T09:32:01Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/TW-institutional-research/actions/runs/53119755660",
+        "latest_run_at": "2027-01-02T08:56:04Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/TW-institutional-research/actions/runs/53275083910",
         "annotations": []
       },
       {
@@ -421,9 +453,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "workflow_dispatch",
-        "latest_run_at": "2027-01-02T08:20:14Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/53271456746",
+        "latest_event": "schedule",
+        "latest_run_at": "2027-01-02T11:14:58Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/53289545842",
         "annotations": []
       },
       {
@@ -578,8 +610,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2027-01-01T11:40:17Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/53133316240",
+        "latest_run_at": "2027-01-02T10:42:28Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/53286164910",
         "annotations": []
       },
       {
@@ -590,9 +622,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2027-01-02T05:28:45Z",
-        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/53254273640",
+        "latest_event": "push",
+        "latest_run_at": "2027-01-02T10:43:52Z",
+        "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/53286303240",
         "annotations": []
       },
       {
@@ -734,8 +766,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2027-01-02T00:31:30Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/53223342851",
+        "latest_run_at": "2027-01-02T10:02:47Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/53281994531",
         "annotations": [
           {
             "level": "failure",
@@ -831,38 +863,6 @@
       },
       {
         "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Check Data Health",
-        "file": "check-data-health.yml",
-        "path": ".github/workflows/check-data-health.yml",
-        "consecutive_failures": 0,
-        "recent_4_icons": "✅❌❌",
-        "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2027-01-01T11:37:12Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/53132999856",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "CSV timestamp health warning: stale=3, broken=0",
-            "job_name": "check"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Process completed with exit code 1.",
-            "job_name": "check"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "1452 valuation chart rows are broken or stale",
-            "job_name": "check"
-          }
-        ]
-      },
-      {
-        "repo": "wenchiehlee-money/biztrends.TW",
         "workflow_name": "Monthly Cycle Mapping Refresh",
         "file": "refresh-cycle-mapping-monthly.yml",
         "path": ".github/workflows/refresh-cycle-mapping-monthly.yml",
@@ -934,9 +934,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "push",
-        "latest_run_at": "2027-01-02T09:53:22Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53281033881",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2027-01-02T09:58:14Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53281510146",
         "annotations": []
       },
       {
@@ -1085,8 +1085,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2027-01-02T03:14:32Z",
-        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/53240656743",
+        "latest_run_at": "2027-01-02T11:14:48Z",
+        "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/53289530411",
         "annotations": []
       },
       {
@@ -1124,8 +1124,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "schedule",
-        "latest_run_at": "2027-01-02T03:15:19Z",
-        "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/53240744827",
+        "latest_run_at": "2027-01-02T11:15:09Z",
+        "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/53289566144",
         "annotations": []
       }
     ]
@@ -1419,172 +1419,22 @@
     "public_secret_scanning_enabled_count": 75,
     "public_push_protection_enabled_count": 75,
     "public_dependabot_updates_enabled_count": 75,
-    "total_open_dependabot_alerts": 37,
+    "total_open_dependabot_alerts": 18,
     "dependabot_breakdown": {
       "critical": 0,
-      "high": 12,
-      "medium": 19,
+      "high": 0,
+      "medium": 12,
       "low": 6
     },
-    "total_open_codeql_alerts": 133,
+    "total_open_codeql_alerts": 108,
     "codeql_breakdown": {
       "critical": 0,
-      "high": 36,
+      "high": 11,
       "medium": 97,
       "low": 0
     },
     "total_malware_alerts": 0,
     "repos_with_alerts": [
-      {
-        "repo": "ZhongZheng782/Llm-Cli-APIServer",
-        "org": "ZhongZheng782",
-        "is_private": true,
-        "dependabot_total": 18,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 7,
-          "medium": 6,
-          "low": 5
-        },
-        "dependabot_items": [
-          {
-            "number": 60,
-            "package": "glob",
-            "severity": "low",
-            "summary": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/60"
-          },
-          {
-            "number": 59,
-            "package": "ws",
-            "severity": "high",
-            "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/59"
-          },
-          {
-            "number": 58,
-            "package": "ws",
-            "severity": "high",
-            "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/58"
-          },
-          {
-            "number": 57,
-            "package": "glob",
-            "severity": "medium",
-            "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/57"
-          },
-          {
-            "number": 56,
-            "package": "ws",
-            "severity": "high",
-            "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/56"
-          },
-          {
-            "number": 55,
-            "package": "ws",
-            "severity": "high",
-            "summary": "ws: Memory exhaustion DoS via retained backing buffers",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/55"
-          },
-          {
-            "number": 54,
-            "package": "js-yaml",
-            "severity": "high",
-            "summary": "js-yaml: Uncontrolled Resource Consumption",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/54"
-          },
-          {
-            "number": 52,
-            "package": "minimatch",
-            "severity": "medium",
-            "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/52"
-          },
-          {
-            "number": 51,
-            "package": "minimatch",
-            "severity": "medium",
-            "summary": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/51"
-          },
-          {
-            "number": 50,
-            "package": "minimatch",
-            "severity": "low",
-            "summary": "minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/50"
-          },
-          {
-            "number": 49,
-            "package": "minimatch",
-            "severity": "low",
-            "summary": "minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/49"
-          },
-          {
-            "number": 48,
-            "package": "glob",
-            "severity": "medium",
-            "summary": "Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/48"
-          },
-          {
-            "number": 47,
-            "package": "glob",
-            "severity": "medium",
-            "summary": "Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/47"
-          },
-          {
-            "number": 46,
-            "package": "minimatch",
-            "severity": "medium",
-            "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/46"
-          },
-          {
-            "number": 45,
-            "package": "hono",
-            "severity": "low",
-            "summary": "Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/45"
-          },
-          {
-            "number": 43,
-            "package": "unzipper",
-            "severity": "high",
-            "summary": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/43"
-          },
-          {
-            "number": 41,
-            "package": "minimatch",
-            "severity": "low",
-            "summary": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/41"
-          },
-          {
-            "number": 39,
-            "package": "cross-spawn",
-            "severity": "high",
-            "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/39"
-          }
-        ],
-        "codeql_total": 0,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "codeql_items": [],
-        "malware_total": 0,
-        "malware_items": []
-      },
       {
         "repo": "ZhongZheng782/Synology-Photo-Tagger",
         "org": "ZhongZheng782",
@@ -1597,38 +1447,14 @@
           "low": 0
         },
         "dependabot_items": [],
-        "codeql_total": 17,
+        "codeql_total": 14,
         "codeql_breakdown": {
           "critical": 0,
-          "high": 3,
+          "high": 0,
           "medium": 14,
           "low": 0
         },
         "codeql_items": [
-          {
-            "number": 17,
-            "rule_id": "py/weak-sensitive-data-hashing",
-            "description": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/17"
-          },
-          {
-            "number": 16,
-            "rule_id": "py/weak-sensitive-data-hashing",
-            "description": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/16"
-          },
-          {
-            "number": 15,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/15"
-          },
           {
             "number": 14,
             "rule_id": "py/stack-trace-exposure",
@@ -1746,135 +1572,6 @@
         "malware_items": []
       },
       {
-        "repo": "ZhongZheng782/TravelAPP",
-        "org": "ZhongZheng782",
-        "is_private": true,
-        "dependabot_total": 15,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 4,
-          "medium": 10,
-          "low": 1
-        },
-        "dependabot_items": [
-          {
-            "number": 120,
-            "package": "minimatch",
-            "severity": "medium",
-            "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/120"
-          },
-          {
-            "number": 119,
-            "package": "@isaacs/nonrecursive-glob-match",
-            "severity": "medium",
-            "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/119"
-          },
-          {
-            "number": 118,
-            "package": "minimatch",
-            "severity": "low",
-            "summary": "minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/118"
-          },
-          {
-            "number": 117,
-            "package": "glob",
-            "severity": "medium",
-            "summary": "Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/117"
-          },
-          {
-            "number": 116,
-            "package": "minimatch",
-            "severity": "medium",
-            "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/116"
-          },
-          {
-            "number": 115,
-            "package": "semver",
-            "severity": "medium",
-            "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/115"
-          },
-          {
-            "number": 114,
-            "package": "es-toolkit",
-            "severity": "high",
-            "summary": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/114"
-          },
-          {
-            "number": 113,
-            "package": "glob",
-            "severity": "medium",
-            "summary": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/113"
-          },
-          {
-            "number": 112,
-            "package": "semver",
-            "severity": "medium",
-            "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/112"
-          },
-          {
-            "number": 111,
-            "package": "cross-spawn",
-            "severity": "high",
-            "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/111"
-          },
-          {
-            "number": 110,
-            "package": "minimatch",
-            "severity": "medium",
-            "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/110"
-          },
-          {
-            "number": 109,
-            "package": "cross-spawn",
-            "severity": "high",
-            "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/109"
-          },
-          {
-            "number": 108,
-            "package": "minimatch",
-            "severity": "high",
-            "summary": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/108"
-          },
-          {
-            "number": 107,
-            "package": "minimatch",
-            "severity": "medium",
-            "summary": "minimatch: Global pattern cache retains large expansions, enabling memory exhaustion",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/107"
-          },
-          {
-            "number": 106,
-            "package": "glob",
-            "severity": "medium",
-            "summary": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
-            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/106"
-          }
-        ],
-        "codeql_total": 0,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "codeql_items": [],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
         "repo": "wenchiehlee/GoogleSearch.Factset",
         "org": "wenchiehlee",
         "is_private": false,
@@ -1987,6 +1684,107 @@
         "malware_items": []
       },
       {
+        "repo": "ZhongZheng782/Llm-Cli-APIServer",
+        "org": "ZhongZheng782",
+        "is_private": true,
+        "dependabot_total": 11,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 6,
+          "low": 5
+        },
+        "dependabot_items": [
+          {
+            "number": 60,
+            "package": "glob",
+            "severity": "low",
+            "summary": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/60"
+          },
+          {
+            "number": 57,
+            "package": "glob",
+            "severity": "medium",
+            "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/57"
+          },
+          {
+            "number": 52,
+            "package": "minimatch",
+            "severity": "medium",
+            "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/52"
+          },
+          {
+            "number": 51,
+            "package": "minimatch",
+            "severity": "medium",
+            "summary": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/51"
+          },
+          {
+            "number": 50,
+            "package": "minimatch",
+            "severity": "low",
+            "summary": "minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/50"
+          },
+          {
+            "number": 49,
+            "package": "minimatch",
+            "severity": "low",
+            "summary": "minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/49"
+          },
+          {
+            "number": 48,
+            "package": "glob",
+            "severity": "medium",
+            "summary": "Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/48"
+          },
+          {
+            "number": 47,
+            "package": "glob",
+            "severity": "medium",
+            "summary": "Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/47"
+          },
+          {
+            "number": 46,
+            "package": "minimatch",
+            "severity": "medium",
+            "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/46"
+          },
+          {
+            "number": 45,
+            "package": "hono",
+            "severity": "low",
+            "summary": "Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/45"
+          },
+          {
+            "number": 41,
+            "package": "minimatch",
+            "severity": "low",
+            "summary": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/41"
+          }
+        ],
+        "codeql_total": 0,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "codeql_items": [],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
         "repo": "wenchiehlee-money/InvestorConference",
         "org": "wenchiehlee-money",
         "is_private": false,
@@ -1998,10 +1796,10 @@
           "low": 0
         },
         "dependabot_items": [],
-        "codeql_total": 6,
+        "codeql_total": 5,
         "codeql_breakdown": {
           "critical": 0,
-          "high": 4,
+          "high": 3,
           "medium": 2,
           "low": 0
         },
@@ -2013,14 +1811,6 @@
             "severity": "high",
             "tool": "CodeQL",
             "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/6"
-          },
-          {
-            "number": 5,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/5"
           },
           {
             "number": 4,
@@ -2053,134 +1843,6 @@
             "severity": "medium",
             "tool": "CodeQL",
             "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/1"
-          }
-        ],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
-        "repo": "wenchiehlee-money/Facebook.Fetch",
-        "org": "wenchiehlee-money",
-        "is_private": false,
-        "dependabot_total": 0,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "dependabot_items": [],
-        "codeql_total": 5,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 4,
-          "medium": 1,
-          "low": 0
-        },
-        "codeql_items": [
-          {
-            "number": 5,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/5"
-          },
-          {
-            "number": 4,
-            "rule_id": "py/incomplete-url-substring-sanitization",
-            "description": "Incomplete URL substring sanitization",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/4"
-          },
-          {
-            "number": 3,
-            "rule_id": "py/incomplete-url-substring-sanitization",
-            "description": "Incomplete URL substring sanitization",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/3"
-          },
-          {
-            "number": 2,
-            "rule_id": "py/incomplete-url-substring-sanitization",
-            "description": "Incomplete URL substring sanitization",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/2"
-          },
-          {
-            "number": 1,
-            "rule_id": "actions/missing-workflow-permissions",
-            "description": "Workflow does not contain permissions",
-            "severity": "medium",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/1"
-          }
-        ],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
-        "repo": "wenchiehlee/Pipeline-Deck",
-        "org": "wenchiehlee",
-        "is_private": false,
-        "dependabot_total": 0,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "dependabot_items": [],
-        "codeql_total": 5,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 5,
-          "medium": 0,
-          "low": 0
-        },
-        "codeql_items": [
-          {
-            "number": 11,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/11"
-          },
-          {
-            "number": 10,
-            "rule_id": "js/xss-through-dom",
-            "description": "DOM text reinterpreted as HTML",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/10"
-          },
-          {
-            "number": 9,
-            "rule_id": "js/xss-through-dom",
-            "description": "DOM text reinterpreted as HTML",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/9"
-          },
-          {
-            "number": 8,
-            "rule_id": "js/xss-through-dom",
-            "description": "DOM text reinterpreted as HTML",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/8"
-          },
-          {
-            "number": 7,
-            "rule_id": "js/xss-through-dom",
-            "description": "DOM text reinterpreted as HTML",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/7"
           }
         ],
         "malware_total": 0,
@@ -2307,250 +1969,54 @@
         "malware_items": []
       },
       {
-        "repo": "wenchiehlee-money/diagram-design",
-        "org": "wenchiehlee-money",
-        "is_private": false,
-        "dependabot_total": 0,
+        "repo": "ZhongZheng782/TravelAPP",
+        "org": "ZhongZheng782",
+        "is_private": true,
+        "dependabot_total": 4,
         "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 3,
+          "low": 1
+        },
+        "dependabot_items": [
+          {
+            "number": 122,
+            "package": "glob",
+            "severity": "low",
+            "summary": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/122"
+          },
+          {
+            "number": 121,
+            "package": "glob",
+            "severity": "medium",
+            "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/121"
+          },
+          {
+            "number": 115,
+            "package": "semver",
+            "severity": "medium",
+            "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/115"
+          },
+          {
+            "number": 112,
+            "package": "semver",
+            "severity": "medium",
+            "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+            "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/112"
+          }
+        ],
+        "codeql_total": 0,
+        "codeql_breakdown": {
           "critical": 0,
           "high": 0,
           "medium": 0,
           "low": 0
         },
-        "dependabot_items": [],
-        "codeql_total": 4,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 4,
-          "medium": 0,
-          "low": 0
-        },
-        "codeql_items": [
-          {
-            "number": 4,
-            "rule_id": "py/bad-tag-filter",
-            "description": "Bad HTML filtering regexp",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/4"
-          },
-          {
-            "number": 3,
-            "rule_id": "py/bad-tag-filter",
-            "description": "Bad HTML filtering regexp",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/3"
-          },
-          {
-            "number": 2,
-            "rule_id": "py/bad-tag-filter",
-            "description": "Bad HTML filtering regexp",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/2"
-          },
-          {
-            "number": 1,
-            "rule_id": "py/bad-tag-filter",
-            "description": "Bad HTML filtering regexp",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/1"
-          }
-        ],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
-        "repo": "wenchiehlee-investment/ConceptStocks",
-        "org": "wenchiehlee-investment",
-        "is_private": false,
-        "dependabot_total": 0,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "dependabot_items": [],
-        "codeql_total": 3,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 1,
-          "medium": 2,
-          "low": 0
-        },
-        "codeql_items": [
-          {
-            "number": 3,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/3"
-          },
-          {
-            "number": 2,
-            "rule_id": "actions/missing-workflow-permissions",
-            "description": "Workflow does not contain permissions",
-            "severity": "medium",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/2"
-          },
-          {
-            "number": 1,
-            "rule_id": "actions/missing-workflow-permissions",
-            "description": "Workflow does not contain permissions",
-            "severity": "medium",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/1"
-          }
-        ],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
-        "repo": "wenchiehlee-investment/ic.tpex.org.tw",
-        "org": "wenchiehlee-investment",
-        "is_private": false,
-        "dependabot_total": 0,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "dependabot_items": [],
-        "codeql_total": 3,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 1,
-          "medium": 2,
-          "low": 0
-        },
-        "codeql_items": [
-          {
-            "number": 3,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/3"
-          },
-          {
-            "number": 2,
-            "rule_id": "actions/missing-workflow-permissions",
-            "description": "Workflow does not contain permissions",
-            "severity": "medium",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/2"
-          },
-          {
-            "number": 1,
-            "rule_id": "actions/missing-workflow-permissions",
-            "description": "Workflow does not contain permissions",
-            "severity": "medium",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/1"
-          }
-        ],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
-        "repo": "wenchiehlee-investment/InvestorEvents",
-        "org": "wenchiehlee-investment",
-        "is_private": false,
-        "dependabot_total": 0,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "dependabot_items": [],
-        "codeql_total": 3,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 1,
-          "medium": 2,
-          "low": 0
-        },
-        "codeql_items": [
-          {
-            "number": 3,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/3"
-          },
-          {
-            "number": 2,
-            "rule_id": "actions/missing-workflow-permissions",
-            "description": "Workflow does not contain permissions",
-            "severity": "medium",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/2"
-          },
-          {
-            "number": 1,
-            "rule_id": "actions/missing-workflow-permissions",
-            "description": "Workflow does not contain permissions",
-            "severity": "medium",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/1"
-          }
-        ],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
-        "repo": "wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo",
-        "org": "wenchiehlee-investment",
-        "is_private": false,
-        "dependabot_total": 0,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "dependabot_items": [],
-        "codeql_total": 3,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 1,
-          "medium": 2,
-          "low": 0
-        },
-        "codeql_items": [
-          {
-            "number": 3,
-            "rule_id": "actions/missing-workflow-permissions",
-            "description": "Workflow does not contain permissions",
-            "severity": "medium",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/3"
-          },
-          {
-            "number": 2,
-            "rule_id": "actions/missing-workflow-permissions",
-            "description": "Workflow does not contain permissions",
-            "severity": "medium",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/2"
-          },
-          {
-            "number": 1,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/1"
-          }
-        ],
+        "codeql_items": [],
         "malware_total": 0,
         "malware_items": []
       },
@@ -3035,40 +2501,32 @@
         "malware_items": []
       },
       {
-        "repo": "ZhongZheng782/YoutubeAudio.Fetch",
-        "org": "ZhongZheng782",
+        "repo": "wenchiehlee-investment/ConceptStocks",
+        "org": "wenchiehlee-investment",
         "is_private": false,
-        "dependabot_total": 1,
+        "dependabot_total": 0,
         "dependabot_breakdown": {
           "critical": 0,
           "high": 0,
-          "medium": 1,
+          "medium": 0,
           "low": 0
         },
-        "dependabot_items": [
-          {
-            "number": 49,
-            "package": "pillow",
-            "severity": "medium",
-            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
-            "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/dependabot/49"
-          }
-        ],
+        "dependabot_items": [],
         "codeql_total": 2,
         "codeql_breakdown": {
           "critical": 0,
-          "high": 1,
-          "medium": 1,
+          "high": 0,
+          "medium": 2,
           "low": 0
         },
         "codeql_items": [
           {
             "number": 2,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
             "tool": "CodeQL",
-            "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/code-scanning/2"
+            "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/2"
           },
           {
             "number": 1,
@@ -3076,7 +2534,87 @@
             "description": "Workflow does not contain permissions",
             "severity": "medium",
             "tool": "CodeQL",
-            "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/code-scanning/1"
+            "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/ic.tpex.org.tw",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/InvestorEvents",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/1"
           }
         ],
         "malware_total": 0,
@@ -3123,7 +2661,7 @@
         "malware_items": []
       },
       {
-        "repo": "wenchiehlee-investment/MOPS",
+        "repo": "wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo",
         "org": "wenchiehlee-investment",
         "is_private": false,
         "dependabot_total": 0,
@@ -3137,26 +2675,26 @@
         "codeql_total": 2,
         "codeql_breakdown": {
           "critical": 0,
-          "high": 1,
-          "medium": 1,
+          "high": 0,
+          "medium": 2,
           "low": 0
         },
         "codeql_items": [
           {
-            "number": 2,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/MOPS/security/code-scanning/2"
-          },
-          {
-            "number": 1,
+            "number": 3,
             "rule_id": "actions/missing-workflow-permissions",
             "description": "Workflow does not contain permissions",
             "severity": "medium",
             "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/MOPS/security/code-scanning/1"
+            "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/2"
           }
         ],
         "malware_total": 0,
@@ -3197,86 +2735,6 @@
             "severity": "medium",
             "tool": "CodeQL",
             "html_url": "https://github.com/wenchiehlee-money/AI-Benchmark/security/code-scanning/1"
-          }
-        ],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
-        "repo": "wenchiehlee-money/My-TW-Coverage",
-        "org": "wenchiehlee-money",
-        "is_private": false,
-        "dependabot_total": 0,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "dependabot_items": [],
-        "codeql_total": 2,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 1,
-          "medium": 1,
-          "low": 0
-        },
-        "codeql_items": [
-          {
-            "number": 2,
-            "rule_id": "py/clear-text-logging-sensitive-data",
-            "description": "Clear-text logging of sensitive information",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/security/code-scanning/2"
-          },
-          {
-            "number": 1,
-            "rule_id": "actions/missing-workflow-permissions",
-            "description": "Workflow does not contain permissions",
-            "severity": "medium",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/security/code-scanning/1"
-          }
-        ],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
-        "repo": "wenchiehlee-money/skills",
-        "org": "wenchiehlee-money",
-        "is_private": false,
-        "dependabot_total": 0,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "dependabot_items": [],
-        "codeql_total": 2,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 2,
-          "medium": 0,
-          "low": 0
-        },
-        "codeql_items": [
-          {
-            "number": 2,
-            "rule_id": "py/incomplete-url-substring-sanitization",
-            "description": "Incomplete URL substring sanitization",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/skills/security/code-scanning/2"
-          },
-          {
-            "number": 1,
-            "rule_id": "py/incomplete-url-substring-sanitization",
-            "description": "Incomplete URL substring sanitization",
-            "severity": "high",
-            "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-money/skills/security/code-scanning/1"
           }
         ],
         "malware_total": 0,
@@ -3563,6 +3021,78 @@
         "malware_items": []
       },
       {
+        "repo": "ZhongZheng782/YoutubeAudio.Fetch",
+        "org": "ZhongZheng782",
+        "is_private": false,
+        "dependabot_total": 1,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "dependabot_items": [
+          {
+            "number": 49,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+            "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/dependabot/49"
+          }
+        ],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/MOPS",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/MOPS/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
         "repo": "wenchiehlee-investment/poorstock",
         "org": "wenchiehlee-investment",
         "is_private": false,
@@ -3627,8 +3157,8 @@
         "malware_items": []
       },
       {
-        "repo": "wenchiehlee-investment/TaiwanLoanInterest",
-        "org": "wenchiehlee-investment",
+        "repo": "wenchiehlee-money/diagram-design",
+        "org": "wenchiehlee-money",
         "is_private": false,
         "dependabot_total": 0,
         "dependabot_breakdown": {
@@ -3647,12 +3177,76 @@
         },
         "codeql_items": [
           {
-            "number": 1,
+            "number": 3,
             "rule_id": "py/bad-tag-filter",
             "description": "Bad HTML filtering regexp",
             "severity": "high",
             "tool": "CodeQL",
-            "html_url": "https://github.com/wenchiehlee-investment/TaiwanLoanInterest/security/code-scanning/1"
+            "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/3"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/Facebook.Fetch",
+        "org": "wenchiehlee-money",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/My-TW-Coverage",
+        "org": "wenchiehlee-money",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/security/code-scanning/1"
           }
         ],
         "malware_total": 0,
@@ -3723,6 +3317,38 @@
         "malware_items": []
       },
       {
+        "repo": "wenchiehlee/Pipeline-Deck",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 1,
+          "medium": 0,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 11,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/11"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
         "repo": "wenchiehlee/Python-Actions.ChatGPTAutomation",
         "org": "wenchiehlee",
         "is_private": false,
@@ -3783,37 +3409,6 @@
             "html_url": "https://github.com/wenchiehlee/Python.TWSE-History/security/code-scanning/1"
           }
         ],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
-        "repo": "wenchiehlee/skills",
-        "org": "wenchiehlee",
-        "is_private": false,
-        "dependabot_total": 1,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 1,
-          "medium": 0,
-          "low": 0
-        },
-        "dependabot_items": [
-          {
-            "number": 1,
-            "package": "transformers",
-            "severity": "high",
-            "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
-            "html_url": "https://github.com/wenchiehlee/skills/security/dependabot/1"
-          }
-        ],
-        "codeql_total": 0,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "codeql_items": [],
         "malware_total": 0,
         "malware_items": []
       },
@@ -6600,7 +6195,7 @@
         "level": "failure",
         "category": "workflow_runtime",
         "message": "Process completed with exit code 1.",
-        "count": 6,
+        "count": 7,
         "repos": [
           "wenchiehlee-money/GoogleAlertManager",
           "wenchiehlee-money/My-TW-Coverage",
@@ -6620,7 +6215,7 @@
       {
         "level": "failure",
         "category": "workflow_runtime",
-        "message": "1452 valuation chart rows are broken or stale",
+        "message": "994 valuation chart rows are broken or stale",
         "count": 1,
         "repos": [
           "wenchiehlee-money/biztrends.TW"
@@ -6633,15 +6228,6 @@
         "count": 1,
         "repos": [
           "wenchiehlee/Selenium-Actions.Auction"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "workflow_runtime",
-        "message": "CSV timestamp health warning: stale=3, broken=0",
-        "count": 1,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
         ]
       },
       {
@@ -6696,7 +6282,7 @@
         "level": "failure",
         "category": "workflow_runtime",
         "message": "Process completed with exit code 1.",
-        "count": 6,
+        "count": 7,
         "repos": [
           "wenchiehlee-money/GoogleAlertManager",
           "wenchiehlee-money/My-TW-Coverage",
@@ -6716,7 +6302,7 @@
       {
         "level": "failure",
         "category": "workflow_runtime",
-        "message": "1452 valuation chart rows are broken or stale",
+        "message": "994 valuation chart rows are broken or stale",
         "count": 1,
         "repos": [
           "wenchiehlee-money/biztrends.TW"
@@ -6729,15 +6315,6 @@
         "count": 1,
         "repos": [
           "wenchiehlee/Selenium-Actions.Auction"
-        ]
-      },
-      {
-        "level": "warning",
-        "category": "workflow_runtime",
-        "message": "CSV timestamp health warning: stale=3, broken=0",
-        "count": 1,
-        "repos": [
-          "wenchiehlee-money/biztrends.TW"
         ]
       },
       {
@@ -6817,6 +6394,35 @@
         ]
       },
       {
+        "repo": "wenchiehlee-money/biztrends.TW",
+        "workflow_name": "Check Data Health",
+        "file": "check-data-health.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/53286002747",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "check",
+            "category": "workflow_runtime"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "check",
+            "category": "workflow_runtime"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "994 valuation chart rows are broken or stale",
+            "job_name": "check",
+            "category": "workflow_runtime"
+          }
+        ]
+      },
+      {
         "repo": "ZhongZheng782/Yahoo.Finance",
         "workflow_name": "Daily Yahoo Finance Fetch",
         "file": "Actions-fetch.yaml",
@@ -6885,7 +6491,7 @@
         "repo": "wenchiehlee-money/GoogleAlertManager",
         "workflow_name": "Fetch Alerts",
         "file": "fetch.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/53223342851",
+        "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/53281994531",
         "annotations": [
           {
             "level": "failure",
@@ -6899,35 +6505,6 @@
             "title": "",
             "message": "Process completed with exit code 1.",
             "job_name": "fetch",
-            "category": "workflow_runtime"
-          }
-        ]
-      },
-      {
-        "repo": "wenchiehlee-money/biztrends.TW",
-        "workflow_name": "Check Data Health",
-        "file": "check-data-health.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/53132999856",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "CSV timestamp health warning: stale=3, broken=0",
-            "job_name": "check",
-            "category": "workflow_runtime"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Process completed with exit code 1.",
-            "job_name": "check",
-            "category": "workflow_runtime"
-          },
-          {
-            "level": "failure",
-            "title": "",
-            "message": "1452 valuation chart rows are broken or stale",
-            "job_name": "check",
             "category": "workflow_runtime"
           }
         ]
@@ -7379,6 +6956,19 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/wenchiehlee.quickconnect.to",
+              "workflow_name": "Action Runner",
+              "file": "action-runner.yml",
+              "path": ".github/workflows/action-runner.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2027-01-02T11:14:58Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/53289545842",
+              "annotations": []
+            },
+            {
+              "repo": "ZhongZheng782/wenchiehlee.quickconnect.to",
               "workflow_name": "Sync & Verify Master Table in README",
               "file": "sync-ddns-table.yml",
               "path": ".github/workflows/sync-ddns-table.yml",
@@ -7401,19 +6991,6 @@
               "latest_event": "workflow_dispatch",
               "latest_run_at": "2027-01-02T08:20:19Z",
               "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/53271466001",
-              "annotations": []
-            },
-            {
-              "repo": "ZhongZheng782/wenchiehlee.quickconnect.to",
-              "workflow_name": "Action Runner",
-              "file": "action-runner.yml",
-              "path": ".github/workflows/action-runner.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "workflow_dispatch",
-              "latest_run_at": "2027-01-02T08:20:14Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to/actions/runs/53271456746",
               "annotations": []
             }
           ],
@@ -7521,9 +7098,9 @@
           },
           "alerts": {
             "dependabot": {
-              "total": 18,
+              "total": 11,
               "critical": 0,
-              "high": 7,
+              "high": 0,
               "medium": 6,
               "low": 5,
               "items": [
@@ -7535,46 +7112,11 @@
                   "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/60"
                 },
                 {
-                  "number": 59,
-                  "package": "ws",
-                  "severity": "high",
-                  "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
-                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/59"
-                },
-                {
-                  "number": 58,
-                  "package": "ws",
-                  "severity": "high",
-                  "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
-                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/58"
-                },
-                {
                   "number": 57,
                   "package": "glob",
                   "severity": "medium",
                   "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
                   "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/57"
-                },
-                {
-                  "number": 56,
-                  "package": "ws",
-                  "severity": "high",
-                  "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
-                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/56"
-                },
-                {
-                  "number": 55,
-                  "package": "ws",
-                  "severity": "high",
-                  "summary": "ws: Memory exhaustion DoS via retained backing buffers",
-                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/55"
-                },
-                {
-                  "number": 54,
-                  "package": "js-yaml",
-                  "severity": "high",
-                  "summary": "js-yaml: Uncontrolled Resource Consumption",
-                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/54"
                 },
                 {
                   "number": 52,
@@ -7633,25 +7175,11 @@
                   "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/45"
                 },
                 {
-                  "number": 43,
-                  "package": "unzipper",
-                  "severity": "high",
-                  "summary": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
-                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/43"
-                },
-                {
                   "number": 41,
                   "package": "minimatch",
                   "severity": "low",
                   "summary": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
                   "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/41"
-                },
-                {
-                  "number": 39,
-                  "package": "cross-spawn",
-                  "severity": "high",
-                  "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
-                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/39"
                 }
               ]
             },
@@ -7732,36 +7260,12 @@
               "items": []
             },
             "code_scanning": {
-              "total": 17,
+              "total": 14,
               "critical": 0,
-              "high": 3,
+              "high": 0,
               "medium": 14,
               "low": 0,
               "items": [
-                {
-                  "number": 17,
-                  "rule_id": "py/weak-sensitive-data-hashing",
-                  "description": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/17"
-                },
-                {
-                  "number": 16,
-                  "rule_id": "py/weak-sensitive-data-hashing",
-                  "description": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/16"
-                },
-                {
-                  "number": 15,
-                  "rule_id": "py/clear-text-logging-sensitive-data",
-                  "description": "Clear-text logging of sensitive information",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/15"
-                },
                 {
                   "number": 14,
                   "rule_id": "py/stack-trace-exposure",
@@ -7978,20 +7482,12 @@
               ]
             },
             "code_scanning": {
-              "total": 2,
+              "total": 1,
               "critical": 0,
-              "high": 1,
+              "high": 0,
               "medium": 1,
               "low": 0,
               "items": [
-                {
-                  "number": 2,
-                  "rule_id": "py/clear-text-logging-sensitive-data",
-                  "description": "Clear-text logging of sensitive information",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/code-scanning/2"
-                },
                 {
                   "number": 1,
                   "rule_id": "actions/missing-workflow-permissions",
@@ -8297,6 +7793,19 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/Mail-Deck",
+              "workflow_name": "Build and deploy Mail-Deck portal to Synology",
+              "file": "portal-pages-deploy.yml",
+              "path": ".github/workflows/portal-pages-deploy.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅❌",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2027-01-02T10:54:24Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53287384640",
+              "annotations": []
+            },
+            {
+              "repo": "ZhongZheng782/Mail-Deck",
               "workflow_name": "Daily Gmail credit-card statement archive",
               "file": "gmail-creditcard-label-sync.yml",
               "path": ".github/workflows/gmail-creditcard-label-sync.yml",
@@ -8306,19 +7815,6 @@
               "latest_event": "workflow_dispatch",
               "latest_run_at": "2027-01-02T08:20:11Z",
               "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53271451015",
-              "annotations": []
-            },
-            {
-              "repo": "ZhongZheng782/Mail-Deck",
-              "workflow_name": "Build and deploy Mail-Deck portal to Synology",
-              "file": "portal-pages-deploy.yml",
-              "path": ".github/workflows/portal-pages-deploy.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅❌❌",
-              "latest_conclusion": "success",
-              "latest_event": "workflow_dispatch",
-              "latest_run_at": "2027-01-02T06:01:13Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53257447295",
               "annotations": []
             }
           ],
@@ -8474,11 +7970,11 @@
               "file": "daily-llm-triage.yml",
               "path": ".github/workflows/daily-llm-triage.yml",
               "consecutive_failures": 0,
-              "recent_4_icons": "✅❌❌❌",
+              "recent_4_icons": "✅✅❌❌",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2027-01-01T09:32:01Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/TW-institutional-research/actions/runs/53119755660",
+              "latest_run_at": "2027-01-02T08:56:04Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/TW-institutional-research/actions/runs/53275083910",
               "annotations": []
             },
             {
@@ -9301,46 +8797,25 @@
           },
           "alerts": {
             "dependabot": {
-              "total": 15,
+              "total": 4,
               "critical": 0,
-              "high": 4,
-              "medium": 10,
+              "high": 0,
+              "medium": 3,
               "low": 1,
               "items": [
                 {
-                  "number": 120,
-                  "package": "minimatch",
-                  "severity": "medium",
-                  "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/120"
-                },
-                {
-                  "number": 119,
-                  "package": "@isaacs/nonrecursive-glob-match",
-                  "severity": "medium",
-                  "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/119"
-                },
-                {
-                  "number": 118,
-                  "package": "minimatch",
+                  "number": 122,
+                  "package": "glob",
                   "severity": "low",
-                  "summary": "minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/118"
+                  "summary": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/122"
                 },
                 {
-                  "number": 117,
+                  "number": 121,
                   "package": "glob",
                   "severity": "medium",
-                  "summary": "Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/117"
-                },
-                {
-                  "number": 116,
-                  "package": "minimatch",
-                  "severity": "medium",
-                  "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/116"
+                  "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/121"
                 },
                 {
                   "number": 115,
@@ -9350,67 +8825,11 @@
                   "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/115"
                 },
                 {
-                  "number": 114,
-                  "package": "es-toolkit",
-                  "severity": "high",
-                  "summary": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/114"
-                },
-                {
-                  "number": 113,
-                  "package": "glob",
-                  "severity": "medium",
-                  "summary": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/113"
-                },
-                {
                   "number": 112,
                   "package": "semver",
                   "severity": "medium",
                   "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
                   "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/112"
-                },
-                {
-                  "number": 111,
-                  "package": "cross-spawn",
-                  "severity": "high",
-                  "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/111"
-                },
-                {
-                  "number": 110,
-                  "package": "minimatch",
-                  "severity": "medium",
-                  "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/110"
-                },
-                {
-                  "number": 109,
-                  "package": "cross-spawn",
-                  "severity": "high",
-                  "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/109"
-                },
-                {
-                  "number": 108,
-                  "package": "minimatch",
-                  "severity": "high",
-                  "summary": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/108"
-                },
-                {
-                  "number": 107,
-                  "package": "minimatch",
-                  "severity": "medium",
-                  "summary": "minimatch: Global pattern cache retains large expansions, enabling memory exhaustion",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/107"
-                },
-                {
-                  "number": 106,
-                  "package": "glob",
-                  "severity": "medium",
-                  "summary": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
-                  "html_url": "https://github.com/ZhongZheng782/TravelAPP/security/dependabot/106"
                 }
               ]
             },
@@ -9471,11 +8890,11 @@
               "file": "daily-llm-triage.yml",
               "path": ".github/workflows/daily-llm-triage.yml",
               "consecutive_failures": 0,
-              "recent_4_icons": "✅❌❌❌",
+              "recent_4_icons": "✅✅❌❌",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2027-01-01T10:00:50Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/TW-institutional-investment-theses/actions/runs/53122748967",
+              "latest_run_at": "2027-01-02T09:27:45Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/TW-institutional-investment-theses/actions/runs/53278409401",
               "annotations": []
             }
           ],
@@ -10309,9 +9728,9 @@
       ],
       "actions_quota": {
         "month": "2027-01",
-        "used_minutes": 188,
+        "used_minutes": 327,
         "included_minutes": 2000,
-        "usage_pct": 9.4,
+        "usage_pct": 16.4,
         "source": "billing_api",
         "source_label": "官方帳單",
         "plan": "free",
@@ -10319,15 +9738,15 @@
         "top_repos": [
           {
             "repo": "TW-institutional-research",
-            "minutes": 64
-          },
-          {
-            "repo": "YoutubeAudio.Fetch",
-            "minutes": 42
+            "minutes": 144
           },
           {
             "repo": "TW-institutional-investment-theses",
-            "minutes": 33
+            "minutes": 75
+          },
+          {
+            "repo": "YoutubeAudio.Fetch",
+            "minutes": 48
           }
         ],
         "status": "ok"
@@ -11133,8 +10552,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2027-01-02T03:14:32Z",
-              "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/53240656743",
+              "latest_run_at": "2027-01-02T11:14:48Z",
+              "latest_run_url": "https://github.com/wenchiehlee/rss2md/actions/runs/53289530411",
               "annotations": []
             }
           ],
@@ -11416,20 +10835,12 @@
           },
           "alerts": {
             "dependabot": {
-              "total": 1,
+              "total": 0,
               "critical": 0,
-              "high": 1,
+              "high": 0,
               "medium": 0,
               "low": 0,
-              "items": [
-                {
-                  "number": 1,
-                  "package": "transformers",
-                  "severity": "high",
-                  "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
-                  "html_url": "https://github.com/wenchiehlee/skills/security/dependabot/1"
-                }
-              ]
+              "items": []
             },
             "code_scanning": {
               "total": 0,
@@ -11660,9 +11071,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "push",
-              "latest_run_at": "2027-01-02T09:53:22Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53281033881",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2027-01-02T09:58:14Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53281510146",
               "annotations": []
             }
           ],
@@ -11687,9 +11098,9 @@
               "items": []
             },
             "code_scanning": {
-              "total": 5,
+              "total": 1,
               "critical": 0,
-              "high": 5,
+              "high": 1,
               "medium": 0,
               "low": 0,
               "items": [
@@ -11700,38 +11111,6 @@
                   "severity": "high",
                   "tool": "CodeQL",
                   "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/11"
-                },
-                {
-                  "number": 10,
-                  "rule_id": "js/xss-through-dom",
-                  "description": "DOM text reinterpreted as HTML",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/10"
-                },
-                {
-                  "number": 9,
-                  "rule_id": "js/xss-through-dom",
-                  "description": "DOM text reinterpreted as HTML",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/9"
-                },
-                {
-                  "number": 8,
-                  "rule_id": "js/xss-through-dom",
-                  "description": "DOM text reinterpreted as HTML",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/8"
-                },
-                {
-                  "number": 7,
-                  "rule_id": "js/xss-through-dom",
-                  "description": "DOM text reinterpreted as HTML",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/7"
                 }
               ]
             },
@@ -11888,6 +11267,19 @@
           "schedules": [
             {
               "repo": "wenchiehlee/wjlee-barco",
+              "workflow_name": "Latest blog post workflow",
+              "file": "blog-post-workflow.yml",
+              "path": ".github/workflows/blog-post-workflow.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2027-01-02T11:15:09Z",
+              "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/53289566144",
+              "annotations": []
+            },
+            {
+              "repo": "wenchiehlee/wjlee-barco",
               "workflow_name": "Latest WP activity",
               "file": "WP-post-workflow.yml",
               "path": ".github/workflows/WP-post-workflow.yml",
@@ -11897,19 +11289,6 @@
               "latest_event": "schedule",
               "latest_run_at": "2027-01-02T09:53:59Z",
               "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/53281094085",
-              "annotations": []
-            },
-            {
-              "repo": "wenchiehlee/wjlee-barco",
-              "workflow_name": "Latest blog post workflow",
-              "file": "blog-post-workflow.yml",
-              "path": ".github/workflows/blog-post-workflow.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2027-01-02T03:15:19Z",
-              "latest_run_url": "https://github.com/wenchiehlee/wjlee-barco/actions/runs/53240744827",
               "annotations": []
             }
           ],
@@ -12765,33 +12144,20 @@
           "schedules": [
             {
               "repo": "wenchiehlee-money/biztrends.TW",
-              "workflow_name": "Update Cycle Indices",
-              "file": "update_indices.yml",
-              "path": ".github/workflows/update_indices.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅",
-              "latest_conclusion": "success",
-              "latest_event": "workflow_dispatch",
-              "latest_run_at": "2027-01-02T05:41:55Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/53255573890",
-              "annotations": []
-            },
-            {
-              "repo": "wenchiehlee-money/biztrends.TW",
               "workflow_name": "Check Data Health",
               "file": "check-data-health.yml",
               "path": ".github/workflows/check-data-health.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅❌❌",
-              "latest_conclusion": "success",
+              "consecutive_failures": 1,
+              "recent_4_icons": "❌✅❌❌",
+              "latest_conclusion": "failure",
               "latest_event": "schedule",
-              "latest_run_at": "2027-01-01T11:37:12Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/53132999856",
+              "latest_run_at": "2027-01-02T10:40:55Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/53286002747",
               "annotations": [
                 {
-                  "level": "warning",
+                  "level": "failure",
                   "title": "",
-                  "message": "CSV timestamp health warning: stale=3, broken=0",
+                  "message": "Process completed with exit code 1.",
                   "job_name": "check"
                 },
                 {
@@ -12803,10 +12169,23 @@
                 {
                   "level": "failure",
                   "title": "",
-                  "message": "1452 valuation chart rows are broken or stale",
+                  "message": "994 valuation chart rows are broken or stale",
                   "job_name": "check"
                 }
               ]
+            },
+            {
+              "repo": "wenchiehlee-money/biztrends.TW",
+              "workflow_name": "Update Cycle Indices",
+              "file": "update_indices.yml",
+              "path": ".github/workflows/update_indices.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅",
+              "latest_conclusion": "success",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2027-01-02T05:41:55Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/biztrends.TW/actions/runs/53255573890",
+              "annotations": []
             },
             {
               "repo": "wenchiehlee-money/biztrends.TW",
@@ -12947,9 +12326,9 @@
               "items": []
             },
             "code_scanning": {
-              "total": 6,
+              "total": 5,
               "critical": 0,
-              "high": 4,
+              "high": 3,
               "medium": 2,
               "low": 0,
               "items": [
@@ -12960,14 +12339,6 @@
                   "severity": "high",
                   "tool": "CodeQL",
                   "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/6"
-                },
-                {
-                  "number": 5,
-                  "rule_id": "py/clear-text-logging-sensitive-data",
-                  "description": "Clear-text logging of sensitive information",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/5"
                 },
                 {
                   "number": 4,
@@ -13026,19 +12397,6 @@
           "schedules": [
             {
               "repo": "wenchiehlee-money/GoogleAlertManager",
-              "workflow_name": "Analyze Alerts",
-              "file": "analyze.yml",
-              "path": ".github/workflows/analyze.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅✅",
-              "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2027-01-02T03:57:19Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/53245052947",
-              "annotations": []
-            },
-            {
-              "repo": "wenchiehlee-money/GoogleAlertManager",
               "workflow_name": "Fetch Alerts",
               "file": "fetch.yml",
               "path": ".github/workflows/fetch.yml",
@@ -13046,8 +12404,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2027-01-02T00:31:30Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/53223342851",
+              "latest_run_at": "2027-01-02T10:02:47Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/53281994531",
               "annotations": [
                 {
                   "level": "failure",
@@ -13062,6 +12420,19 @@
                   "job_name": "fetch"
                 }
               ]
+            },
+            {
+              "repo": "wenchiehlee-money/GoogleAlertManager",
+              "workflow_name": "Analyze Alerts",
+              "file": "analyze.yml",
+              "path": ".github/workflows/analyze.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅✅✅",
+              "latest_conclusion": "success",
+              "latest_event": "schedule",
+              "latest_run_at": "2027-01-02T03:57:19Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/actions/runs/53245052947",
+              "annotations": []
             }
           ],
           "pages": {
@@ -13274,44 +12645,12 @@
               "items": []
             },
             "code_scanning": {
-              "total": 5,
+              "total": 1,
               "critical": 0,
-              "high": 4,
+              "high": 0,
               "medium": 1,
               "low": 0,
               "items": [
-                {
-                  "number": 5,
-                  "rule_id": "py/clear-text-logging-sensitive-data",
-                  "description": "Clear-text logging of sensitive information",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/5"
-                },
-                {
-                  "number": 4,
-                  "rule_id": "py/incomplete-url-substring-sanitization",
-                  "description": "Incomplete URL substring sanitization",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/4"
-                },
-                {
-                  "number": 3,
-                  "rule_id": "py/incomplete-url-substring-sanitization",
-                  "description": "Incomplete URL substring sanitization",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/3"
-                },
-                {
-                  "number": 2,
-                  "rule_id": "py/incomplete-url-substring-sanitization",
-                  "description": "Incomplete URL substring sanitization",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/2"
-                },
                 {
                   "number": 1,
                   "rule_id": "actions/missing-workflow-permissions",
@@ -13362,20 +12701,12 @@
               "items": []
             },
             "code_scanning": {
-              "total": 4,
+              "total": 1,
               "critical": 0,
-              "high": 4,
+              "high": 1,
               "medium": 0,
               "low": 0,
               "items": [
-                {
-                  "number": 4,
-                  "rule_id": "py/bad-tag-filter",
-                  "description": "Bad HTML filtering regexp",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/4"
-                },
                 {
                   "number": 3,
                   "rule_id": "py/bad-tag-filter",
@@ -13383,22 +12714,6 @@
                   "severity": "high",
                   "tool": "CodeQL",
                   "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/3"
-                },
-                {
-                  "number": 2,
-                  "rule_id": "py/bad-tag-filter",
-                  "description": "Bad HTML filtering regexp",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/2"
-                },
-                {
-                  "number": 1,
-                  "rule_id": "py/bad-tag-filter",
-                  "description": "Bad HTML filtering regexp",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/1"
                 }
               ]
             },
@@ -13475,20 +12790,12 @@
               "items": []
             },
             "code_scanning": {
-              "total": 2,
+              "total": 1,
               "critical": 0,
-              "high": 1,
+              "high": 0,
               "medium": 1,
               "low": 0,
               "items": [
-                {
-                  "number": 2,
-                  "rule_id": "py/clear-text-logging-sensitive-data",
-                  "description": "Clear-text logging of sensitive information",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/security/code-scanning/2"
-                },
                 {
                   "number": 1,
                   "rule_id": "actions/missing-workflow-permissions",
@@ -13754,29 +13061,12 @@
               "items": []
             },
             "code_scanning": {
-              "total": 2,
+              "total": 0,
               "critical": 0,
-              "high": 2,
+              "high": 0,
               "medium": 0,
               "low": 0,
-              "items": [
-                {
-                  "number": 2,
-                  "rule_id": "py/incomplete-url-substring-sanitization",
-                  "description": "Incomplete URL substring sanitization",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/skills/security/code-scanning/2"
-                },
-                {
-                  "number": 1,
-                  "rule_id": "py/incomplete-url-substring-sanitization",
-                  "description": "Incomplete URL substring sanitization",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-money/skills/security/code-scanning/1"
-                }
-              ]
+              "items": []
             },
             "malware": {
               "total": 0,
@@ -14735,9 +14025,9 @@
       ],
       "actions_quota": {
         "month": "2027-01",
-        "used_minutes": 76,
+        "used_minutes": 83,
         "included_minutes": 2000,
-        "usage_pct": 3.8,
+        "usage_pct": 4.2,
         "source": "private_runs_estimate",
         "source_label": "私庫估算",
         "plan": "free",
@@ -14745,7 +14035,7 @@
         "top_repos": [
           {
             "repo": "biztrends.TW",
-            "minutes": 49
+            "minutes": 56
           },
           {
             "repo": "TAIEX.TW",
@@ -14840,20 +14130,12 @@
               "items": []
             },
             "code_scanning": {
-              "total": 3,
+              "total": 2,
               "critical": 0,
-              "high": 1,
+              "high": 0,
               "medium": 2,
               "low": 0,
               "items": [
-                {
-                  "number": 3,
-                  "rule_id": "py/clear-text-logging-sensitive-data",
-                  "description": "Clear-text logging of sensitive information",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/3"
-                },
                 {
                   "number": 2,
                   "rule_id": "actions/missing-workflow-permissions",
@@ -14940,20 +14222,12 @@
               "items": []
             },
             "code_scanning": {
-              "total": 3,
+              "total": 2,
               "critical": 0,
-              "high": 1,
+              "high": 0,
               "medium": 2,
               "low": 0,
               "items": [
-                {
-                  "number": 3,
-                  "rule_id": "py/clear-text-logging-sensitive-data",
-                  "description": "Clear-text logging of sensitive information",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/3"
-                },
                 {
                   "number": 2,
                   "rule_id": "actions/missing-workflow-permissions",
@@ -15100,20 +14374,12 @@
               "items": []
             },
             "code_scanning": {
-              "total": 3,
+              "total": 2,
               "critical": 0,
-              "high": 1,
+              "high": 0,
               "medium": 2,
               "low": 0,
               "items": [
-                {
-                  "number": 3,
-                  "rule_id": "py/clear-text-logging-sensitive-data",
-                  "description": "Clear-text logging of sensitive information",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/3"
-                },
                 {
                   "number": 2,
                   "rule_id": "actions/missing-workflow-permissions",
@@ -15159,9 +14425,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "schedule",
-              "latest_run_at": "2027-01-02T05:28:45Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/53254273640",
+              "latest_event": "push",
+              "latest_run_at": "2027-01-02T10:43:52Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/53286303240",
               "annotations": []
             },
             {
@@ -15173,8 +14439,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "schedule",
-              "latest_run_at": "2027-01-01T11:40:17Z",
-              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/53133316240",
+              "latest_run_at": "2027-01-02T10:42:28Z",
+              "latest_run_url": "https://github.com/wenchiehlee-investment/MOPS/actions/runs/53286164910",
               "annotations": []
             },
             {
@@ -15212,20 +14478,12 @@
               "items": []
             },
             "code_scanning": {
-              "total": 2,
+              "total": 1,
               "critical": 0,
-              "high": 1,
+              "high": 0,
               "medium": 1,
               "low": 0,
               "items": [
-                {
-                  "number": 2,
-                  "rule_id": "py/clear-text-logging-sensitive-data",
-                  "description": "Clear-text logging of sensitive information",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-investment/MOPS/security/code-scanning/2"
-                },
                 {
                   "number": 1,
                   "rule_id": "actions/missing-workflow-permissions",
@@ -15303,9 +14561,9 @@
               "items": []
             },
             "code_scanning": {
-              "total": 3,
+              "total": 2,
               "critical": 0,
-              "high": 1,
+              "high": 0,
               "medium": 2,
               "low": 0,
               "items": [
@@ -15324,14 +14582,6 @@
                   "severity": "medium",
                   "tool": "CodeQL",
                   "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/2"
-                },
-                {
-                  "number": 1,
-                  "rule_id": "py/clear-text-logging-sensitive-data",
-                  "description": "Clear-text logging of sensitive information",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/1"
                 }
               ]
             },
@@ -15724,21 +14974,12 @@
               "items": []
             },
             "code_scanning": {
-              "total": 1,
+              "total": 0,
               "critical": 0,
-              "high": 1,
+              "high": 0,
               "medium": 0,
               "low": 0,
-              "items": [
-                {
-                  "number": 1,
-                  "rule_id": "py/bad-tag-filter",
-                  "description": "Bad HTML filtering regexp",
-                  "severity": "high",
-                  "tool": "CodeQL",
-                  "html_url": "https://github.com/wenchiehlee-investment/TaiwanLoanInterest/security/code-scanning/1"
-                }
-              ]
+              "items": []
             },
             "malware": {
               "total": 0,
@@ -16350,7 +15591,7 @@
   },
   "quota_telemetry": {
     "month": "2027-01",
-    "total_used_minutes": 280,
+    "total_used_minutes": 426,
     "accounts_over_warn": 0,
     "accounts_over_crit": 0
   },
@@ -17961,10 +17202,10 @@
       "kdf": "PBKDF2-SHA256",
       "iterations": 210000,
       "cipher": "AES-256-GCM",
-      "salt": "0n8I0lWew8tBOBm97fKNWQ==",
-      "iv": "yAHledJhNHr4YI9Q",
-      "ciphertext": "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",
-      "encrypted_at": "2027-01-02T10:00:30.209710+00:00"
+      "salt": "i0yYLSt2KkE9Uz4hwJFWlg==",
+      "iv": "hLmA75WpZq8uAe7S",
+      "ciphertext": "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",
+      "encrypted_at": "2027-01-02T11:38:49.041179+00:00"
     }
   }
 }
