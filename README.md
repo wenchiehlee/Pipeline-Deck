@@ -32,7 +32,7 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **268 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2027-01-02 08:28:28 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **268 個工作流程 YAML 檔案**、**27 個發布門戶（GitHub Pages 18 + Synology 9）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2027-01-02 09:15:20 UTC`）
 >
 > 🎯 **北極星核心維運指標 (North Star Quartet)**：**`268 / 82 / 0 / 0`**（**268** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **0** 個嚴重警報 · **0** 個異常警告）
 
@@ -42,13 +42,13 @@
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | [`ZhongZheng782`](https://github.com/ZhongZheng782) | 36 | 25 | **120** | 2 | 5 | **36** | 170 / 2,000 分 (8.5%) |
 | [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **69** | 9 | 29 | **6** | ≈ 8 / 2,000 分 (0.4%) |
-| [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 30 | 13 | **42** | 4 | 23 | 0 | ≈ 73 / 2,000 分 (3.6%) |
+| [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 30 | 13 | **42** | 4 | 23 | 0 | ≈ 75 / 2,000 分 (3.8%) |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 | 0 / 2,000 分（純公開） |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 | 0 / 2,000 分（純公開） |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 | 0 / 2,000 分（純公開） |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 2 | 0 | **0** | 1 | 1 | 0 | 0 / 2,000 分（純公開） |
 | [`WJLEE1020`](https://github.com/WJLEE1020) | 3 | 1 | **6** | 0 | 0 | 0 | 8 / 2,000 分 (0.4%) |
-| **全域總計** | **121** | **82** | **268 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **42 處** | **259 分（2027-01）** |
+| **全域總計** | **121** | **82** | **268 個 YAML** | **27 門戶（Pages 18 + Synology 9）** | **75 庫** | **42 處** | **261 分（2027-01）** |
 
 ---
 
@@ -89,13 +89,13 @@
 
 ### 🌐 線上發布門戶觀測 (Deployment Portals)
 
-- **門戶站點總數**：`21`（GitHub Pages `18` + Synology `3`）
+- **門戶站點總數**：`27`（GitHub Pages `18` + Synology `9`）
 - **GitHub Pages 站點數**：`18` 個
-- **🟢 正常發布門戶**：`21` 個（全部 Pages + Synology）
-- **🔴 建置異常 (`errored`)**：`0` 個
+- **🟢 正常發布門戶**：`26` 個（全部 Pages + Synology）
+- **🔴 建置異常 (`errored`)**：`1` 個
 - **⚪ 進行中/待部署 (`other`)**：`0` 個
 
-#### 🌐 線上發布站點清單（21）
+#### 🌐 線上發布站點清單（27）
 
 | # | 發布平台 | 組織 / 儲存庫 | UX 意象與定位 (UX-Deck) | 線上網址 / 部署目標 | 發布狀態 | 部署流程 | 可見性 |
 |---:|---|---|---|---|:---:|:---:|:---:|
@@ -118,9 +118,15 @@
 | 17 | GitHub Pages | [ZhongZheng782/Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | 🐿️ 採集松鼠 (`AI 相片智慧標籤`) | [https://zhongzheng782.github.io/Synology-Photo-Tagger/](https://zhongzheng782.github.io/Synology-Photo-Tagger/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
 | 18 | GitHub Pages | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | 🐋 聲波座頭鯨 (`影音 Podcast 萃取`) | [https://zhongzheng782.github.io/YoutubeAudio.Fetch/](https://zhongzheng782.github.io/YoutubeAudio.Fetch/) | 🟢 正常 (built) | `workflow` | 🌍 公開 |
 
-| 19 | Synology Web Station | [ZhongZheng782/Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | 🗄️ Synology 門戶 (`NAS Web Station`) | `/web/mail-deck/` | 🟢 正常發布 | `portal-pages-deploy.yml` | 🌍 公開 |
-| 20 | Synology Web Station | [ZhongZheng782/Photo-Deck](https://github.com/ZhongZheng782/Photo-Deck) | 🗄️ Synology 門戶 (`NAS Web Station`) | `/web/photo-deck/` | 🟢 正常發布 | `portal-pages-deploy.yml` | 🌍 公開 |
-| 21 | Synology Web Station | [ZhongZheng782/wenchiehlee.quickconnect.to](https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to) | 🗄️ Synology 門戶 (`NAS Web Station`) | `/web/` | 🟢 正常發布 | `portal-pages-deploy.yml` | 🌍 公開 |
+| 19 | Synology Web Station | [ZhongZheng782/Mail-Deck](https://github.com/ZhongZheng782/Mail-Deck) | ✉️ Mail-Deck (`NAS Web Station`) | [https://newton.tail28f10.ts.net/mail-deck/](https://newton.tail28f10.ts.net/mail-deck/) · `/web/mail-deck/` | 🟢 正常發布 | `portal-pages-deploy.yml` | 🔒 內網 |
+| 20 | Synology Web Station | [ZhongZheng782/Photo-Deck](https://github.com/ZhongZheng782/Photo-Deck) | 📷 Photo-Deck (`NAS Web Station`) | [https://newton.tail28f10.ts.net/photo-deck/](https://newton.tail28f10.ts.net/photo-deck/) · `/web/photo-deck/` | 🔴 建置異常 | `portal-pages-deploy.yml` | 🔒 內網 |
+| 21 | Synology Web Station | [ZhongZheng782/Secret-Deck](https://github.com/ZhongZheng782/Secret-Deck) | 🔑 Secret-Deck (`NAS Web Station`) | [https://newton.tail28f10.ts.net/secret-deck/](https://newton.tail28f10.ts.net/secret-deck/) · `/web/secret-deck/` | 🟢 正常發布 | `secret-deck-portal-deploy.yml` | 🔒 內網 |
+| 22 | Synology Web Station | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | 🤖 Agent-Deck (`NAS Container Manager`) | [http://llm-cli-api.tail28f10.ts.net:5001/dashboard](http://llm-cli-api.tail28f10.ts.net:5001/dashboard) · `:5001/dashboard` | 🟢 正常發布 | `deploy-dashboard.yml` | 🔒 內網 |
+| 23 | Synology Web Station | [wenchiehlee-money/biztrends.TW](https://github.com/wenchiehlee-money/biztrends.TW) | 📈 Data-Deck (`NAS Web Station`) | [https://newton.tail28f10.ts.net/data-deck/#repo=wenchiehlee-money/biztrends.TW](https://newton.tail28f10.ts.net/data-deck/#repo=wenchiehlee-money/biztrends.TW) · `/web/data-deck/` | 🟢 正常發布 | `data-deck-nas.yml` | 🔒 內網 |
+| 24 | Synology Web Station | [wenchiehlee-money/Company-Deck](https://github.com/wenchiehlee-money/Company-Deck) | 🏢 Company-Deck (`NAS Web Station`) | [https://newton.tail28f10.ts.net/company-deck/#repo=wenchiehlee-money/Company-Deck](https://newton.tail28f10.ts.net/company-deck/#repo=wenchiehlee-money/Company-Deck) · `/web/company-deck/` | 🟢 正常發布 | `data-deck-nas.yml` | 🔒 內網 |
+| 25 | Synology Web Station | [wenchiehlee-money/Theme-Deck](https://github.com/wenchiehlee-money/Theme-Deck) | 🧩 Theme-Deck (`NAS Web Station`) | [https://newton.tail28f10.ts.net/theme-deck/#repo=wenchiehlee-money/Theme-Deck](https://newton.tail28f10.ts.net/theme-deck/#repo=wenchiehlee-money/Theme-Deck) · `/web/theme-deck/` | 🟢 正常發布 | `data-deck-nas.yml` | 🔒 內網 |
+| 26 | Synology Web Station | [wenchiehlee/KOL-Deck](https://github.com/wenchiehlee/KOL-Deck) | 🎤 KOL-Deck (`NAS Web Station`) | [https://newton.tail28f10.ts.net/kol-deck/#repo=wenchiehlee/KOL-Deck](https://newton.tail28f10.ts.net/kol-deck/#repo=wenchiehlee/KOL-Deck) · `/web/kol-deck/` | 🟢 正常發布 | `data-deck-nas.yml` | 🔒 內網 |
+| 27 | Synology Web Station | [ZhongZheng782/wenchiehlee.quickconnect.to](https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to) | 🗄️ Synology 門戶 (`NAS Web Station`) | `/web/` | 🟢 正常發布 | `portal-pages-deploy.yml` | 🔒 內網 |
 
 
 ---
