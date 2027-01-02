@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "712350113f6bc3cebbe1ab54b844528ea66ae197f2f4ebdd4acd89bd1678b19e",
+  "version": "8d595aa0e27630ed6ead62632a2a4dcabcb48fa87c889b7ed533461bb6400e5e",
   "scope": "public",
   "families": [
     {
@@ -74,7 +74,7 @@
             },
             {
               "label": "資安防護 & 警報",
-              "value": "75 庫防護 · 35 處待處置"
+              "value": "75 庫防護 · 42 處待處置"
             }
           ],
           "as_of": "2027-01-02"
@@ -132,6 +132,13 @@
             }
           ],
           "as_of": "2026-12-29"
+        },
+        {
+          "id": "Agent-Deck",
+          "icon": "🤖",
+          "status": "live",
+          "portal": "http://llm-cli-api.tail28f10.ts.net:5001/dashboard",
+          "repo": "https://github.com/ZhongZheng782/Llm-Cli-APIServer"
         }
       ]
     },
