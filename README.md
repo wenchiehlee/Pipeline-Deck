@@ -24,7 +24,6 @@
 | Pipeline-Deck | DevOps | [Portal](https://wenchiehlee.github.io/Pipeline-Deck/) · [Repo](https://github.com/wenchiehlee/Pipeline-Deck) |
 | Llm-Deck | DevOps | [Portal](https://wenchiehlee.github.io/llm/) · [Repo](https://github.com/wenchiehlee/llm) |
 | Docker-Deck | DevOps | [Portal](https://wenchiehlee.github.io/dockers/) · [Repo](https://github.com/wenchiehlee/dockers) |
-| Data-Deck | Investment | [授權入口](https://wenchiehlee.github.io/Pipeline-Deck/#data-deck) |
 
 <!-- DECK_END -->
 
@@ -33,7 +32,7 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **268 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2027-01-02 06:14:58 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **268 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2027-01-02 08:28:28 UTC`）
 >
 > 🎯 **北極星核心維運指標 (North Star Quartet)**：**`268 / 82 / 0 / 0`**（**268** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **0** 個嚴重警報 · **0** 個異常警告）
 
@@ -41,15 +40,15 @@
 
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 | 本月 Actions 額度 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 36 | 25 | **120** | 2 | 5 | **36** | 153 / 2,000 分 (7.6%) |
+| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 36 | 25 | **120** | 2 | 5 | **36** | 170 / 2,000 分 (8.5%) |
 | [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **69** | 9 | 29 | **6** | ≈ 8 / 2,000 分 (0.4%) |
-| [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 30 | 13 | **42** | 4 | 23 | 0 | ≈ 68 / 2,000 分 (3.4%) |
+| [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 30 | 13 | **42** | 4 | 23 | 0 | ≈ 73 / 2,000 分 (3.6%) |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 | 0 / 2,000 分（純公開） |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 | 0 / 2,000 分（純公開） |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 | 0 / 2,000 分（純公開） |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 2 | 0 | **0** | 1 | 1 | 0 | 0 / 2,000 分（純公開） |
 | [`WJLEE1020`](https://github.com/WJLEE1020) | 3 | 1 | **6** | 0 | 0 | 0 | 8 / 2,000 分 (0.4%) |
-| **全域總計** | **121** | **82** | **268 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **42 處** | **237 分（2027-01）** |
+| **全域總計** | **121** | **82** | **268 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **42 處** | **259 分（2027-01）** |
 
 ---
 
@@ -71,12 +70,12 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`30` 筆，影響 `13` 個儲存庫 / `20` 個排程工作流程
+- **腳本執行告警／失敗**：`14` 筆，影響 `6` 個儲存庫 / `6` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | ⚠️ warning | Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version. | 18 | 9 |
-| 2 | 🔴 failure | Process completed with exit code 1. | 4 | 3 |
+| 1 | 🔴 failure | Process completed with exit code 1. | 4 | 3 |
+| 2 | ⚠️ warning | Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version. | 2 | 2 |
 | 3 | 🔴 failure | 1452 valuation chart rows are broken or stale | 1 | 1 |
 | 4 | 🔴 failure | Bad credentials - https://docs.github.com/rest | 1 | 1 |
 | 5 | ⚠️ warning | CSV timestamp health warning: stale=3, broken=0 | 1 | 1 |
