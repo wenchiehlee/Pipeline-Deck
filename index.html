@@ -1808,16 +1808,21 @@ function render(){
        (domain.value && !domains(r).includes(domain.value)) ||
        (life.value && life.value!==r.lifecycle) ||
        (statusFilter.value && statusFilter.value!==r.status)) continue;
-    const base='https://github.com/'+r.repo;
+    const parts=/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(r.repo)?r.repo.split('/'):null;
+    const safePath=parts?encodeURIComponent(parts[0])+'/'+encodeURIComponent(parts[1]):'';
     const tr=add(body,'tr'),name=add(tr,'td');
-    add(name,'a',r.repo).href=base;
+    if(safePath) add(name,'a',r.repo).setAttribute('href',new URL(safePath,'https://github.com/').href);
+    else add(name,'span',r.repo);
     add(name,'div',domains(r).join(' / ') + (r.lifecycle==='Non-archived' ? '' : ' · '+r.lifecycle),'docnote');
     add(tr,'td',r.status).style.color=colors[r.status];
     const exempt=r.status==='Exempt';
     for(const i of [0,1,3,5]){
       const v=r.checks[i], cell=add(tr,'td');
       const mark=exempt?'—':v===true?'✓':v===false?'✗':'?';
-      if(v && (i===0||i===3)) add(cell,'a',mark+' 開啟').href=base+'/blob/HEAD/'+labels[i]+'.md';
+      if(v && safePath && (i===0||i===3)){
+        const docFile=i===0?'README.md':'MASTER_INDEX.md';
+        add(cell,'a',mark+' 開啟').setAttribute('href',new URL(safePath+'/blob/HEAD/'+docFile,'https://github.com/').href);
+      }
       else cell.textContent=mark;
       cell.style.color=v?colors.Ready:v===false?colors.Missing:colors.Unknown;
     }

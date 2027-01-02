@@ -609,7 +609,7 @@ def _job_os_multiplier(jobs: list) -> int:
     return max(mults) if mults else 1
 
 
-def _estimate_private_repo_minutes(session, full_name: str, month_start: str, max_pages: int = 10) -> int:
+def _estimate_billable_repo_minutes(session, full_name: str, month_start: str, max_pages: int = 10) -> int:
     """Estimate current-month billable GitHub-hosted minutes for a private repo."""
     runs = []
     for page in range(1, max_pages + 1):
@@ -671,7 +671,7 @@ def fetch_org_actions_quota(
     now = now or datetime.now(timezone.utc)
     month_str = now.strftime("%Y-%m")
     month_start = now.strftime("%Y-%m-01")
-    private_action_repos = [
+    billable_action_repos = [
         r for r in org_repos
         if r.get("is_private") and r.get("workflow_count", 0) > 0
     ]
@@ -714,13 +714,13 @@ def fetch_org_actions_quota(
                         included_minutes,
                         month_str,
                         plan_name,
-                        len(private_action_repos),
+                        len(billable_action_repos),
                     )
         except Exception:
             pass
 
     # Fallback: public-only accounts have 0 billable Actions minutes
-    if not private_action_repos:
+    if not billable_action_repos:
         return {
             "month": month_str,
             "used_minutes": 0,
@@ -736,10 +736,10 @@ def fetch_org_actions_quota(
 
     # Fallback: estimate current-month GitHub-hosted minutes from private repo runs
     by_repo = {}
-    for repo in private_action_repos:
+    for repo in billable_action_repos:
         full_name = repo["full_name"]
         try:
-            mins = _estimate_private_repo_minutes(org_session, full_name, month_start)
+            mins = _estimate_billable_repo_minutes(org_session, full_name, month_start)
         except Exception:
             mins = 0
         if mins > 0:
@@ -759,7 +759,7 @@ def fetch_org_actions_quota(
         "source": "private_runs_estimate",
         "source_label": "私庫估算",
         "plan": plan_name,
-        "private_actions_repos": len(private_action_repos),
+        "private_actions_repos": len(billable_action_repos),
         "top_repos": top_repos,
         "status": _quota_status(usage_pct),
     }
