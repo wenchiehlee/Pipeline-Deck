@@ -32,7 +32,7 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **268 個工作流程 YAML 檔案**、**27 個發布門戶（GitHub Pages 18 + Synology 9）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2027-01-02 09:56:21 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **268 個工作流程 YAML 檔案**、**27 個發布門戶（GitHub Pages 18 + Synology 9）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2027-01-02 10:00:30 UTC`）
 >
 > 🎯 **北極星核心維運指標 (North Star Quartet)**：**`268 / 82 / 0 / 1`**（**268** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **0** 個嚴重警報 · **1** 個異常警告）
 
@@ -41,14 +41,14 @@
 | 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 | 本月 Actions 額度 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | [`ZhongZheng782`](https://github.com/ZhongZheng782) | 36 | 25 | **120** | 2 | 5 | **60** | 188 / 2,000 分 (9.4%) |
-| [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **69** | 9 | 29 | **68** | ≈ 8 / 2,000 分 (0.4%) |
+| [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **69** | 9 | 29 | **61** | ≈ 8 / 2,000 分 (0.4%) |
 | [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 30 | 13 | **42** | 4 | 23 | **26** | ≈ 76 / 2,000 分 (3.8%) |
 | [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | **23** | 0 / 2,000 分（純公開） |
 | [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 | 0 / 2,000 分（純公開） |
 | [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 | 0 / 2,000 分（純公開） |
 | [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 2 | 0 | **0** | 1 | 1 | 0 | 0 / 2,000 分（純公開） |
 | [`WJLEE1020`](https://github.com/WJLEE1020) | 3 | 1 | **6** | 0 | 0 | 0 | 8 / 2,000 分 (0.4%) |
-| **全域總計** | **121** | **82** | **268 個 YAML** | **27 門戶（Pages 18 + Synology 9）** | **75 庫** | **177 處** | **280 分（2027-01）** |
+| **全域總計** | **121** | **82** | **268 個 YAML** | **27 門戶（Pages 18 + Synology 9）** | **75 庫** | **170 處** | **280 分（2027-01）** |
 
 ---
 
@@ -142,7 +142,7 @@
 - **Dependabot 自動安全修正**：`121` 個儲存庫啟用（Public `75 / 75` · Private `46 / 46`）
 - **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`43 / 43` Private 庫已覆蓋（秘密外洩 `1` 處 · Trivy 高/危漏洞 `3` Crit / `9` High · 設定風險 `19` 處）
 - **Dependabot 待修復警報**：`37` 處（🔴 0 嚴重 · 🟠 12 高度 · 🟡 19 中度 · 🔵 6 低度）
-- **CodeQL 代碼品質與安全漏洞**：`140` 處（🔴 3 嚴重 · 🟠 36 高度 · 🟡 101 中度 · 🔵 0 低度）
+- **CodeQL 代碼品質與安全漏洞**：`133` 處（🔴 0 嚴重 · 🟠 36 高度 · 🟡 97 中度 · 🔵 0 低度）
 - **惡意代碼與外洩警報 (Malware / Leaks)**：`0` 處
 
 #### ⚠️ 待處置資安警報與代碼品質儲存庫清單
@@ -153,51 +153,50 @@
 | 2 | [ZhongZheng782/Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | 0 | **17** | 0 | `🔴 0 · 🟠 3 · 🟡 14 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/Synology-Photo-Tagger/security) |
 | 3 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **15** | 0 | 0 | `🔴 0 · 🟠 4 · 🟡 10 · 🔵 1` | [Security ↗](https://github.com/ZhongZheng782/TravelAPP/security) |
 | 4 | [wenchiehlee/GoogleSearch.Factset](https://github.com/wenchiehlee/GoogleSearch.Factset) | 0 | **11** | 0 | `🔴 0 · 🟠 4 · 🟡 7 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/GoogleSearch.Factset/security) |
-| 5 | [wenchiehlee/mcp-cli](https://github.com/wenchiehlee/mcp-cli) | 0 | **7** | 0 | `🔴 3 · 🟠 0 · 🟡 4 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/mcp-cli/security) |
-| 6 | [wenchiehlee-money/InvestorConference](https://github.com/wenchiehlee-money/InvestorConference) | 0 | **6** | 0 | `🔴 0 · 🟠 4 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/InvestorConference/security) |
-| 7 | [wenchiehlee-money/Facebook.Fetch](https://github.com/wenchiehlee-money/Facebook.Fetch) | 0 | **5** | 0 | `🔴 0 · 🟠 4 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/Facebook.Fetch/security) |
-| 8 | [wenchiehlee/Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | 0 | **5** | 0 | `🔴 0 · 🟠 5 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Pipeline-Deck/security) |
-| 9 | [wenchiehlee/wenchiehlee.github.io](https://github.com/wenchiehlee/wenchiehlee.github.io) | 0 | **5** | 0 | `🔴 0 · 🟠 0 · 🟡 5 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/wenchiehlee.github.io/security) |
-| 10 | [wenchiehlee-investment/GoodInfo.Test](https://github.com/wenchiehlee-investment/GoodInfo.Test) | 0 | **4** | 0 | `🔴 0 · 🟠 1 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/GoodInfo.Test/security) |
-| 11 | [wenchiehlee-money/diagram-design](https://github.com/wenchiehlee-money/diagram-design) | 0 | **4** | 0 | `🔴 0 · 🟠 4 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/diagram-design/security) |
-| 12 | [wenchiehlee-investment/ConceptStocks](https://github.com/wenchiehlee-investment/ConceptStocks) | 0 | **3** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/ConceptStocks/security) |
-| 13 | [wenchiehlee-investment/ic.tpex.org.tw](https://github.com/wenchiehlee-investment/ic.tpex.org.tw) | 0 | **3** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security) |
-| 14 | [wenchiehlee-investment/InvestorEvents](https://github.com/wenchiehlee-investment/InvestorEvents) | 0 | **3** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/InvestorEvents/security) |
-| 15 | [wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo](https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo) | 0 | **3** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security) |
-| 16 | [wenchiehlee-money/GoogleAlertManager](https://github.com/wenchiehlee-money/GoogleAlertManager) | 0 | **3** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/GoogleAlertManager/security) |
-| 17 | [wenchiehlee/mkdocs-investment](https://github.com/wenchiehlee/mkdocs-investment) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/mkdocs-investment/security) |
-| 18 | [wenchiehlee/mkdocs-life](https://github.com/wenchiehlee/mkdocs-life) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/mkdocs-life/security) |
-| 19 | [wenchiehlee/Python-Actions.OpenAI](https://github.com/wenchiehlee/Python-Actions.OpenAI) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python-Actions.OpenAI/security) |
-| 20 | [wenchiehlee/Python-Actions.OpenAPI](https://github.com/wenchiehlee/Python-Actions.OpenAPI) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python-Actions.OpenAPI/security) |
-| 21 | [wenchiehlee/Python-Actions.PER](https://github.com/wenchiehlee/Python-Actions.PER) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python-Actions.PER/security) |
-| 22 | [wenchiehlee/rss2md](https://github.com/wenchiehlee/rss2md) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/rss2md/security) |
-| 23 | [wenchiehlee/Selenium-Actions.Auction](https://github.com/wenchiehlee/Selenium-Actions.Auction) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Selenium-Actions.Auction/security) |
-| 24 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/security) |
-| 25 | [wenchiehlee/twstock](https://github.com/wenchiehlee/twstock) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/twstock/security) |
-| 26 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | **1** | **2** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security) |
-| 27 | [wenchiehlee-investment/MarketCostDistribution](https://github.com/wenchiehlee-investment/MarketCostDistribution) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/MarketCostDistribution/security) |
-| 28 | [wenchiehlee-investment/MOPS](https://github.com/wenchiehlee-investment/MOPS) | 0 | **2** | 0 | `🔴 0 · 🟠 1 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/MOPS/security) |
-| 29 | [wenchiehlee-money/AI-Benchmark](https://github.com/wenchiehlee-money/AI-Benchmark) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/AI-Benchmark/security) |
-| 30 | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | 0 | **2** | 0 | `🔴 0 · 🟠 1 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/My-TW-Coverage/security) |
-| 31 | [wenchiehlee-money/skills](https://github.com/wenchiehlee-money/skills) | 0 | **2** | 0 | `🔴 0 · 🟠 2 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/skills/security) |
-| 32 | [wenchiehlee/AI-Benchmark](https://github.com/wenchiehlee/AI-Benchmark) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/AI-Benchmark/security) |
-| 33 | [wenchiehlee/GoPublic](https://github.com/wenchiehlee/GoPublic) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/GoPublic/security) |
-| 34 | [wenchiehlee/mkdocs](https://github.com/wenchiehlee/mkdocs) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/mkdocs/security) |
-| 35 | [wenchiehlee/Python-Actions.FinMind](https://github.com/wenchiehlee/Python-Actions.FinMind) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python-Actions.FinMind/security) |
-| 36 | [wenchiehlee/wjlee-barco](https://github.com/wenchiehlee/wjlee-barco) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/wjlee-barco/security) |
-| 37 | [ZhongZheng782/Win11](https://github.com/ZhongZheng782/Win11) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/Win11/security) |
-| 38 | [ZhongZheng782/Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/Yahoo.Finance/security) |
-| 39 | [wenchiehlee-investment/poorstock](https://github.com/wenchiehlee-investment/poorstock) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/poorstock/security) |
-| 40 | [wenchiehlee-investment/TaiwanHouse](https://github.com/wenchiehlee-investment/TaiwanHouse) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/TaiwanHouse/security) |
-| 41 | [wenchiehlee-investment/TaiwanLoanInterest](https://github.com/wenchiehlee-investment/TaiwanLoanInterest) | 0 | **1** | 0 | `🔴 0 · 🟠 1 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/TaiwanLoanInterest/security) |
-| 42 | [wenchiehlee-money/TaiwanLifeInsurance](https://github.com/wenchiehlee-money/TaiwanLifeInsurance) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/TaiwanLifeInsurance/security) |
-| 43 | [wenchiehlee-money/VIX](https://github.com/wenchiehlee-money/VIX) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/VIX/security) |
-| 44 | [wenchiehlee/Python-Actions.ChatGPTAutomation](https://github.com/wenchiehlee/Python-Actions.ChatGPTAutomation) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python-Actions.ChatGPTAutomation/security) |
-| 45 | [wenchiehlee/Python.TWSE-History](https://github.com/wenchiehlee/Python.TWSE-History) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python.TWSE-History/security) |
-| 46 | [wenchiehlee/skills](https://github.com/wenchiehlee/skills) | **1** | 0 | 0 | `🔴 0 · 🟠 1 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/skills/security) |
-| 47 | [ZhongZheng782/GoPublic](https://github.com/ZhongZheng782/GoPublic) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/GoPublic/security) |
-| 48 | [ZhongZheng782/TW-institutional-investment-theses](https://github.com/ZhongZheng782/TW-institutional-investment-theses) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TW-institutional-investment-theses/security) |
-| 49 | [ZhongZheng782/TW-institutional-research](https://github.com/ZhongZheng782/TW-institutional-research) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TW-institutional-research/security) |
+| 5 | [wenchiehlee-money/InvestorConference](https://github.com/wenchiehlee-money/InvestorConference) | 0 | **6** | 0 | `🔴 0 · 🟠 4 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/InvestorConference/security) |
+| 6 | [wenchiehlee-money/Facebook.Fetch](https://github.com/wenchiehlee-money/Facebook.Fetch) | 0 | **5** | 0 | `🔴 0 · 🟠 4 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/Facebook.Fetch/security) |
+| 7 | [wenchiehlee/Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | 0 | **5** | 0 | `🔴 0 · 🟠 5 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Pipeline-Deck/security) |
+| 8 | [wenchiehlee/wenchiehlee.github.io](https://github.com/wenchiehlee/wenchiehlee.github.io) | 0 | **5** | 0 | `🔴 0 · 🟠 0 · 🟡 5 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/wenchiehlee.github.io/security) |
+| 9 | [wenchiehlee-investment/GoodInfo.Test](https://github.com/wenchiehlee-investment/GoodInfo.Test) | 0 | **4** | 0 | `🔴 0 · 🟠 1 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/GoodInfo.Test/security) |
+| 10 | [wenchiehlee-money/diagram-design](https://github.com/wenchiehlee-money/diagram-design) | 0 | **4** | 0 | `🔴 0 · 🟠 4 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/diagram-design/security) |
+| 11 | [wenchiehlee-investment/ConceptStocks](https://github.com/wenchiehlee-investment/ConceptStocks) | 0 | **3** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/ConceptStocks/security) |
+| 12 | [wenchiehlee-investment/ic.tpex.org.tw](https://github.com/wenchiehlee-investment/ic.tpex.org.tw) | 0 | **3** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security) |
+| 13 | [wenchiehlee-investment/InvestorEvents](https://github.com/wenchiehlee-investment/InvestorEvents) | 0 | **3** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/InvestorEvents/security) |
+| 14 | [wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo](https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo) | 0 | **3** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security) |
+| 15 | [wenchiehlee-money/GoogleAlertManager](https://github.com/wenchiehlee-money/GoogleAlertManager) | 0 | **3** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/GoogleAlertManager/security) |
+| 16 | [wenchiehlee/mkdocs-investment](https://github.com/wenchiehlee/mkdocs-investment) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/mkdocs-investment/security) |
+| 17 | [wenchiehlee/mkdocs-life](https://github.com/wenchiehlee/mkdocs-life) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/mkdocs-life/security) |
+| 18 | [wenchiehlee/Python-Actions.OpenAI](https://github.com/wenchiehlee/Python-Actions.OpenAI) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python-Actions.OpenAI/security) |
+| 19 | [wenchiehlee/Python-Actions.OpenAPI](https://github.com/wenchiehlee/Python-Actions.OpenAPI) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python-Actions.OpenAPI/security) |
+| 20 | [wenchiehlee/Python-Actions.PER](https://github.com/wenchiehlee/Python-Actions.PER) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python-Actions.PER/security) |
+| 21 | [wenchiehlee/rss2md](https://github.com/wenchiehlee/rss2md) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/rss2md/security) |
+| 22 | [wenchiehlee/Selenium-Actions.Auction](https://github.com/wenchiehlee/Selenium-Actions.Auction) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Selenium-Actions.Auction/security) |
+| 23 | [wenchiehlee/Selenium-Actions.IPO](https://github.com/wenchiehlee/Selenium-Actions.IPO) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Selenium-Actions.IPO/security) |
+| 24 | [wenchiehlee/twstock](https://github.com/wenchiehlee/twstock) | 0 | **3** | 0 | `🔴 0 · 🟠 0 · 🟡 3 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/twstock/security) |
+| 25 | [ZhongZheng782/YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | **1** | **2** | 0 | `🔴 0 · 🟠 1 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security) |
+| 26 | [wenchiehlee-investment/MarketCostDistribution](https://github.com/wenchiehlee-investment/MarketCostDistribution) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/MarketCostDistribution/security) |
+| 27 | [wenchiehlee-investment/MOPS](https://github.com/wenchiehlee-investment/MOPS) | 0 | **2** | 0 | `🔴 0 · 🟠 1 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/MOPS/security) |
+| 28 | [wenchiehlee-money/AI-Benchmark](https://github.com/wenchiehlee-money/AI-Benchmark) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/AI-Benchmark/security) |
+| 29 | [wenchiehlee-money/My-TW-Coverage](https://github.com/wenchiehlee-money/My-TW-Coverage) | 0 | **2** | 0 | `🔴 0 · 🟠 1 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/My-TW-Coverage/security) |
+| 30 | [wenchiehlee-money/skills](https://github.com/wenchiehlee-money/skills) | 0 | **2** | 0 | `🔴 0 · 🟠 2 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/skills/security) |
+| 31 | [wenchiehlee/AI-Benchmark](https://github.com/wenchiehlee/AI-Benchmark) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/AI-Benchmark/security) |
+| 32 | [wenchiehlee/GoPublic](https://github.com/wenchiehlee/GoPublic) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/GoPublic/security) |
+| 33 | [wenchiehlee/mkdocs](https://github.com/wenchiehlee/mkdocs) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/mkdocs/security) |
+| 34 | [wenchiehlee/Python-Actions.FinMind](https://github.com/wenchiehlee/Python-Actions.FinMind) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python-Actions.FinMind/security) |
+| 35 | [wenchiehlee/wjlee-barco](https://github.com/wenchiehlee/wjlee-barco) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/wjlee-barco/security) |
+| 36 | [ZhongZheng782/Win11](https://github.com/ZhongZheng782/Win11) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/Win11/security) |
+| 37 | [ZhongZheng782/Yahoo.Finance](https://github.com/ZhongZheng782/Yahoo.Finance) | 0 | **2** | 0 | `🔴 0 · 🟠 0 · 🟡 2 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/Yahoo.Finance/security) |
+| 38 | [wenchiehlee-investment/poorstock](https://github.com/wenchiehlee-investment/poorstock) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/poorstock/security) |
+| 39 | [wenchiehlee-investment/TaiwanHouse](https://github.com/wenchiehlee-investment/TaiwanHouse) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/TaiwanHouse/security) |
+| 40 | [wenchiehlee-investment/TaiwanLoanInterest](https://github.com/wenchiehlee-investment/TaiwanLoanInterest) | 0 | **1** | 0 | `🔴 0 · 🟠 1 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-investment/TaiwanLoanInterest/security) |
+| 41 | [wenchiehlee-money/TaiwanLifeInsurance](https://github.com/wenchiehlee-money/TaiwanLifeInsurance) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/TaiwanLifeInsurance/security) |
+| 42 | [wenchiehlee-money/VIX](https://github.com/wenchiehlee-money/VIX) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee-money/VIX/security) |
+| 43 | [wenchiehlee/Python-Actions.ChatGPTAutomation](https://github.com/wenchiehlee/Python-Actions.ChatGPTAutomation) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python-Actions.ChatGPTAutomation/security) |
+| 44 | [wenchiehlee/Python.TWSE-History](https://github.com/wenchiehlee/Python.TWSE-History) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Python.TWSE-History/security) |
+| 45 | [wenchiehlee/skills](https://github.com/wenchiehlee/skills) | **1** | 0 | 0 | `🔴 0 · 🟠 1 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/skills/security) |
+| 46 | [ZhongZheng782/GoPublic](https://github.com/ZhongZheng782/GoPublic) | 0 | **1** | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/GoPublic/security) |
+| 47 | [ZhongZheng782/TW-institutional-investment-theses](https://github.com/ZhongZheng782/TW-institutional-investment-theses) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TW-institutional-investment-theses/security) |
+| 48 | [ZhongZheng782/TW-institutional-research](https://github.com/ZhongZheng782/TW-institutional-research) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TW-institutional-research/security) |
 
 #### 🔒 Private 庫資安審查（SecureRepoGuard · Gitleaks + Trivy · 43/43 庫已掃描）
 
@@ -260,7 +259,7 @@
 | 1 | [GoogleSearch.Factset](https://github.com/wenchiehlee/GoogleSearch.Factset) | **7** | - | 🛡️ 啟用 | ⚠️ **11** | `Actions-process.yaml`, `Actions-quarantine-files.yaml`, `Actions-search.yaml`, `Actions-update-lists.yaml`, `sync-to-Analyzer.yml`, `sync-to-biztrends.yml`, `sync-up-配置檔案.yml` |
 | 2 | [mkdocs-investment](https://github.com/wenchiehlee/mkdocs-investment) | **4** | [🟢 built](https://wenchiehlee.github.io/mkdocs-investment/) | 🛡️ 啟用 | ⚠️ **3** | `deploy-pages.yml`, `mkdocs-deploy-gh-pages.yml`, `sync-up-名單清單.yml`, `sync-up-配置檔案.yml` |
 | 3 | [mkdocs-life](https://github.com/wenchiehlee/mkdocs-life) | **4** | [🟢 built](https://wenchiehlee.github.io/mkdocs-life/) | 🛡️ 啟用 | ⚠️ **3** | `deploy-pages.yml`, `mkdocs-deploy-gh-pages.yml`, `sync-up-名單清單.yml`, `sync-up-配置檔案.yml` |
-| 4 | [mcp-cli](https://github.com/wenchiehlee/mcp-cli) | **3** | - | 🛡️ 啟用 | ⚠️ **7** | `ci.yml`, `npm-publish.yml`, `release.yml` |
+| 4 | [mcp-cli](https://github.com/wenchiehlee/mcp-cli) | **3** | - | 🛡️ 啟用 | 0 | `ci.yml`, `npm-publish.yml`, `release.yml` |
 | 5 | [mkdocs](https://github.com/wenchiehlee/mkdocs) | **3** | [🟢 built](https://wenchiehlee.github.io/mkdocs/) | 🛡️ 啟用 | ⚠️ **2** | `deploy-pages.yml`, `sync-up-名單清單.yml`, `sync-up-配置檔案.yml` |
 | 6 | [Python-Actions.FinMind](https://github.com/wenchiehlee/Python-Actions.FinMind) | **3** | - | 🛡️ 啟用 | ⚠️ **2** | `daily-finmind-status.yml`, `sync-to-biztrends.yml`, `sync-up-配置檔案.yml` |
 | 7 | [Python-Actions.OpenAI](https://github.com/wenchiehlee/Python-Actions.OpenAI) | **3** | - | 🛡️ 啟用 | ⚠️ **3** | `Actions.yaml`, `sync-up-名單清單.yml`, `sync-up-配置檔案.yml` |
