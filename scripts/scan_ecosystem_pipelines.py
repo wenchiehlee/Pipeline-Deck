@@ -18,6 +18,7 @@ Outputs:
 import os
 import sys
 import json
+import math
 import base64
 import shutil
 import subprocess
@@ -26,6 +27,13 @@ from pathlib import Path
 from urllib.parse import quote
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
+
+PLAN_INCLUDED_MINUTES = {
+    "free": 2000,
+    "pro": 3000,
+    "team": 3000,
+    "enterprise": 50000,
+}
 
 TARGET_ORGS = [
     "ZhongZheng782",
@@ -526,6 +534,229 @@ def portal_status_counts(pg: dict) -> dict[str, int]:
     }
 
 
+def _quota_status(usage_pct: float) -> str:
+    if usage_pct >= 90.0:
+        return "crit"
+    if usage_pct >= 75.0:
+        return "warn"
+    return "ok"
+
+
+def _parse_billing_usage_items(
+    usage_items: list,
+    included_minutes: int,
+    month_str: str,
+    plan_name: str,
+    private_actions_repos: int,
+) -> dict:
+    total_mins = 0.0
+    by_repo = {}
+    for item in usage_items or []:
+        if str(item.get("product", "")).lower() != "actions":
+            continue
+        if str(item.get("unitType", "")).lower() != "minutes":
+            continue
+        qty = float(item.get("quantity") or 0.0)
+        if qty <= 0:
+            continue
+        total_mins += qty
+        rname = item.get("repositoryName") or ""
+        if rname:
+            by_repo[rname] = by_repo.get(rname, 0.0) + qty
+
+    used_int = int(round(total_mins))
+    usage_pct = round(used_int / included_minutes * 100, 1) if included_minutes > 0 else 0.0
+    top_repos = [
+        {"repo": name, "minutes": int(round(mins))}
+        for name, mins in sorted(by_repo.items(), key=lambda kv: (-kv[1], kv[0]))[:3]
+    ]
+    return {
+        "month": month_str,
+        "used_minutes": used_int,
+        "included_minutes": included_minutes,
+        "usage_pct": usage_pct,
+        "source": "billing_api",
+        "source_label": "官方帳單",
+        "plan": plan_name,
+        "private_actions_repos": private_actions_repos,
+        "top_repos": top_repos,
+        "status": _quota_status(usage_pct),
+    }
+
+
+def _job_os_multiplier(jobs: list) -> int:
+    """Infer GitHub Actions billing multiplier from job labels (0 for self-hosted)."""
+    mults = []
+    for job in jobs or []:
+        labels = [str(l).lower() for l in (job.get("labels") or [])]
+        runner_name = str(job.get("runner_name") or "").lower()
+        if any("self-hosted" in l for l in labels) or "self-hosted" in runner_name:
+            mults.append(0)
+        elif any("macos" in l for l in labels):
+            mults.append(10)
+        elif any("windows" in l for l in labels):
+            mults.append(2)
+        else:
+            mults.append(1)
+    return max(mults) if mults else 1
+
+
+def _estimate_private_repo_minutes(session, full_name: str, month_start: str, max_pages: int = 10) -> int:
+    """Estimate current-month billable GitHub-hosted minutes for a private repo."""
+    runs = []
+    for page in range(1, max_pages + 1):
+        resp = session.get(
+            f"https://api.github.com/repos/{full_name}/actions/runs"
+            f"?created=%3E%3D{month_start}&status=completed&per_page=100&page={page}"
+        )
+        if resp.status_code != 200:
+            break
+        batch = resp.json().get("workflow_runs", [])
+        runs.extend(batch)
+        if len(batch) < 100:
+            break
+
+    wf_mult_cache = {}
+    total_mins = 0
+    for run in runs:
+        if run.get("conclusion") == "skipped":
+            continue
+        wf_key = run.get("path") or str(run.get("workflow_id") or "")
+        if wf_key not in wf_mult_cache:
+            jobs_resp = session.get(
+                f"https://api.github.com/repos/{full_name}/actions/runs/{run['id']}/jobs?per_page=30"
+            )
+            jobs = jobs_resp.json().get("jobs", []) if jobs_resp.status_code == 200 else []
+            wf_mult_cache[wf_key] = _job_os_multiplier(jobs)
+        mult = wf_mult_cache[wf_key]
+        if mult == 0:
+            continue
+        start_s = run.get("run_started_at") or run.get("created_at")
+        end_s = run.get("updated_at")
+        if not start_s or not end_s:
+            continue
+        try:
+            start_dt = datetime.fromisoformat(start_s.replace("Z", "+00:00"))
+            end_dt = datetime.fromisoformat(end_s.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        secs = (end_dt - start_dt).total_seconds()
+        if secs <= 0:
+            continue
+        total_mins += max(1, math.ceil(secs / 60.0)) * mult
+    return total_mins
+
+
+def fetch_org_actions_quota(
+    org_session,
+    fallback_session,
+    org: str,
+    org_repos: list,
+    now: datetime = None,
+) -> dict:
+    """Collect current-month Actions minutes for an org or personal account.
+
+    1. Tries GitHub's official Enhanced Billing Usage API (/orgs/... or /users/...).
+    2. Falls back to estimating GitHub-hosted runs on private repos when personal PATs
+       lack the `user` billing scope (or reports 0 min immediately when public-only).
+    """
+    now = now or datetime.now(timezone.utc)
+    month_str = now.strftime("%Y-%m")
+    month_start = now.strftime("%Y-%m-01")
+    private_action_repos = [
+        r for r in org_repos
+        if r.get("is_private") and r.get("workflow_count", 0) > 0
+    ]
+
+    # Detect account type & plan name
+    account_type = "User"
+    plan_name = "free"
+    sessions_to_try = [org_session]
+    if fallback_session is not None and fallback_session is not org_session:
+        sessions_to_try.append(fallback_session)
+
+    for sess in sessions_to_try:
+        try:
+            resp = sess.get(f"https://api.github.com/orgs/{org}")
+            if resp.status_code == 200:
+                org_meta = resp.json()
+                account_type = org_meta.get("type", "Organization")
+                p = (org_meta.get("plan") or {}).get("name")
+                if p:
+                    plan_name = str(p).lower()
+                break
+        except Exception:
+            pass
+
+    included_minutes = PLAN_INCLUDED_MINUTES.get(plan_name, 2000)
+    prefix = "orgs" if account_type == "Organization" else "users"
+    usage_url = (
+        f"https://api.github.com/{prefix}/{org}/settings/billing/usage"
+        f"?year={now.year}&month={now.month}"
+    )
+
+    for sess in sessions_to_try:
+        try:
+            resp = sess.get(usage_url)
+            if resp.status_code == 200:
+                payload = resp.json()
+                if "usageItems" in payload:
+                    return _parse_billing_usage_items(
+                        payload.get("usageItems", []),
+                        included_minutes,
+                        month_str,
+                        plan_name,
+                        len(private_action_repos),
+                    )
+        except Exception:
+            pass
+
+    # Fallback: public-only accounts have 0 billable Actions minutes
+    if not private_action_repos:
+        return {
+            "month": month_str,
+            "used_minutes": 0,
+            "included_minutes": included_minutes,
+            "usage_pct": 0.0,
+            "source": "public_only",
+            "source_label": "純公開庫",
+            "plan": plan_name,
+            "private_actions_repos": 0,
+            "top_repos": [],
+            "status": "ok",
+        }
+
+    # Fallback: estimate current-month GitHub-hosted minutes from private repo runs
+    by_repo = {}
+    for repo in private_action_repos:
+        full_name = repo["full_name"]
+        try:
+            mins = _estimate_private_repo_minutes(org_session, full_name, month_start)
+        except Exception:
+            mins = 0
+        if mins > 0:
+            by_repo[repo.get("name") or full_name.split("/")[-1]] = mins
+
+    used_int = sum(by_repo.values())
+    usage_pct = round(used_int / included_minutes * 100, 1) if included_minutes > 0 else 0.0
+    top_repos = [
+        {"repo": name, "minutes": mins}
+        for name, mins in sorted(by_repo.items(), key=lambda kv: (-kv[1], kv[0]))[:3]
+    ]
+    return {
+        "month": month_str,
+        "used_minutes": used_int,
+        "included_minutes": included_minutes,
+        "usage_pct": usage_pct,
+        "source": "private_runs_estimate",
+        "source_label": "私庫估算",
+        "plan": plan_name,
+        "private_actions_repos": len(private_action_repos),
+        "top_repos": top_repos,
+        "status": _quota_status(usage_pct),
+    }
+
+
 def scan_ecosystem():
     token = get_github_token()
     session = create_session(token)
@@ -908,7 +1139,40 @@ def scan_ecosystem():
     rt["workflow_runtime_repo_count"] = len(runtime_repos)
     rt["message_groups"] = all_groups_sorted
     rt["runner_env_message_groups"] = [g for g in all_groups_sorted if g["category"] == "runner_env"]
-    rt["workflow_runtime_message_groups"] = [g for g in all_groups_sorted if g["category"] != "runner_env"]
+    summary_data["runner_telemetry"]["workflow_runtime_message_groups"] = [g for g in all_groups_sorted if g["category"] != "runner_env"]
+
+    # Step 4: Collect current-month GitHub Actions quota per org/account
+    now_utc = datetime.now(timezone.utc)
+    month_str = now_utc.strftime("%Y-%m")
+    total_used_minutes = 0
+    accounts_over_warn = 0
+    accounts_over_crit = 0
+    print(f"[*] Fetching {month_str} GitHub Actions quota across {len(TARGET_ORGS)} accounts...")
+    for org in TARGET_ORGS:
+        org_repos = summary_data["orgs"][org]["repos"]
+        quota = fetch_org_actions_quota(
+            org_sessions.get(org, session),
+            session,
+            org,
+            org_repos,
+            now=now_utc,
+        )
+        summary_data["orgs"][org]["actions_quota"] = quota
+        total_used_minutes += quota["used_minutes"]
+        if quota["status"] == "crit":
+            accounts_over_crit += 1
+        elif quota["status"] == "warn":
+            accounts_over_warn += 1
+        print(
+            f"    - {org}: {quota['used_minutes']:,}/{quota['included_minutes']:,} min "
+            f"({quota['usage_pct']}%, {quota['source_label']})"
+        )
+    summary_data["quota_telemetry"] = {
+        "month": month_str,
+        "total_used_minutes": total_used_minutes,
+        "accounts_over_warn": accounts_over_warn,
+        "accounts_over_crit": accounts_over_crit,
+    }
 
     if __package__:
         from .document_readiness import Inventory, report
@@ -946,10 +1210,11 @@ def generate_markdown(data) -> str:
         f"",
         f"### 📊 組織工作流程、Pages 與資安分佈總覽",
         f"",
-        f"| 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |",
-        f"|---|:---:|:---:|:---:|:---:|:---:|:---:|",
+        f"| 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 | 本月 Actions 額度 |",
+        f"|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|",
     ]
 
+    qt = data.get("quota_telemetry", {})
     for org in TARGET_ORGS:
         o = data["orgs"][org]
         # Count pages & security for org
@@ -957,10 +1222,29 @@ def generate_markdown(data) -> str:
         org_sec = sum(1 for r in o["repos"] if r.get("security", {}).get("secret_scanning") == "enabled")
         org_alerts = sum(r.get("alerts", {}).get("dependabot", {}).get("total", 0) + r.get("alerts", {}).get("code_scanning", {}).get("total", 0) for r in o["repos"])
         alert_str = f"**{org_alerts}**" if org_alerts > 0 else "0"
-        lines.append(f"| [`{org}`](https://github.com/{org}) | {o['total_repos']} | {o['repos_with_actions']} | **{o['total_workflows']}** | {org_pages} | {org_sec} | {alert_str} |")
+        aq = o.get("actions_quota")
+        if aq:
+            q_used = aq.get("used_minutes", 0)
+            q_inc = aq.get("included_minutes", 2000)
+            q_pct = aq.get("usage_pct", 0.0)
+            q_src = aq.get("source", "")
+            q_st = aq.get("status", "ok")
+            icon = "🚨 " if q_st == "crit" else ("⚠️ " if q_st == "warn" else "")
+            if q_src == "public_only":
+                quota_str = f"0 / {q_inc:,} 分（純公開）"
+            elif q_src == "private_runs_estimate":
+                quota_str = f"{icon}≈ {q_used:,} / {q_inc:,} 分 ({q_pct}%)"
+            else:
+                quota_str = f"{icon}{q_used:,} / {q_inc:,} 分 ({q_pct}%)"
+        else:
+            quota_str = "-"
+        lines.append(f"| [`{org}`](https://github.com/{org}) | {o['total_repos']} | {o['repos_with_actions']} | **{o['total_workflows']}** | {org_pages} | {org_sec} | {alert_str} | {quota_str} |")
 
     tot_alerts = sec.get("total_open_dependabot_alerts", 0) + sec.get("total_open_codeql_alerts", 0)
-    lines.append(f"| **全域總計** | **{data['total_repos']}** | **{data['total_repos_with_actions']}** | **{data['total_workflows']} 個 YAML** | **{pg.get('total_portals', pg.get('total_sites', 0))} 門戶（Pages {pg.get('total_sites', 0)} + Synology {len(pg.get('synology_portals', []))}）** | **{sec.get('secret_scanning_enabled_count', 0)} 庫** | **{tot_alerts} 處** |")
+    tot_quota_mins = qt.get("total_used_minutes")
+    tot_quota_month = qt.get("month", "")
+    tot_quota_str = f"**{tot_quota_mins:,} 分（{tot_quota_month}）**" if tot_quota_mins is not None else "-"
+    lines.append(f"| **全域總計** | **{data['total_repos']}** | **{data['total_repos_with_actions']}** | **{data['total_workflows']} 個 YAML** | **{pg.get('total_portals', pg.get('total_sites', 0))} 門戶（Pages {pg.get('total_sites', 0)} + Synology {len(pg.get('synology_portals', []))}）** | **{sec.get('secret_scanning_enabled_count', 0)} 庫** | **{tot_alerts} 處** | {tot_quota_str} |")
     lines.append("")
     lines.append("---")
     lines.append("")

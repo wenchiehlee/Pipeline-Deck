@@ -264,7 +264,36 @@ def generate_portal_html(data: dict, index_html_path: Path):
             for r in org_info["repos"]
         )
         alert_cell = f'<span class="badge-status-warn">{org_a}</span>' if org_a > 0 else '<span style="color:#94a3b8;">0</span>'
-        
+
+        aq = org_info.get("actions_quota")
+        if aq:
+            q_used = aq.get("used_minutes", 0)
+            q_inc = aq.get("included_minutes", 2000)
+            q_pct = aq.get("usage_pct", 0.0)
+            q_src = aq.get("source", "")
+            q_label = aq.get("source_label", "")
+            q_st = aq.get("status", "ok")
+            bar_width = min(100.0, max(0.0, q_pct))
+            fill_cls = "quota-crit" if q_st == "crit" else ("quota-warn" if q_st == "warn" else "quota-ok")
+            prefix = "≈ " if q_src == "private_runs_estimate" else ""
+            short_tag = "官方" if q_src == "billing_api" else ("估算" if q_src == "private_runs_estimate" else "公開")
+            tag_cls = "quota-tag-official" if q_src == "billing_api" else ("quota-tag-est" if q_src == "private_runs_estimate" else "quota-tag-pub")
+            top_list = aq.get("top_repos") or []
+            top_tip = " · Top: " + ", ".join(f"{t['repo']} {t['minutes']}分" for t in top_list) if top_list else ""
+            tip = html.escape(f"{aq.get('month', '')} · {q_label} · {q_used:,}/{q_inc:,} 分 ({q_pct}%){top_tip}")
+            quota_cell = f"""<div class="quota-cell" title="{tip}">
+                    <div class="quota-top">
+                      <span class="quota-nums">{prefix}{q_used:,} / {q_inc:,} 分</span>
+                      <span class="quota-tag {tag_cls}">{short_tag}</span>
+                    </div>
+                    <div class="coverage-bar-wrap">
+                      <div class="coverage-bar-track"><div class="quota-bar-fill {fill_cls}" style="width: {bar_width}%;"></div></div>
+                      <span>{q_pct}%</span>
+                    </div>
+                  </div>"""
+        else:
+            quota_cell = '<span style="color:#94a3b8;">-</span>'
+
         org_rows_html += f"""              <tr>
                 <td>
                   <a href="https://github.com/{org_name}" target="_blank" rel="noopener noreferrer" class="table-org-link">
@@ -283,10 +312,17 @@ def generate_portal_html(data: dict, index_html_path: Path):
                     <span>{pct}%</span>
                   </div>
                 </td>
+                <td style="text-align: center;">{quota_cell}</td>
               </tr>
 """
 
     total_pct = round(data['total_repos_with_actions'] / data['total_repos'] * 100, 1) if data['total_repos'] > 0 else 0.0
+    qt = data.get("quota_telemetry") or {}
+    if "total_used_minutes" in qt:
+        qt_month = html.escape(str(qt.get("month", "")))
+        total_quota_html = f'<strong>{qt["total_used_minutes"]:,} 分</strong><div class="quota-total-sub">{qt_month} 累計</div>'
+    else:
+        total_quota_html = '<span style="color:#94a3b8;">-</span>'
 
     # Build Critical Alerts Section if any
     crit_section_html = ""
@@ -1315,6 +1351,75 @@ def generate_portal_html(data: dict, index_html_path: Path):
       border-radius: 999px;
     }}
 
+    .quota-cell {{
+      min-width: 155px;
+      text-align: left;
+    }}
+
+    .quota-top {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 4px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+    }}
+
+    .quota-nums {{
+      font-weight: 600;
+      color: var(--text-main);
+    }}
+
+    .quota-tag {{
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }}
+
+    .quota-tag-official {{
+      background: #ecfdf5;
+      color: #047857;
+      border: 1px solid #a7f3d0;
+    }}
+
+    .quota-tag-est {{
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }}
+
+    .quota-tag-pub {{
+      background: #f8fafc;
+      color: #64748b;
+      border: 1px solid #e2e8f0;
+    }}
+
+    .quota-bar-fill {{
+      height: 100%;
+      border-radius: 999px;
+    }}
+
+    .quota-ok {{
+      background: linear-gradient(90deg, #10b981, #34d399);
+    }}
+
+    .quota-warn {{
+      background: linear-gradient(90deg, #f59e0b, #fbbf24);
+    }}
+
+    .quota-crit {{
+      background: linear-gradient(90deg, #dc2626, #f87171);
+    }}
+
+    .quota-total-sub {{
+      font-size: 0.7rem;
+      color: var(--text-dim);
+      font-weight: 500;
+    }}
+
     /* HEALTH BADGES & ICONS */
     .health-summary-pill-group {{
       display: flex;
@@ -2168,7 +2273,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
       <div class="table-card">
         <div class="table-card-head">
           <div class="table-card-title">📊 組織工作流程、Pages 與資安分佈總覽</div>
-          <span class="table-hint">同源於 README.md 全域遙測統計表</span>
+          <span class="table-hint">同源於 README.md · 本月 Actions 額度優先採官方帳單 API，無權限之個人私庫以執行時長估算（≥75% 黃燈 / ≥90% 紅燈）</span>
         </div>
         <div class="table-responsive">
           <table class="telemetry-table" id="org-overview-table">
@@ -2182,6 +2287,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
                 <th style="text-align: center;">資安防護庫</th>
                 <th style="text-align: center;">待處置警報</th>
                 <th style="text-align: center;">Actions 覆蓋率</th>
+                <th style="text-align: center;">本月 Actions 額度</th>
               </tr>
             </thead>
             <tbody>
@@ -2194,6 +2300,7 @@ def generate_portal_html(data: dict, index_html_path: Path):
                 <td style="text-align: center;"><strong>{total_sec_covered} 庫</strong></td>
                 <td style="text-align: center;"><strong>{total_alerts} 處</strong></td>
                 <td style="text-align: center;"><strong>{total_pct}%</strong></td>
+                <td style="text-align: center;">{total_quota_html}</td>
               </tr>
             </tbody>
           </table>
