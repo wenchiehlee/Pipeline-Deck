@@ -561,16 +561,20 @@ def generate_portal_html(data: dict, index_html_path: Path):
     for idx, portal in enumerate(synology_portals, 1):
         repo = portal["repo"]
         repo_url = f"https://github.com/{repo}"
-        workflow_url = f"{repo_url}/blob/main/.github/workflows/{portal['workflow']}"
+        wf_repo = portal.get("workflow_repo") or repo
+        workflow_url = f"https://github.com/{wf_repo}/blob/main/.github/workflows/{portal['workflow']}"
         portal_url = portal.get("url")
         target_html = f'<a href="{portal_url}" target="_blank" rel="noopener noreferrer"><code>{portal["target"]}</code></a>' if portal_url else f'<code>{portal["target"]}</code>'
-        visibility = portal.get("visibility", "🌍 公開")
+        visibility = portal.get("visibility", "🔒 內網")
         portal_status = {"built": "🟢 正常發布", "errored": "🔴 建置異常"}.get(portal.get("status", "built"), "⚪ 待部署/初始")
+        icon = portal.get("icon", "🗄️")
+        deck_name = html.escape(portal.get("deck", "Synology 門戶"))
+        role = html.escape(portal.get("role", "NAS Web Station"))
         synology_rows += f"""                <tr>
                   <td>{len(pg.get('sites', [])) + idx}</td>
                   <td>🗄️ Synology Web Station</td>
                   <td><a href="{repo_url}" target="_blank" rel="noopener noreferrer" class="repo-inline-link"><strong>{repo}</strong></a></td>
-                  <td><span class="mascot-tag"><span class="mascot-symbol">🗄️</span> <strong>Synology 門戶</strong> <span class="mascot-role">· NAS Web Station</span></span></td>
+                  <td><span class="mascot-tag"><span class="mascot-symbol">{icon}</span> <strong>{deck_name}</strong> <span class="mascot-role">· {role}</span></span></td>
                   <td>{target_html}</td>
                   <td style="text-align: center;">{portal_status}</td>
                   <td><a href="{workflow_url}" target="_blank" rel="noopener noreferrer"><code>{portal['workflow']}</code></a></td>

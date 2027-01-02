@@ -88,10 +88,18 @@ UX_DECK_REGISTRY = {
 }
 
 # NAS-hosted portals are maintained alongside GitHub Pages deployment telemetry.
+# Deck Family NAS entries from ZhongZheng782/repo-map/MASTER_INDEX.md are merged
+# dynamically on top of this baseline so newly added NAS Decks appear automatically.
 SYNOLOGY_PORTALS = [
-    {"repo": "ZhongZheng782/Mail-Deck", "target": "/web/mail-deck/", "workflow": "portal-pages-deploy.yml", "status": "built"},
-    {"repo": "ZhongZheng782/Photo-Deck", "target": "/web/photo-deck/", "workflow": "portal-pages-deploy.yml", "status": "built"},
-    {"repo": "ZhongZheng782/wenchiehlee.quickconnect.to", "target": "/web/", "workflow": "portal-pages-deploy.yml", "status": "built"},
+    {"repo": "ZhongZheng782/Mail-Deck", "deck": "Mail-Deck", "icon": "✉️", "role": "NAS Web Station", "target": "/web/mail-deck/", "url": "https://newton.tail28f10.ts.net/mail-deck/", "workflow": "portal-pages-deploy.yml", "status": "built", "visibility": "🔒 內網"},
+    {"repo": "ZhongZheng782/Photo-Deck", "deck": "Photo-Deck", "icon": "📷", "role": "NAS Web Station", "target": "/web/photo-deck/", "url": "https://newton.tail28f10.ts.net/photo-deck/", "workflow": "portal-pages-deploy.yml", "status": "errored", "visibility": "🔒 內網"},
+    {"repo": "ZhongZheng782/Secret-Deck", "deck": "Secret-Deck", "icon": "🔑", "role": "NAS Web Station", "target": "/web/secret-deck/", "url": "https://newton.tail28f10.ts.net/secret-deck/", "workflow": "secret-deck-portal-deploy.yml", "status": "built", "visibility": "🔒 內網"},
+    {"repo": "ZhongZheng782/Llm-Cli-APIServer", "deck": "Agent-Deck", "icon": "🤖", "role": "NAS Container Manager", "target": ":5001/dashboard", "url": "http://llm-cli-api.tail28f10.ts.net:5001/dashboard", "workflow": "deploy-dashboard.yml", "status": "built", "visibility": "🔒 內網"},
+    {"repo": "wenchiehlee-money/biztrends.TW", "deck": "Data-Deck", "icon": "📈", "role": "NAS Web Station", "target": "/web/data-deck/", "url": "https://newton.tail28f10.ts.net/data-deck/#repo=wenchiehlee-money/biztrends.TW", "workflow": "data-deck-nas.yml", "workflow_repo": "ZhongZheng782/repo-map", "status": "built", "visibility": "🔒 內網"},
+    {"repo": "wenchiehlee-money/Company-Deck", "deck": "Company-Deck", "icon": "🏢", "role": "NAS Web Station", "target": "/web/company-deck/", "url": "https://newton.tail28f10.ts.net/company-deck/#repo=wenchiehlee-money/Company-Deck", "workflow": "data-deck-nas.yml", "workflow_repo": "ZhongZheng782/repo-map", "status": "built", "visibility": "🔒 內網"},
+    {"repo": "wenchiehlee-money/Theme-Deck", "deck": "Theme-Deck", "icon": "🧩", "role": "NAS Web Station", "target": "/web/theme-deck/", "url": "https://newton.tail28f10.ts.net/theme-deck/#repo=wenchiehlee-money/Theme-Deck", "workflow": "data-deck-nas.yml", "workflow_repo": "ZhongZheng782/repo-map", "status": "built", "visibility": "🔒 內網"},
+    {"repo": "wenchiehlee/KOL-Deck", "deck": "KOL-Deck", "icon": "🎤", "role": "NAS Web Station", "target": "/web/kol-deck/", "url": "https://newton.tail28f10.ts.net/kol-deck/#repo=wenchiehlee/KOL-Deck", "workflow": "data-deck-nas.yml", "workflow_repo": "ZhongZheng782/repo-map", "status": "built", "visibility": "🔒 內網"},
+    {"repo": "ZhongZheng782/wenchiehlee.quickconnect.to", "deck": "Synology 門戶", "icon": "🗄️", "role": "NAS Web Station", "target": "/web/", "workflow": "portal-pages-deploy.yml", "status": "built", "visibility": "🔒 內網"},
 ]
 
 def load_env_file():
@@ -757,6 +765,67 @@ def fetch_org_actions_quota(
     }
 
 
+def resolve_synology_portals(master_index_text: str = None) -> list:
+    """Merge Deck Family NAS portals from repo-map/MASTER_INDEX.md with SYNOLOGY_PORTALS metadata."""
+    portals = [dict(p) for p in SYNOLOGY_PORTALS]
+    if not master_index_text:
+        return portals
+    try:
+        if __package__:
+            from .deck_family import entries as deck_entries
+        else:
+            from deck_family import entries as deck_entries
+        parsed = deck_entries(master_index_text)
+    except Exception:
+        return portals
+
+    by_repo = {p["repo"].lower(): p for p in portals}
+    status_map = {"live": "built", "blocked": "errored"}
+    for entry in parsed:
+        url = entry.get("url") or ""
+        if ".ts.net" not in url:
+            continue
+        slug = entry["slug"]
+        mapped_status = status_map.get(entry.get("status"), "other")
+        existing = by_repo.get(slug.lower())
+        if existing is not None:
+            existing["url"] = url
+            existing["status"] = mapped_status
+            existing.setdefault("deck", entry["name"])
+            existing.setdefault("icon", entry.get("icon", "🗄️"))
+        else:
+            path_part = url.split(".ts.net", 1)[1].split("#", 1)[0]
+            target = f"/web{path_part}" if path_part.startswith("/") else path_part
+            new_portal = {
+                "repo": slug,
+                "deck": entry["name"],
+                "icon": entry.get("icon", "🗄️"),
+                "role": "NAS Web Station",
+                "target": target,
+                "url": url,
+                "workflow": "data-deck-nas.yml",
+                "workflow_repo": "ZhongZheng782/repo-map",
+                "status": mapped_status,
+                "visibility": "🔒 內網",
+            }
+            portals.append(new_portal)
+            by_repo[slug.lower()] = new_portal
+    return portals
+
+
+def _fetch_master_index_text(session) -> str:
+    """Best-effort fetch of ZhongZheng782/repo-map MASTER_INDEX.md for live NAS portal discovery."""
+    try:
+        resp = session.get("https://api.github.com/repos/ZhongZheng782/repo-map/contents/MASTER_INDEX.md")
+        if resp.status_code == 200:
+            content = resp.json().get("content", "")
+            if content:
+                return base64.b64decode(content).decode("utf-8")
+    except Exception:
+        pass
+    return ""
+
+
 def scan_ecosystem():
     token = get_github_token()
     session = create_session(token)
@@ -766,6 +835,8 @@ def scan_ecosystem():
         org: create_session(get_org_token(org, token))
         for org in TARGET_ORGS
     }
+
+    synology_portals = resolve_synology_portals(_fetch_master_index_text(org_sessions.get("ZhongZheng782", session)))
 
     summary_data = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -783,8 +854,8 @@ def scan_ecosystem():
         },
         "pages_telemetry": {
             "total_sites": 0,
-            "synology_portals": SYNOLOGY_PORTALS,
-            "total_portals": len(SYNOLOGY_PORTALS),
+            "synology_portals": synology_portals,
+            "total_portals": len(synology_portals),
             "built_sites": 0,
             "errored_sites": 0,
             "other_sites": 0,
@@ -982,7 +1053,7 @@ def scan_ecosystem():
     # Sort Pages sites by status then repo name
     summary_data["pages_telemetry"]["sites"].sort(key=lambda x: (0 if x["status"] == "errored" else (1 if x["status"] == "built" else 2), x["repo"].lower()))
     summary_data["pages_telemetry"]["total_sites"] = len(summary_data["pages_telemetry"]["sites"])
-    summary_data["pages_telemetry"]["total_portals"] = summary_data["pages_telemetry"]["total_sites"] + len(SYNOLOGY_PORTALS)
+    summary_data["pages_telemetry"]["total_portals"] = summary_data["pages_telemetry"]["total_sites"] + len(synology_portals)
     summary_data["pages_telemetry"]["status_counts"] = portal_status_counts(summary_data["pages_telemetry"])
 
     # Sort repos with alerts by total alerts descending
@@ -1360,9 +1431,10 @@ def generate_markdown(data) -> str:
     for idx, portal in enumerate(pg.get("synology_portals", []), len(pg.get("sites", [])) + 1):
         repo_link = f"[{portal['repo']}](https://github.com/{portal['repo']})"
         portal_target = f"[{portal['url']}]({portal['url']}) · `{portal['target']}`" if portal.get("url") else f"`{portal['target']}`"
-        visibility = portal.get("visibility", "🌍 公開")
+        visibility = portal.get("visibility", "🔒 內網")
         portal_status = {"built": "🟢 正常發布", "errored": "🔴 建置異常"}.get(portal.get("status", "built"), "⚪ 待部署/初始")
-        lines.append(f"| {idx} | Synology Web Station | {repo_link} | 🗄️ Synology 門戶 (`NAS Web Station`) | {portal_target} | {portal_status} | `{portal['workflow']}` | {visibility} |")
+        deck_label = f"{portal.get('icon', '🗄️')} {portal.get('deck', 'Synology 門戶')} (`{portal.get('role', 'NAS Web Station')}`)"
+        lines.append(f"| {idx} | Synology Web Station | {repo_link} | {deck_label} | {portal_target} | {portal_status} | `{portal['workflow']}` | {visibility} |")
     lines.append("")
 
     lines.append("")

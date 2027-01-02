@@ -77,3 +77,21 @@ class Family(unittest.TestCase):
         self.assertEqual(cards[0]['portal'], 'https://a.github.io/custom/')
         self.assertNotIn('ts.net', json.dumps(cards))
         self.assertEqual(entries['a/private'][4], 'https://nas.example.ts.net/test-deck/')
+
+    def test_resolve_synology_portals_discovers_new_nas_decks(self):
+        from scripts.scan_ecosystem_pipelines import resolve_synology_portals
+        sample_index = """
+## Deck Family
+
+| Deck | Repository | Family | Domain | Portal |
+| --- | --- | --- | --- | --- |
+| Secret-Deck | [ZhongZheng782/Secret-Deck](https://github.com/ZhongZheng782/Secret-Deck) | DevOps | Central Hub | [NAS](https://newton.tail28f10.ts.net/secret-deck/) |
+| Photo-Deck | [ZhongZheng782/Photo-Deck](https://github.com/ZhongZheng782/Photo-Deck) | Life | 跨領域服務 | [NAS · 404](https://newton.tail28f10.ts.net/photo-deck/) |
+| Future-Deck | [ZhongZheng782/Future-Deck](https://github.com/ZhongZheng782/Future-Deck) | DevOps | Central Hub | [NAS](https://newton.tail28f10.ts.net/future-deck/) |
+"""
+        portals = resolve_synology_portals(sample_index)
+        by_repo = {p["repo"]: p for p in portals}
+        self.assertEqual(len(portals), 10)  # 9 baseline + Future-Deck
+        self.assertEqual(by_repo["ZhongZheng782/Photo-Deck"]["status"], "errored")
+        self.assertEqual(by_repo["ZhongZheng782/Future-Deck"]["status"], "built")
+        self.assertEqual(by_repo["ZhongZheng782/Future-Deck"]["target"], "/web/future-deck/")
