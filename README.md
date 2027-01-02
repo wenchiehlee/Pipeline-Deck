@@ -33,23 +33,23 @@
 <!-- PIPELINE_SUMMARY_START -->
 ## 🌐 全域工作流程、發布門戶與資安遙測統計 (Ecosystem Telemetry)
 
-> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **268 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2027-01-02 05:52:45 UTC`）
+> **全域統計**：涵蓋 **8 大核心組織**，共有 **121 個活躍儲存庫**（排除已封存庫），其中 **82 個儲存庫** 具備自動化工作流，累計運行 **268 個工作流程 YAML 檔案**、**21 個發布門戶（GitHub Pages 18 + Synology 3）**，以及 **75 個啟用全方位資安防護庫**。（自動掃描更新於：`2027-01-02 06:14:58 UTC`）
 >
 > 🎯 **北極星核心維運指標 (North Star Quartet)**：**`268 / 82 / 0 / 0`**（**268** 個工作流程 YAML · **82** 個活躍 Actions 庫 · **0** 個嚴重警報 · **0** 個異常警告）
 
 ### 📊 組織工作流程、Pages 與資安分佈總覽
 
-| 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|
-| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 36 | 25 | **120** | 2 | 5 | **30** |
-| [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **69** | 9 | 29 | **5** |
-| [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 30 | 13 | **42** | 4 | 23 | 0 |
-| [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 |
-| [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 |
-| [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 |
-| [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 2 | 0 | **0** | 1 | 1 | 0 |
-| [`WJLEE1020`](https://github.com/WJLEE1020) | 3 | 1 | **6** | 0 | 0 | 0 |
-| **全域總計** | **121** | **82** | **268 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **35 處** |
+| 組織 / 帳號 (`Owner`) | 活躍儲存庫數 | 具備 Actions 的 Repo | 工作流程 YAML 數 | Pages 發布站點 | 資安防護啟用庫 | 待處置警報總數 | 本月 Actions 額度 |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| [`ZhongZheng782`](https://github.com/ZhongZheng782) | 36 | 25 | **120** | 2 | 5 | **36** | 153 / 2,000 分 (7.6%) |
+| [`wenchiehlee`](https://github.com/wenchiehlee) | 33 | 29 | **69** | 9 | 29 | **6** | ≈ 8 / 2,000 分 (0.4%) |
+| [`wenchiehlee-money`](https://github.com/wenchiehlee-money) | 30 | 13 | **42** | 4 | 23 | 0 | ≈ 68 / 2,000 分 (3.4%) |
+| [`wenchiehlee-investment`](https://github.com/wenchiehlee-investment) | 16 | 13 | **30** | 1 | 16 | 0 | 0 / 2,000 分（純公開） |
+| [`wenchiehlee-ux`](https://github.com/wenchiehlee-ux) | 1 | 1 | **1** | 1 | 1 | 0 | 0 / 2,000 分（純公開） |
+| [`wenchiehlee-alert`](https://github.com/wenchiehlee-alert) | 0 | 0 | **0** | 0 | 0 | 0 | 0 / 2,000 分（純公開） |
+| [`wenchiehlee-life`](https://github.com/wenchiehlee-life) | 2 | 0 | **0** | 1 | 1 | 0 | 0 / 2,000 分（純公開） |
+| [`WJLEE1020`](https://github.com/WJLEE1020) | 3 | 1 | **6** | 0 | 0 | 0 | 8 / 2,000 分 (0.4%) |
+| **全域總計** | **121** | **82** | **268 個 YAML** | **21 門戶（Pages 18 + Synology 3）** | **75 庫** | **42 處** | **237 分（2027-01）** |
 
 ---
 
@@ -71,11 +71,11 @@
 
 #### 📋 腳本執行告警與失敗（工作流程執行期 Job Annotations）
 
-- **腳本執行告警／失敗**：`31` 筆，影響 `13` 個儲存庫 / `21` 個排程工作流程
+- **腳本執行告警／失敗**：`30` 筆，影響 `13` 個儲存庫 / `20` 個排程工作流程
 
 | # | 告警等級 | 訊息內容 | 出現次數 | 受影響儲存庫數 |
 |---|:---:|---|:---:|:---:|
-| 1 | ⚠️ warning | Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version. | 19 | 9 |
+| 1 | ⚠️ warning | Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version. | 18 | 9 |
 | 2 | 🔴 failure | Process completed with exit code 1. | 4 | 3 |
 | 3 | 🔴 failure | 1452 valuation chart rows are broken or stale | 1 | 1 |
 | 4 | 🔴 failure | Bad credentials - https://docs.github.com/rest | 1 | 1 |
@@ -132,17 +132,17 @@
 - **阻擋推送防護 (Push Protection)**：`75` 個儲存庫啟用
 - **Dependabot 自動安全修正**：`112` 個儲存庫啟用（Public `74 / 75` · Private `38 / 46`）
 - **Private 庫自建掃描 (SecureRepoGuard · gitleaks + trivy)**：`43 / 43` Private 庫已覆蓋（秘密外洩 `1` 處 · Trivy 高/危漏洞 `3` Crit / `9` High · 設定風險 `19` 處）
-- **Dependabot 待修復警報**：`31` 處（🔴 0 嚴重 · 🟠 7 高度 · 🟡 19 中度 · 🔵 5 低度）
-- **CodeQL 代碼品質與安全漏洞**：`4` 處（🔴 0 嚴重 · 🟠 4 高度 · 🟡 0 中度 · 🔵 0 低度）
+- **Dependabot 待修復警報**：`37` 處（🔴 0 嚴重 · 🟠 12 高度 · 🟡 19 中度 · 🔵 6 低度）
+- **CodeQL 代碼品質與安全漏洞**：`5` 處（🔴 0 嚴重 · 🟠 5 高度 · 🟡 0 中度 · 🔵 0 低度）
 - **惡意代碼與外洩警報 (Malware / Leaks)**：`0` 處
 
 #### ⚠️ 待處置資安警報與代碼品質儲存庫清單
 
 | # | 組織 / 儲存庫 | Dependabot 警報 | CodeQL 漏洞 | 惡意代碼 | 嚴重等級分佈 (Crit/High/Med/Low) | 安全儀表板直達 |
 |---|---|:---:|:---:|:---:|---|:---:|
-| 1 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **15** | 0 | 0 | `🔴 0 · 🟠 4 · 🟡 10 · 🔵 1` | [Security ↗](https://github.com/ZhongZheng782/TravelAPP/security) |
-| 2 | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **12** | 0 | 0 | `🔴 0 · 🟠 2 · 🟡 6 · 🔵 4` | [Security ↗](https://github.com/ZhongZheng782/Llm-Cli-APIServer/security) |
-| 3 | [wenchiehlee/Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | 0 | **4** | 0 | `🔴 0 · 🟠 4 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Pipeline-Deck/security) |
+| 1 | [ZhongZheng782/Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **18** | 0 | 0 | `🔴 0 · 🟠 7 · 🟡 6 · 🔵 5` | [Security ↗](https://github.com/ZhongZheng782/Llm-Cli-APIServer/security) |
+| 2 | [ZhongZheng782/TravelAPP](https://github.com/ZhongZheng782/TravelAPP) | **15** | 0 | 0 | `🔴 0 · 🟠 4 · 🟡 10 · 🔵 1` | [Security ↗](https://github.com/ZhongZheng782/TravelAPP/security) |
+| 3 | [wenchiehlee/Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | 0 | **5** | 0 | `🔴 0 · 🟠 5 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/Pipeline-Deck/security) |
 | 4 | [wenchiehlee/skills](https://github.com/wenchiehlee/skills) | **1** | 0 | 0 | `🔴 0 · 🟠 1 · 🟡 0 · 🔵 0` | [Security ↗](https://github.com/wenchiehlee/skills/security) |
 | 5 | [ZhongZheng782/TW-institutional-investment-theses](https://github.com/ZhongZheng782/TW-institutional-investment-theses) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TW-institutional-investment-theses/security) |
 | 6 | [ZhongZheng782/TW-institutional-research](https://github.com/ZhongZheng782/TW-institutional-research) | **1** | 0 | 0 | `🔴 0 · 🟠 0 · 🟡 1 · 🔵 0` | [Security ↗](https://github.com/ZhongZheng782/TW-institutional-research/security) |
@@ -180,7 +180,7 @@
 | 3 | [Mac-mini](https://github.com/ZhongZheng782/Mac-mini) | **14** | - | ⚪ 預設 | 0 | `bench-params.yml`, `check-log.yml`, `check-python-arch.yml`, `deploy-mlx-api.yml`, `diagnose-ocr-network.yml`, `download-mlx-model.yml`, `eval-sample.yml`, `health-mlx-api.yml`, `rebuild-global-leaderboard.yml`, `run-pipeline.yml`, `secretdeck-compare.yml`, `setup-tailscale.yml`, `sync-gt-srt.yml`, `test-qwen3-thinking.yml` |
 | 4 | [andy](https://github.com/ZhongZheng782/andy) | **10** | - | ⚪ 預設 | 0 | `action-runner.yml`, `calibrate-esc.yml`, `car-test.yml`, `diagnose-reverse.yml`, `runner-monitor.yml`, `setup-donkeycar-env.yml`, `setup-nginx-proxy.yml`, `setup-tailscale-funnel.yml`, `shutdown.yml`, `start-driving.yml` |
 | 5 | [wenchiehlee.quickconnect.to](https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to) | **8** | - | ⚪ 預設 | 0 | `action-runner.yml`, `portal-pages-deploy.yml`, `reboot.yml`, `setup-nas-reverse-proxy.yml`, `setup-tailscale-funnel.yml`, `sync-ddns-table.yml`, `sync-nginx-conf.yml`, `update-uptimerobot-readme.yml` |
-| 6 | [Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **7** | - | ⚪ 預設 | ⚠️ **12** | `deploy-dashboard.yml`, `deploy-synology-nas.yml`, `docker-publish.yml`, `secretdeck-compare.yml`, `stop-nas.yml`, `update-stats.yml`, `upgrade-python-runtime.yml` |
+| 6 | [Llm-Cli-APIServer](https://github.com/ZhongZheng782/Llm-Cli-APIServer) | **7** | - | ⚪ 預設 | ⚠️ **18** | `deploy-dashboard.yml`, `deploy-synology-nas.yml`, `docker-publish.yml`, `secretdeck-compare.yml`, `stop-nas.yml`, `update-stats.yml`, `upgrade-python-runtime.yml` |
 | 7 | [Synology-Photo-Tagger](https://github.com/ZhongZheng782/Synology-Photo-Tagger) | **6** | [🟢 built](https://zhongzheng782.github.io/Synology-Photo-Tagger/) | 🛡️ 啟用 | 0 | `deploy-pages.yml`, `probe-synology-photos-api.yml`, `probe-tailnet-mlx.yml`, `publish-image.yml`, `scout-image.yml`, `secretdeck-compare.yml` |
 | 8 | [YoutubeAudio.Fetch](https://github.com/ZhongZheng782/YoutubeAudio.Fetch) | **6** | [🟢 built](https://zhongzheng782.github.io/YoutubeAudio.Fetch/) | 🛡️ 啟用 | ⚠️ **1** | `daily-channel-fetch.yml`, `deploy-pages.yml`, `secretdeck-compare.yml`, `sync-to-biztrends.yml`, `update-readme-index.yml`, `update-source-settings.yml` |
 | 9 | [wenchiehlee.quickconnect.to-Container.Manager](https://github.com/ZhongZheng782/wenchiehlee.quickconnect.to-Container.Manager) | **5** | - | ⚪ 預設 | 0 | `actions.yml`, `authorize-ssh-key.yml`, `deploy-on-change.yml`, `deploy.yml`, `secretdeck-compare.yml` |
@@ -222,7 +222,7 @@
 | 14 | [twstock](https://github.com/wenchiehlee/twstock) | **3** | - | 🛡️ 啟用 | 0 | `sync-up-名單清單.yml`, `sync-up-配置檔案.yml`, `twstock-Action.yaml` |
 | 15 | [GoPublic](https://github.com/wenchiehlee/GoPublic) | **2** | - | 🛡️ 啟用 | 0 | `sync-up-名單清單.yml`, `sync-up-配置檔案.yml` |
 | 16 | [llm](https://github.com/wenchiehlee/llm) | **2** | [🟢 built](https://wenchiehlee.github.io/llm/) | 🛡️ 啟用 | 0 | `deploy-pages.yml`, `update-stats.yml` |
-| 17 | [Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | **2** | [🟢 built](https://wenchiehlee.github.io/Pipeline-Deck/) | 🛡️ 啟用 | ⚠️ **4** | `deck-list.yml`, `deploy-pages.yml` |
+| 17 | [Pipeline-Deck](https://github.com/wenchiehlee/Pipeline-Deck) | **2** | [🟢 built](https://wenchiehlee.github.io/Pipeline-Deck/) | 🛡️ 啟用 | ⚠️ **5** | `deck-list.yml`, `deploy-pages.yml` |
 | 18 | [wenchiehlee.github.io](https://github.com/wenchiehlee/wenchiehlee.github.io) | **2** | [🟢 built](https://wenchiehlee.github.io/) | 🛡️ 啟用 | 0 | `deploy-pages.yml`, `jekyll.yml` |
 | 19 | [whisper](https://github.com/wenchiehlee/whisper) | **2** | - | 🛡️ 啟用 | 0 | `python-publish.yml`, `test.yml` |
 | 20 | [wjlee-barco](https://github.com/wenchiehlee/wjlee-barco) | **2** | - | 🛡️ 啟用 | 0 | `WP-post-workflow.yml`, `blog-post-workflow.yml` |

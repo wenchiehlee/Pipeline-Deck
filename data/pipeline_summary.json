@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:51:08.907108+00:00",
+  "generated_at": "2027-01-02T06:13:28.612179+00:00",
   "total_repos": 121,
   "total_repos_with_actions": 82,
   "total_workflows": 268,
@@ -222,19 +222,12 @@
         "file": "portal-pages-deploy.yml",
         "path": ".github/workflows/portal-pages-deploy.yml",
         "consecutive_failures": 0,
-        "recent_4_icons": "✅❌❌❌",
+        "recent_4_icons": "✅✅❌❌",
         "latest_conclusion": "success",
         "latest_event": "workflow_dispatch",
-        "latest_run_at": "2027-01-02T04:47:14Z",
-        "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53250125226",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version.",
-            "job_name": "Build on NAS and deploy to /web/mail-deck"
-          }
-        ]
+        "latest_run_at": "2027-01-02T06:01:13Z",
+        "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53257447295",
+        "annotations": []
       },
       {
         "repo": "ZhongZheng782/Python-Actions.GoodInfo.Analyzer",
@@ -1039,8 +1032,8 @@
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
         "latest_event": "workflow_dispatch",
-        "latest_run_at": "2027-01-02T04:49:59Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53250385062",
+        "latest_run_at": "2027-01-02T05:50:40Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53256423935",
         "annotations": []
       },
       {
@@ -1439,22 +1432,172 @@
     "public_secret_scanning_enabled_count": 75,
     "public_push_protection_enabled_count": 75,
     "public_dependabot_updates_enabled_count": 74,
-    "total_open_dependabot_alerts": 31,
+    "total_open_dependabot_alerts": 37,
     "dependabot_breakdown": {
       "critical": 0,
-      "high": 7,
+      "high": 12,
       "medium": 19,
-      "low": 5
+      "low": 6
     },
-    "total_open_codeql_alerts": 4,
+    "total_open_codeql_alerts": 5,
     "codeql_breakdown": {
       "critical": 0,
-      "high": 4,
+      "high": 5,
       "medium": 0,
       "low": 0
     },
     "total_malware_alerts": 0,
     "repos_with_alerts": [
+      {
+        "repo": "ZhongZheng782/Llm-Cli-APIServer",
+        "org": "ZhongZheng782",
+        "is_private": true,
+        "dependabot_total": 18,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 7,
+          "medium": 6,
+          "low": 5
+        },
+        "dependabot_items": [
+          {
+            "number": 60,
+            "package": "glob",
+            "severity": "low",
+            "summary": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/60"
+          },
+          {
+            "number": 59,
+            "package": "ws",
+            "severity": "high",
+            "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/59"
+          },
+          {
+            "number": 58,
+            "package": "ws",
+            "severity": "high",
+            "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/58"
+          },
+          {
+            "number": 57,
+            "package": "glob",
+            "severity": "medium",
+            "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/57"
+          },
+          {
+            "number": 56,
+            "package": "ws",
+            "severity": "high",
+            "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/56"
+          },
+          {
+            "number": 55,
+            "package": "ws",
+            "severity": "high",
+            "summary": "ws: Memory exhaustion DoS via retained backing buffers",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/55"
+          },
+          {
+            "number": 54,
+            "package": "js-yaml",
+            "severity": "high",
+            "summary": "js-yaml: Uncontrolled Resource Consumption",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/54"
+          },
+          {
+            "number": 52,
+            "package": "minimatch",
+            "severity": "medium",
+            "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/52"
+          },
+          {
+            "number": 51,
+            "package": "minimatch",
+            "severity": "medium",
+            "summary": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/51"
+          },
+          {
+            "number": 50,
+            "package": "minimatch",
+            "severity": "low",
+            "summary": "minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/50"
+          },
+          {
+            "number": 49,
+            "package": "minimatch",
+            "severity": "low",
+            "summary": "minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/49"
+          },
+          {
+            "number": 48,
+            "package": "glob",
+            "severity": "medium",
+            "summary": "Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/48"
+          },
+          {
+            "number": 47,
+            "package": "glob",
+            "severity": "medium",
+            "summary": "Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/47"
+          },
+          {
+            "number": 46,
+            "package": "minimatch",
+            "severity": "medium",
+            "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/46"
+          },
+          {
+            "number": 45,
+            "package": "hono",
+            "severity": "low",
+            "summary": "Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/45"
+          },
+          {
+            "number": 43,
+            "package": "unzipper",
+            "severity": "high",
+            "summary": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/43"
+          },
+          {
+            "number": 41,
+            "package": "minimatch",
+            "severity": "low",
+            "summary": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/41"
+          },
+          {
+            "number": 39,
+            "package": "cross-spawn",
+            "severity": "high",
+            "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/39"
+          }
+        ],
+        "codeql_total": 0,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "codeql_items": [],
+        "malware_total": 0,
+        "malware_items": []
+      },
       {
         "repo": "ZhongZheng782/TravelAPP",
         "org": "ZhongZheng782",
@@ -1585,114 +1728,6 @@
         "malware_items": []
       },
       {
-        "repo": "ZhongZheng782/Llm-Cli-APIServer",
-        "org": "ZhongZheng782",
-        "is_private": true,
-        "dependabot_total": 12,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 2,
-          "medium": 6,
-          "low": 4
-        },
-        "dependabot_items": [
-          {
-            "number": 53,
-            "package": "@isaacs/nonrecursive-glob-match",
-            "severity": "medium",
-            "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/53"
-          },
-          {
-            "number": 52,
-            "package": "minimatch",
-            "severity": "medium",
-            "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/52"
-          },
-          {
-            "number": 51,
-            "package": "minimatch",
-            "severity": "medium",
-            "summary": "minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/51"
-          },
-          {
-            "number": 50,
-            "package": "minimatch",
-            "severity": "low",
-            "summary": "minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/50"
-          },
-          {
-            "number": 49,
-            "package": "minimatch",
-            "severity": "low",
-            "summary": "minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/49"
-          },
-          {
-            "number": 48,
-            "package": "glob",
-            "severity": "medium",
-            "summary": "Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/48"
-          },
-          {
-            "number": 47,
-            "package": "glob",
-            "severity": "medium",
-            "summary": "Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/47"
-          },
-          {
-            "number": 46,
-            "package": "minimatch",
-            "severity": "medium",
-            "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/46"
-          },
-          {
-            "number": 45,
-            "package": "hono",
-            "severity": "low",
-            "summary": "Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/45"
-          },
-          {
-            "number": 43,
-            "package": "unzipper",
-            "severity": "high",
-            "summary": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/43"
-          },
-          {
-            "number": 41,
-            "package": "minimatch",
-            "severity": "low",
-            "summary": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/41"
-          },
-          {
-            "number": 39,
-            "package": "cross-spawn",
-            "severity": "high",
-            "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
-            "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/39"
-          }
-        ],
-        "codeql_total": 0,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "codeql_items": [],
-        "malware_total": 0,
-        "malware_items": []
-      },
-      {
         "repo": "wenchiehlee/Pipeline-Deck",
         "org": "wenchiehlee",
         "is_private": false,
@@ -1704,14 +1739,22 @@
           "low": 0
         },
         "dependabot_items": [],
-        "codeql_total": 4,
+        "codeql_total": 5,
         "codeql_breakdown": {
           "critical": 0,
-          "high": 4,
+          "high": 5,
           "medium": 0,
           "low": 0
         },
         "codeql_items": [
+          {
+            "number": 11,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/11"
+          },
           {
             "number": 10,
             "rule_id": "js/xss-through-dom",
@@ -4553,21 +4596,21 @@
     }
   },
   "runner_telemetry": {
-    "total_annotation_count": 31,
-    "affected_schedule_count": 21,
+    "total_annotation_count": 30,
+    "affected_schedule_count": 20,
     "affected_repo_count": 13,
     "runner_env_annotation_count": 0,
     "runner_env_schedule_count": 0,
     "runner_env_repo_count": 0,
-    "workflow_runtime_annotation_count": 31,
-    "workflow_runtime_schedule_count": 21,
+    "workflow_runtime_annotation_count": 30,
+    "workflow_runtime_schedule_count": 20,
     "workflow_runtime_repo_count": 13,
     "message_groups": [
       {
         "level": "warning",
         "category": "workflow_runtime",
         "message": "Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version.",
-        "count": 19,
+        "count": 18,
         "repos": [
           "WJLEE1020/GoogleSheet.Banks",
           "ZhongZheng782/HomeAssistant",
@@ -4670,7 +4713,7 @@
         "level": "warning",
         "category": "workflow_runtime",
         "message": "Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version.",
-        "count": 19,
+        "count": 18,
         "repos": [
           "WJLEE1020/GoogleSheet.Banks",
           "ZhongZheng782/HomeAssistant",
@@ -4869,21 +4912,6 @@
             "title": "",
             "message": "Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version.",
             "job_name": "archive-new-statements",
-            "category": "workflow_runtime"
-          }
-        ]
-      },
-      {
-        "repo": "ZhongZheng782/Mail-Deck",
-        "workflow_name": "Build and deploy Mail-Deck portal to Synology",
-        "file": "portal-pages-deploy.yml",
-        "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53250125226",
-        "annotations": [
-          {
-            "level": "warning",
-            "title": "",
-            "message": "Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version.",
-            "job_name": "Build on NAS and deploy to /web/mail-deck",
             "category": "workflow_runtime"
           }
         ]
@@ -5776,18 +5804,60 @@
           },
           "alerts": {
             "dependabot": {
-              "total": 12,
+              "total": 18,
               "critical": 0,
-              "high": 2,
+              "high": 7,
               "medium": 6,
-              "low": 4,
+              "low": 5,
               "items": [
                 {
-                  "number": 53,
-                  "package": "@isaacs/nonrecursive-glob-match",
+                  "number": 60,
+                  "package": "glob",
+                  "severity": "low",
+                  "summary": "Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes",
+                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/60"
+                },
+                {
+                  "number": 59,
+                  "package": "ws",
+                  "severity": "high",
+                  "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/59"
+                },
+                {
+                  "number": 58,
+                  "package": "ws",
+                  "severity": "high",
+                  "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/58"
+                },
+                {
+                  "number": 57,
+                  "package": "glob",
                   "severity": "medium",
-                  "summary": "minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
-                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/53"
+                  "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/57"
+                },
+                {
+                  "number": 56,
+                  "package": "ws",
+                  "severity": "high",
+                  "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/56"
+                },
+                {
+                  "number": 55,
+                  "package": "ws",
+                  "severity": "high",
+                  "summary": "ws: Memory exhaustion DoS via retained backing buffers",
+                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/55"
+                },
+                {
+                  "number": 54,
+                  "package": "js-yaml",
+                  "severity": "high",
+                  "summary": "js-yaml: Uncontrolled Resource Consumption",
+                  "html_url": "https://github.com/ZhongZheng782/Llm-Cli-APIServer/security/dependabot/54"
                 },
                 {
                   "number": 52,
@@ -6353,6 +6423,19 @@
           "schedules": [
             {
               "repo": "ZhongZheng782/Mail-Deck",
+              "workflow_name": "Build and deploy Mail-Deck portal to Synology",
+              "file": "portal-pages-deploy.yml",
+              "path": ".github/workflows/portal-pages-deploy.yml",
+              "consecutive_failures": 0,
+              "recent_4_icons": "✅✅❌❌",
+              "latest_conclusion": "success",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2027-01-02T06:01:13Z",
+              "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53257447295",
+              "annotations": []
+            },
+            {
+              "repo": "ZhongZheng782/Mail-Deck",
               "workflow_name": "Daily Gmail credit-card statement archive",
               "file": "gmail-creditcard-label-sync.yml",
               "path": ".github/workflows/gmail-creditcard-label-sync.yml",
@@ -6368,26 +6451,6 @@
                   "title": "",
                   "message": "Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version.",
                   "job_name": "archive-new-statements"
-                }
-              ]
-            },
-            {
-              "repo": "ZhongZheng782/Mail-Deck",
-              "workflow_name": "Build and deploy Mail-Deck portal to Synology",
-              "file": "portal-pages-deploy.yml",
-              "path": ".github/workflows/portal-pages-deploy.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅❌❌❌",
-              "latest_conclusion": "success",
-              "latest_event": "workflow_dispatch",
-              "latest_run_at": "2027-01-02T04:47:14Z",
-              "latest_run_url": "https://github.com/ZhongZheng782/Mail-Deck/actions/runs/53250125226",
-              "annotations": [
-                {
-                  "level": "warning",
-                  "title": "",
-                  "message": "Runner Version 2.338.0 will no longer be able to run jobs on January 4, 2027, please update your runner version.",
-                  "job_name": "Build on NAS and deploy to /web/mail-deck"
                 }
               ]
             }
@@ -8376,7 +8439,32 @@
             }
           }
         }
-      ]
+      ],
+      "actions_quota": {
+        "month": "2027-01",
+        "used_minutes": 153,
+        "included_minutes": 2000,
+        "usage_pct": 7.6,
+        "source": "billing_api",
+        "source_label": "官方帳單",
+        "plan": "free",
+        "private_actions_repos": 20,
+        "top_repos": [
+          {
+            "repo": "TW-institutional-research",
+            "minutes": 64
+          },
+          {
+            "repo": "YoutubeAudio.Fetch",
+            "minutes": 36
+          },
+          {
+            "repo": "TW-institutional-investment-theses",
+            "minutes": 33
+          }
+        ],
+        "status": "ok"
+      }
     },
     "wenchiehlee": {
       "total_repos": 33,
@@ -9341,8 +9429,8 @@
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
               "latest_event": "workflow_dispatch",
-              "latest_run_at": "2027-01-02T04:49:59Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53250385062",
+              "latest_run_at": "2027-01-02T05:50:40Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53256423935",
               "annotations": []
             }
           ],
@@ -9367,12 +9455,20 @@
               "items": []
             },
             "code_scanning": {
-              "total": 4,
+              "total": 5,
               "critical": 0,
-              "high": 4,
+              "high": 5,
               "medium": 0,
               "low": 0,
               "items": [
+                {
+                  "number": 11,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Pipeline-Deck/security/code-scanning/11"
+                },
                 {
                   "number": 10,
                   "rule_id": "js/xss-through-dom",
@@ -10301,7 +10397,24 @@
             }
           }
         }
-      ]
+      ],
+      "actions_quota": {
+        "month": "2027-01",
+        "used_minutes": 8,
+        "included_minutes": 2000,
+        "usage_pct": 0.4,
+        "source": "private_runs_estimate",
+        "source_label": "私庫估算",
+        "plan": "free",
+        "private_actions_repos": 2,
+        "top_repos": [
+          {
+            "repo": "SecureRepoGuard",
+            "minutes": 8
+          }
+        ],
+        "status": "ok"
+      }
     },
     "wenchiehlee-money": {
       "total_repos": 30,
@@ -12065,7 +12178,32 @@
             }
           }
         }
-      ]
+      ],
+      "actions_quota": {
+        "month": "2027-01",
+        "used_minutes": 68,
+        "included_minutes": 2000,
+        "usage_pct": 3.4,
+        "source": "private_runs_estimate",
+        "source_label": "私庫估算",
+        "plan": "free",
+        "private_actions_repos": 4,
+        "top_repos": [
+          {
+            "repo": "biztrends.TW",
+            "minutes": 45
+          },
+          {
+            "repo": "TAIEX.TW",
+            "minutes": 17
+          },
+          {
+            "repo": "ChatGPT",
+            "minutes": 4
+          }
+        ],
+        "status": "ok"
+      }
     },
     "wenchiehlee-investment": {
       "total_repos": 16,
@@ -13034,7 +13172,19 @@
             }
           }
         }
-      ]
+      ],
+      "actions_quota": {
+        "month": "2027-01",
+        "used_minutes": 0,
+        "included_minutes": 2000,
+        "usage_pct": 0.0,
+        "source": "public_only",
+        "source_label": "純公開庫",
+        "plan": "free",
+        "private_actions_repos": 0,
+        "top_repos": [],
+        "status": "ok"
+      }
     },
     "wenchiehlee-ux": {
       "total_repos": 1,
@@ -13086,13 +13236,37 @@
             }
           }
         }
-      ]
+      ],
+      "actions_quota": {
+        "month": "2027-01",
+        "used_minutes": 0,
+        "included_minutes": 2000,
+        "usage_pct": 0.0,
+        "source": "public_only",
+        "source_label": "純公開庫",
+        "plan": "free",
+        "private_actions_repos": 0,
+        "top_repos": [],
+        "status": "ok"
+      }
     },
     "wenchiehlee-alert": {
       "total_repos": 0,
       "repos_with_actions": 0,
       "total_workflows": 0,
-      "repos": []
+      "repos": [],
+      "actions_quota": {
+        "month": "2027-01",
+        "used_minutes": 0,
+        "included_minutes": 2000,
+        "usage_pct": 0.0,
+        "source": "public_only",
+        "source_label": "純公開庫",
+        "plan": "free",
+        "private_actions_repos": 0,
+        "top_repos": [],
+        "status": "ok"
+      }
     },
     "wenchiehlee-life": {
       "total_repos": 2,
@@ -13211,7 +13385,19 @@
             }
           }
         }
-      ]
+      ],
+      "actions_quota": {
+        "month": "2027-01",
+        "used_minutes": 0,
+        "included_minutes": 2000,
+        "usage_pct": 0.0,
+        "source": "public_only",
+        "source_label": "純公開庫",
+        "plan": "free",
+        "private_actions_repos": 0,
+        "top_repos": [],
+        "status": "ok"
+      }
     },
     "WJLEE1020": {
       "total_repos": 3,
@@ -13408,8 +13594,31 @@
             }
           }
         }
-      ]
+      ],
+      "actions_quota": {
+        "month": "2027-01",
+        "used_minutes": 8,
+        "included_minutes": 2000,
+        "usage_pct": 0.4,
+        "source": "billing_api",
+        "source_label": "官方帳單",
+        "plan": "free",
+        "private_actions_repos": 1,
+        "top_repos": [
+          {
+            "repo": "GoogleSheet.Banks",
+            "minutes": 8
+          }
+        ],
+        "status": "ok"
+      }
     }
+  },
+  "quota_telemetry": {
+    "month": "2027-01",
+    "total_used_minutes": 237,
+    "accounts_over_warn": 0,
+    "accounts_over_crit": 0
   },
   "documents": {
     "total": 121,
@@ -15026,10 +15235,10 @@
       "kdf": "PBKDF2-SHA256",
       "iterations": 210000,
       "cipher": "AES-256-GCM",
-      "salt": "j6y93uk0su43HEpCS1x+cQ==",
-      "iv": "KFN48wtVRR+KxWiv",
-      "ciphertext": "315+NDlKfgfL8WY4H6yDCi9a7A+RtgREO8g2AjWR9N0jqSZnVm+3QYpq7AGC+++jeEnXC+CwiuVwR4CoqWyPiPGzcOUHC7M07LBew2gxko2MpIarUovnlxJbw9oVRYtI738AlpUXsYt9Zxr0je4hpiOVVH7FVaMmt/zDXIKlB30qbhc7pecLhCwp2QdkasiGsJ0gYBsGbwPpVBizPr+2VYlmIA1Vt5ePmkXAA3sIgo9Kd7rP/MAojVCMyYvsohUO0DMupphQzTETAABgG/wzTwSqechzztUbQYaICfeyVZ//c/6mHjU8O2cwgbRmlvYK01DT/y2dJILqdBctZBdFwV3P+3Pgj/kuSCkzqosyuC5Ltn7IPrkwypdKnBmZxYNEHkoT7YQ76cR0e5Fjz9YIcthDRCFo7Q2Yb1fp/kk9b4Nm2Nvau+/KR8zNvjn+yyoyZGj4JpNZPRty2FXZjoBYW8xN+KFRnAHZKhmhxGQqCU9Ave0rqJfrGeep8JZ7C/GXyymkzES72r/YbDL0OlRmhmNJ/OxYzqn616HirL8qEf8xVU1WV2Oe5W0Ho1NBLZgWRoiLmmSrdvkFrVakVhXr1DnTW0GHc1JBWVP/30gTpfvlScGtnczKNF+zKz+ltBQ/cctAcODJlcPtEaHWI4r4H+kGm3X9Jux3IYLUjJO9jX0bnDawGOsSIiLiGoHJOaXSLN3QKYII6SX4gU4Q37JfBGCk7+mDlkYA5NSEHRolBVrhB/mJ1A5fmkPTVTud9MsEucJ7sR/OfYNW8ia5CwbvTBuC/5wt6sj4D7/iMku9lPXZZnC2cMRA8+h/z4pohXxnUH47vCBm9tQ3hiMSCQjifYxve9ezm8cm/3n0OvSMBbwXYZ3SB725X4fv9AGWYExkmLNuArwJEsQn7Vj7XmHnlzmanDpFrwBY2VnhffyIvmCupwjYWZZMCJ67k4V3m9Ul0Zx/baD4hupid9KkTKeMQ1zVocTDzGnSmT+Sx+HdoZhnQmh0o5uBEvP02FzLVeEncoGqhEgXzQ46R7N5ED+LzhrYV7mVsg7dF0n/nNt6C98WKB4iHLIQoXXaeEws0wr78ERxTjqLEmbxwQKJGUOMlsbF3mNB5dMYNRvYPYPRwpM04uSigbDPqupi/cD1LzABjEmtYC/e4SpVfDeLBwfLFdo4HQza2ffisEZ5o83o9pr4KN8RcrTqtWeGIDfHhO5oy48i5dH/lRm0uocNp9jITjUHiKD8MTObziKC9X28Px6ZATaWb5ZlrUzNiSHnaMNdM3L6hPX2Wod59rLiW9awvKdVm/i7Lilnmb/LPk3g+QPe/TcoH4hWr3YQ0BU0e0Ylv4dqQgFH4TQdh1q5qlzwGccU7eTUE1WsO7aDW7wMsG7HDTb3kMXqyrCGwqBPd0QW1aG5cRLd0TnBBXrwfv1PlJnrJs7qIWlppcU6BowXmD9uAa+V7YtgeZ2Hp8A89Uv+zdQLzw6kgMbtKiqDunofJUwetArkhiEr1j6r8e6LZ8e3luwOAQVcN3+MZlfW/C0q820R/hwNmUFSxvX7bYm/iDU+RMeu6SGxssjcypVHseo2VgMzZ/xZasJiPeSPmvDcU3bg2yEMI0XjBoe/xQCg8paINjz8IHGMVAWsi4ZAW2T88HA39WJl0VE1o4CJEqaDQGIE0M/jy9My6qqzDxi6P/VVgYEHwjsgciTQzhn0p3e83+XHWGD7V1BxLXxAcdJh+2X7+3wf5cwGaaMB/1DdUN/AiEkX0AEzrN7OE0A/avjnU5Guayck9d8D7OnrM9XJUfsJS1C8HuHJYp0ra9R476G0OkZbWcs4QDAnAd3L7Sgc9Zg45Ypb7gV5YGAGXpeSzEZ9DIEYfGHp/q4Q87/httbTNyIBhVSGeoC3QxkTCD8t3qSaZTHA39ioLBr5WdN9n42NWw0wh0ANtNNoa+n0zswEwZmnFBKb1rdpDyObaNTapoQAMXDTgmVkw9RzWuqhHtGFA45Brq/RDlMUHDv61U1rcqdreyM5jUVExGX2s9WB6YbHQV56LXBJSedEzLGgqUMnJRGPzxSu4w9/eRZ5jNazVfQPWX4EitkuANSQmhqofQGOzotIbkB3iElIZknF0zs5yu4vSRZKS5h2eTeT8HecQsg3apeSqYQGV8jCQcJJ2WTuBb3MZ7C9RUXysfa9OvkvOvGyjeVRRJLK03LbeWLMT8psGuqVhiv8kzXT46JHUI8wbpnoamlMjBHDLkg+qWR0swfxBK+eEW3SR3+gJ6hwU2K7qcmq9x2ZOqraf+TURnzfADwCtuQgPY8d/8DErGo6RGJIKngu3nrSJi+NSyIgRpcSLjkyPZWvS0a9PG97Rcs2qXMU4HKGVW18XLdr2tLC/nb8TtAbbZgN74ce86uxRB8YFz5hA/LF80/wCx6YWz2BvXyhIF9CT1GIiQxWR79nIRTXStQZrDbSIXkwgBq8M84eIFVW8iN4EmgFw/tiYrfri13RNEcgbFvi96ZCv2pCkufSfxASuFU8OCbgcMaXzAcPGazWtAdyKjoeOisxIuvhH0dNwKUZEIfxTUdceEVmoaIEoAXLodnhe9Z78XfPNilUIx5m1c1s8JMlqlAQaT79KIdWLUg714TsX3bPFQp6ZeEAxRdQWE31Ci5J9wTZGM1eEyw0u6hn/Kh4f//Nro5YV6fqP7nu1p45QtRgTG6W+iSjNaGifLfJURAag2G9rB+kRmNwj6FoQZ4WFnSdVqXupfq2T29TZua3J48CNDz3lu+qnbIAZDklMzbUQSktfaG5sxAZXRNS0+E55ljzuEWZzK/WPPYBluyZkTMp4HUFnFqE4cxn+c0Uef8uPFE9DI6exhVB9cVx3nyCjjbETMOjxub/ibWFm82ul11fZbgy53OtS2ypPopB/rskc8D2NpAlz8OpWf7U/msjTiKULLSSgu7ECcOYB/4H1MAVF5x71CmfShlnopnPIZK5FBYbXFN33jHPm5x3hPZVsx/57KIEkviqB21qbmFX8pWXOBgsqV5hDSQbKODJCoRVL3qXx4sjT0SaIDw/ekRUVhLf/toXEznrW9S1N2bnA4P8mJinc8EIk09RYUVx47Q7oQOYQJzFNanxI2KhMt2J/qePxEXir/PvlYD16QI41av9c8fw+kZZBrhXy4nSdVZ8T69E+dUY3RN3MWUhA2YVQaF5UFG0eZAHjBo8WqjNRpLRdGF/gkcdCoCmI5vHfxFeY0qt8Lg7Ily61RyjOCrgwc0au2AyOgtC7mIvEPnDbwDrxIaGukXXJd8L6ttzTVEktCZG/PcjGbU0noooQYkBjCEAHZ0aDuohWoyCRvtfeK6dLVclMYeT7sBw26lU9wO81UasXUpL8D8HKwv2HJx6QjTDRLayS0HQ+1eZDmP1oWXduZZ8cVH4gSJvAH/jEzz5yC1EuQrB+eFgzXkOgvW2Y1TJByZ44/QmSDZWeXK6LyGVr+GgSB4JBi99SFhnTiHLooivwDj9uoVWmHGqOq9s0DsG1IuwGO0Wm4SpFmZyhPnV+tLVeB6C8MHyFNbF5GHDkCovUHr6Lr/AeS4cEtHD3ArEDO+T2sHtHybgeUmBwpqDgsDGgHvGOWhkl+Kri1qWJaapJ9t0RaUkLSCXbevfKMW2NdwPRi+zd0URoZcaFusp998OMDaEw+uyHnwVnKkkmcJin936sg7wuuWtQLYU7cdcr75WM44UKu2c9Zo04jO9gyCXowqNRadSzqhRHWipkGEAZzXn295DkRizigQ2uPFg+H2q7lzeJIzep6Rw96MO2j9a3Q8z6XjsXsIOlTgiw0OV6srIqEFvDdd94+Jmv9iwDO+gPft5K0fxO0MzeZp6pD2BAiV5pG+nyx80eYKSzGg3TzBN2XdXuXynkcgoVPl5OeXWd4QbIww55e1tULJwM6xI0/SK4a965ROT7SsRkSHFSlu6iA9YbTviIq//JN6iQewl73k4fVhsrITIY5TyVlDlJPblRUcIpB07Dy7u/9qe0V05Sx1n9vtAHwWKXMHgYlgfoabTRSctkdcgNG6b1vnjPvi7PT1XxXdw7ha6JJSgUEnC3lVQK9gaRg76b+VWZp94iJgH9YOWsmkby6rMj9ZuvOSdDUJ/2TI8LbUYkqp9MbsAobvr2uQbqj/pIpna3djjmv6Ckv7EkTYLYT5a4NNLmVb8WaQWbxJRSW5AoLRRjPe8r61/haRqQY/mDMtpHxms65VaKYH991ni1JKoFd7J2CdD16H/VkniE9fVttwt7sPuqGNXLrjcmqIrqPORP2lRvmlqAcX8bQuYPgYTSpBpx58YQtTrb7bOZoQRrL/YHCwbCx7jllH29GShbITqYSN2yJKsFVbnPJr6ve3J3nib+63VcPYRK1rBmuVnwmYHoSItODbgaBtdPky93gGx7fo5cdJuUjEjcIHeiNUWgM/XshEm9oWu4hifzNzrwrzwGblxT6WO58YGlMuz76j6R4KBxd92IKkfGcx6e0jUt4+zMyhtv7udSeKMxHndhPJXd0gkD0Falm8c8BPaPwHp+U/RuN/y8+aO26aSvKFbHB1nNUR8C+rubLvHpR78od2y+uISv3Lye6Tupptbqd36pdq8EvmM6qST/9ee7OUDpTN7snMmQGiRWTsmja7t13bEGPNnOYtzx90GvlEvQNXGu/POVPeICZxiiJuH7pH9ztB+tDX7b8/XLoiqYeeJ2OoS+1OmzS0Rxh968gYV69HW5XZw8HXWd+zHXGdttiVBEA+nmm0PGoNsBgQhUZTlzbbm49SMIKDH6hKsHbVrxK4wEc77r5APVno60AwVVnL5Y+MhpxB/VwvJp8VjWdDz/MVh38zg7Uxw01Ha5KrsFmyu1094jv9PjsxIrDj1lSw4Nh6qAXqwB3QQN2tz0bNM1tUXFUI3BVhkzLvHLACa+Hig+cFZ6EPCeWmSP90U64ime5u2HxCZCbLFLwTUqqYP+oijAG4yPmnICJ6E0uxR7KV61VrJbWWChV/bnZahkghkeb+/ILy4+MMCTjUYLuO7iJTkn7dgt7jgqEoAG1ycplNDbKgxRUZ393TDw10iPWiGIgyjdmMIWG8pUI+RJz23Q+pHZVWOAaLY2JLH1btnglYIXz8jxJdKHNhtk97zMsJXL5qQC31k5n7Gsd2argIARYvfWXQ6+IPOXhIeWzQahsulfLcsVIfx/ZbZSjaz7aUhgg7WXcT7JMuiuGk0cvOVLdagZQLeheJJzeo4t36kpxBO6bD8r0CXVXOM+xytJK1LAIam0P2Fxxb++OF0ZnirpFYVarMH23gWb4beUDLsh5oyTkHNEalW8ujAi52Uy67ZIe4YrHs+vcsJ3KmklxSj7CSuM8fPtBd1IrdksMpL35JOh5YTuMOZiuxLlxFrIWlT2Sj7d1DAu0OutNU6IqF+7R9UC8nUvwg5eSTCbQOUDYSzXTTDq1L3jrfD1KYcK+hyNIzTDeotXkUtzOwunXkNsWsCRApsNG1UG0nRRaMDWmD35ffEqJ4PFmbLRESV6eaBWLHaVQDSUhBxe0mp0lIL/wGi5UOZkKTWgYb/IYIb0n7vjZ02cNadt0LzaG9bYaNwZk5U/J/MGhErJAvGSdnDz/ZuZd1aq+Gn2OLrEgabgIdHQbOCtUbKxrby6KGAMCZ69EGBIxmxZu01z10O0+hEhoyySo5FSy67c2WiZ7539B0FpxQMu4WzvCNtiQB51Q2m8wEDdFQwTmZjhSBOu1YnieIGkdNW1E8h0jgoiduYXjRWzwlEecocs9DHs+2NEmvVlJuXggCWbGADB6Sm0DqmOQ0+joJE9FirYsi9dXsrbGeaCvw3NBiVGzg7B0DUGXsfF2e0X+X7+JTiozxOaXB44Ieqy3lXYswxNyUQ9HMF9onbO9fMSGJZyC8i9jXtw9sg1gYdNR+lcKXUCAKmhJEKFSS+fARHn0wm+VuoV8OcBQop4ieGq+RTJ04N3a0UH3Zc4odAafjUZesOvUg1E65MVkSt3EM49hHB51PIGHYy8BbeWCr8zgVYapE21YcfW7EOGuFSnoEsd3z8p78Sa8QdqJ9VOHEpE6EOuDMjax2VDbeW0LAK3FpUzBRLceF4GPzBSojkmnedet9SOCtMY9R9kl+QujxUjZT/MNdokTyx9xV+U+SfIzgDYhWPe4bXqKa0lTFSjEEFWRX3D7DXeBcFfO7GgjqJpLFX6F3gkSWhW+0lt58d7IXmlLRX/essb2UO6Ol+/twU8V9CSfNX3efwZxphzTwpfneNNB+wYxKFr8g7l50E46TWIduyJNp5YjNeH5OHhgDKNyQuLqpZESuNRWI4D1QS/iBc4h5tunKUbcmJP8psRoUiJGaNwBQ666lFhFLA+Mjy0cyTaZWwbckixy2AnlfVnSygZq4p59rmh1JcTOLzM27o3ooI+/KdyFe8MM/paKZTn2fq8i4rKUcUeoaB38M2HLMLOWLFWIT85vdJ6yGiiP74eEzOhLSlI4XcxlCIQwbF8+3reCDe+4tGl3LTAI3TGyWjz321uObK2NLyjDoOja5t0Z8ZqY+lwOWj9oatqasGcPHEPk5Qw/lL2QK/LXha0RUzcgMf8LUkOhl5lssmufd387W++DvSz0IzPcHSoRFSCYMzvceSOZHJ2kf1xKMeQoHzbhUDat2b52gxvnK/MlQKM5xYFaKU/x1n7ouuvkdG2ftA/lJweqww734owXMd0GRT7q739o+f3FL+y0krsSkivh6CfAeE3A0y9OFHBeCWYqfkEB6DiwnevPSi3WPbttjh3kfafrVkCsLDIH0G63eLKoSzRPPpTpHAlv5ny7lXcD5Tm+WD50fZ4/S/W3laBJMguXRScCGN6xdnLSiewhv2olvcjz/Iz7vugdyqHgg5minRrBDzXa7yhGpAJhlYPt38G5yyO/7pYFn6apQIEN4653RatiAXJ/sqPkkp/55tCo69O0VWJfUj+zYVMzqNM4x+ZzDdCkttONwTnX+3g2f4850w43Pf3KUBxH+V9K48oa44vKQjWpwJwfkr13O+/fNemHngbDu/Bv1v5ySSm7DHXHyAxJgW8gHNm88ngDBd1sBOLMw4v1/rXPJhw+1GUDaPju6ZnQtJ+5N4JFuH3J8AcPK30S5+Fdv9tYQD8fJRKUk38eU5siFUX7/6lOlEZus11UtTH06/kaw3M4jPS2HnaQdqarpEhF8iaHXIArZF5cjA+6ku4aqRA2fYmj9dtD2yPL7OR8Rz7xhYRiu181pYl1r+cewYJX/Qf/WX2EiltMr3hMTMYyr+ddAOPgu0XWIupEJNlVrfSGoGUjU38Oe5rgAyeoCnyHSsRrqPtRgz80QGmcef27BDsW3+32Pmf/JGF/hNqVahtL4tSxqPqoDIDlEIfGU6kkZPkpn1DPj9BTj3rGOOqspcayUWkuzcs5RITTShuCv11KI5wblun1x333FgKt17tTYgri9AQIb/HwXoCOD4MfdOP1B+a/W/P9K4tCeSOMszRzm1N7kqB7LThgJSbJL9oyPBgefD4GbyQcqlPqVFZaKnEpSfxUkiWNI/qpmsQg+fKGGyPJ/7udTxuLDQE8nrkwrjZjuTVfg07qwzsM5+6MYnw/MzY9/K6VGpojlMpQuZQQ3yxmp/jV1eTtTU9JgGLr2DoIi4+krL5tchZpo2dVuOZHVeybn0PWIfTeZtZNILMmyMSpBtpdx3gnMQFMEmNct4XKM8szjtQEfZJSIGiuiJc9tD8VyT8kzn7vxG6tQOAQm9cvJvIMeMDGOtK0ZTj1UkbiOKDIS82LURHCysmkQUVsaQnpYA2Vp8PCeZ7zZRmGg0bvm7v96gXlT5yr7G4wu1ybjgWVQGNeRnyQtQWRC3Pf0zACn+zS1RyqJlCxq/AAVsMQbJbi6r8yM0I9cxGr+ygwqA8kytRxH1RltkagcVBjPz8ci/qrHaaS71hzUCJKnJ/RQ8wMZ/m9TTPqEGOWn8v/ZtIhKSR7kIWwX7md3ZRTv3alPhxv7ZS+ShppPhkVTsZIyJ1pJPiMrOlobiN9y9BpbXY/BXcBHGnKW2+aXMtPzx7vez/kK804B2CPY/kDBC1FQuhHjpOdFMwmhqCpLpF1UYN8k8YRmqucL6dBaXFmfwTGi6BHoXuA/BpN4nmw+4N83qVyVXDBQZwGShmj5tXPC5HZVvx88xmKxSbQo9XnoNdIw7e42thaDiKC/UbBH8MULWmQu/F45b7aKQU+X49AMkTh3nU7OEexIScjaPB2fh+LfASNTgObwssQ/NonmcOF91lUY7O4E5t/jfzxSTAI+FgGlk1tL6PLzpJ+eyfEn9bwGMzp28QQrP0UqVE3FZ5Tl6+rh9MjqW+n7xwTj/FGU9/vxG9+kPkKFkOuJbA0/zdzGfVZ24uZ2PogZJbSdqxEk5oKGRPEmDC1M2qoJmrmB7/3DxGOoTNfHA2VRPWtq6FtOs1l6HJSDyAzd/hzMg5euXUCJCj+Y3FVaxKg/leHlZ3kjVvROI8/wblA0FKUfQab5YxCFs9Znn0/vhzj859KO0X4gnAS7cyzs3hhiwYoJo89U/+9XbS3eESePgykK4Tz/ufujGl2ptoPiJG0vLKWEF0SEa/oBp+QDKPg1jF2OYoVPcwuSpcy82RDYq/rgAjKH7c9/R7mcoTv8ogmG6alGcZjdmXGgn7VnDFisv/T1B50k9XsTXEpLWKrBXlQpWQHNlaixu6yt2P6xxBfJEL8j0SeOJPsg6DQVmvAb0cCqjWR5HgFV02g+QalddbURJlXG8aDHT2rgUJ/jaImKhfg/VwGavxMcCxKt3L33+LokkfOVQaUlDoullQNC6rRZLefMBpeSX6NBBhB1w0eDORypTw9PbMp3B+xj7+zBymfhRReAyUELPjd+JrxcZ855cmTlbzSaVh8ukfJ5WRh5ovuCBpD9xIRxfIalHIADBNJRWsoaPwS8uLi1cYUgadI64uxyv0FEpU6BFBuj7dpT8/Uj8Su+tKKD5W0WKOVUGI9eETQLU6TPUva/15oytieHvedS8TP6zrxUqrELkGSDfYLr4mqrhfU2zhmC0QOUS1cqs1xdIMvSgpFfuEM5z2nHANXp6NDXaSSIoRbWhOHD4GRYCvebtwNnWD3kLnSi5kdINTqALKQ13vCQrK9iX4tcpBWtSu8snQcOSWmntm2X6DUIGW1cqjYsGVLL2auNYcohmnbATZeJ3FPVSb6jG1NadOFC61Rk6qrQfKk1m0YqAvZnGi31IC6GOb2LdFaoidsdTz/oEUt59uGfzH0WpEPlgvWLAKuiFLenJFfkIvIn5r10OLdLB9khY1aRVZd57NmfUvIkjuY/KfX0ZybtzqGRUiaFYOwAeEZPWEh9Rp0a1TitWP/LCFMuu6AQzn9ofIhl2jKYE3/2TTZpWaR5kMkaRyREc8Dm+ItYj7EszHlrUPCleRANF1CD1jJ++AWxpv42PY4QJ+bTSumj6oxHuwnKY8T3KsB+2KIA2k0bnLPhC3Sm65UJyyM++Em7vQiK72nmLhuq85CvDpdpKByR9yxl4JIHBE1on4mo6ybuhEd3m1jQBEwQJ9sFPst54RRUGGE6ak+rjwWAQd8lQdAGDeqVzYe2m/tbc3CHQK2yYYOg7xquIMDgaq4kRejjoPi8INGOwi84V2bJHioyQ85Ijx9hn21bk9QB9R3368Zj1F2h9zD8VvG/1jY57EeqjL/FJlAiAnRJ6NU8IqUmSk7oX/K9QIP0BW2Hw+DAogAcC+y//uLUWmOzxRoDumVIxns36mfMX7hQgR9SbGU6Qjq0H7JmfMegycIwuMt1JiaRp28IFVBHTtYtDjufVD6HFjjtD3TU6SRN9LmcPKZtC4J7D8ecxYYkrSryv9DZIZGK6/T+3rq7fEu4ZUX1KugTGFq9qBKHp7AVQbWir/SwM2Dp+m6V0CRWe0suYhdWAQRbu68TmHoVz/0T7X44Cu/uT2swVFu+Wmqm+2o5Q8XGoaFbTPEqujPRY+ShepzaViib/geCwgEQilaPJ+BvWyBKsm1/+7xcm9h6s/g8YOnpHiFD2U8GC0VCKsRzke6nFaPlJfelZGAkq11cwS3KhoD9S8CMwuDxYNahzaYaIcJW6XPJlrgeTxWTf/9ZobJYQH+G87PZ+1e5zPYojy31BIvhtx74FHpgY6HCOYtx9HZNuZoWfcMXCUHqryUYhfduMgx/XnvsjhWPE183m7Fub3XZoVZj2yQ5mrTdO0jOjIK7U5F8exfz58Z80jwutJP+M2DSIgg5Qbr7Y6aplvv2ubL+x+znPRj0fjGmE8coGeIr3Xn44S3FDRwJ7ceAdBHPoUtM/qQU24Q+IGPBUJyOcTzZYe2LYHqm98slAid5fhPyKNaYE/HgMsbLSJGdVl9HmFsZsggzYgY+YJ0I3eFW2cUhL4+SiuTuIYhWuvytGMVJizFg0umwCdk1FHgjV3Y9zJ/A9/H5VjtV/8+6OMkBcIYotAIErDOF0BbPJsuazB+OhA4rPj86oale5HB2VHNEN8kDzuaaDood89+0SK1cc+5gB71p34pMQmrjcJNvSE3rkigN78MZAAbAvUIAKz7u3ij6REpbP6xjI1H7omo0I/OeEcV3Q9ESvgmkL6sx40Vc+GFVYUJziMimUUKzymnZk3w+2m8VI8yv/PdiJy2BMm00AkHu65EvFtZKd2yGL/QLMLdm5FvdrVVw/2lDqLq/fHMVNzRlHfEemq+IBsR98DIHnFnpoB0VNgTxR7JERKbCmrbzjCVxcM7y05x1LMFMvmvj4RtXEdfOwzzIw7pHkqM8+bzsODSiZSCOWvW7wKtfGvOsRiWfFbOGqTnas5oOMcJQPOTkOhPWm/BAVXi8WkuGDltU8hgH97txbJsE0aQPpHron7UrIMPqXPvuaRBF9pCQ1fx0/Ei2GmdOfc6DPBa7UBJ4Bu9mDfqUoehohoTZssWe0dMWh76ICYV959OLICL8tPp/zBJ//K2AIbG2Alp31qS1uT6Db/odRQ+dRj/APlkbsEhHHaHmi6PfWi2FJ0NUcShjkZ0fRYdTAuogt/6f0ONH7OJaKiGqaYgLevaC39Cs/VWpVKSrviAGqfw8yvkKnVn22eoHsRoBHtIW9UgRhdbdi01wHx42Pf/DjibIPK1S58nM1s/qEo4kMGM+yZtz5B5/ivD96t+96MPYKFqtrSxylxItGduwiH7AU53snwBdjsnEeefj9J9+2yRGLAeyFbiwTnUsnkTOqrd4OfEatRfIzIUVz6yh87Eab7hORWNMMrwjwLGWjOSwX9qVe9huGGuJ+O17V16pJ9G83An2i8D5wenQ/B/OfYOnzl2jt6Y6DHfayFQI9Wv5zj7RQI7cu0kk6TCz8QCLHkmlRl9tZbVhHky/+aPaCOczNzIyjFvVgxdEOBCjYuZjr5ygnCrFHUw5+FgawbUz4xeuPve0avyHox0ZZ6DCeW9Z9/FFUJKm4zWEwnfwjlL9rRT8sF2xyOmr/Dkb7LXVcrtX47xFehyRiFrVSsa6M4mhvqb84I/l5WxG7114Plv5dQaSI1FaZFtnAE6qxbd4jKeXx4dSn6Pzd5BKpBwFSFbEk8QiLRM4q3VVgyABFBoMkPNpAIQkLXMnR++T4EiBvLU2vFjTcKmoiB0w258o6OaGZPjPj33o3mrcDZ6q033Xfts3mLv0Ox1a1Pa1yp1A2Ou/fSiljQqjbkN0+mRFMzSnj/ydovIvoxeeDDuUqnh94oVwtORSe/9Gl8SNAJUGcqZqEaUBC+iL8XV+BSadlWobpJgcWAc4S3OYgPiF9I0Ip47fVluhfNkovpJXBrpaByE+xhh17YzU9v0RcXU+SeDVQ1v2YvGjHd0OsXZJvEheaolT/D7X/8a8tCBsRGnBW1EYV4h9cNIJQ3HQpS7JIZ+L06CVnY04X5XHGcz937l8V9x5NfQdelESs4At+D90Yog7rVKjujoa2PJmTEBOKDp5QLmNzixx/Jza8F7rztjFNcrYX6fOn1D0u5cphOf17qAVewvU30DFgSaCWY5OOnoEvvEvXRUy/HmFP2FIHuPDOGPEahtriJ/CyBFxoaib3QZbxwwG0+MX/vGbxJXlc1oWm7EdXZavyQr1fxdzpWeRLncMgpU7olJFQfuDOMhotTJOMw5kNMSDQyz7KR26HvhUb8NXEMa9GW1U3y4LUKgGfvi/KaBNgqW4IWsuuFkE/rv2VC/xg92l/kf+G7BU+B+MTDXuQ4VPZo/GC7tdDiaxwkGK092cwKFAdO5QKysswHoi7VmFrUPLcmMn1LwpgX57yKguVHI95j9QDp5Kt89HBNoGF+EyZ7tGS/fbAmwx/YsG5JWUCcQLrsrT5ANoGeGQpwhVYgYwoz/9+gDd4BsEVoeucHocKz7K3hPSX0agzvMquuXDKDofgwDpf",
-      "encrypted_at": "2027-01-02T05:52:45.845449+00:00"
+      "salt": "05phY2OPaUCJRuLZJYI2AA==",
+      "iv": "azPUznp6xZqni2jF",
+      "ciphertext": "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",
+      "encrypted_at": "2027-01-02T06:14:58.721704+00:00"
     }
   }
 }
