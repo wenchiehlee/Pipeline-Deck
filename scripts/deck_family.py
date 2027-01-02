@@ -11,7 +11,7 @@ VISIBILITY = {"公開": "public", "授權": "restricted", "私人": "private"}
 STATUS = {"已上線": "live", "未部署": "not_deployed", "受阻": "blocked"}
 ICONS = {"UX-Deck": "🦌", "Skill-Deck": "🐇", "Analytics-Deck": "📊", "Pipeline-Deck": "⚙️",
          "Data-Deck": "📈", "Llm-Deck": "🧠", "Docker-Deck": "🐳",
-         "Secret-Deck": "🔑", "Company-Deck": "🏢", "Theme-Deck": "🧩", "KOL-Deck": "🎤",
+         "Secret-Deck": "🔑", "Agent-Deck": "🤖", "Company-Deck": "🏢", "Theme-Deck": "🧩", "KOL-Deck": "🎤",
          "Map-Deck": "🗺️", "Mail-Deck": "✉️", "Photo-Deck": "📷", "Book-Deck": "📚",
          "Music-Deck": "🎵"}
 
@@ -27,7 +27,7 @@ def _url(cell, repo):
     pages = re.fullmatch(r"\[Pages\]\((https://[A-Za-z0-9-]+\.github\.io/[\w.-]+/)\)", cell)
     if pages:
         return pages[1]
-    nas = re.fullmatch(r"\[NAS(?: · (?:授權|404))?\]\((https://[a-z0-9.-]+\.ts\.net/[a-z0-9-]+/)"
+    nas = re.fullmatch(r"\[NAS(?: · (?:授權|404))?\]\((https?://[a-z0-9.-]+\.ts\.net(?::\d{1,5})?/[a-z0-9-]+/?)"
                        r"(#repo=([\w.-]+/[\w.-]+))?\)", cell)
     if not nas or (nas[3] and nas[3] != repo):
         raise ValueError("Invalid Portal link")

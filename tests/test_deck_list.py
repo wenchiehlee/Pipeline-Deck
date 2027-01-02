@@ -80,9 +80,19 @@ class DeckList(unittest.TestCase):
     def test_invalid_rows(self):
         for bad in (NEW.replace("✉️ | 私人", "✉️ | 公開"),
                     NEW.replace("已上線 | [Pages](https://a.github.io/open/)", "已上線 | 未確認"),
-                    NEW.replace("https://a.github.io/open/", "javascript:alert(1)")):
+                    NEW.replace("https://a.github.io/open/", "javascript:alert(1)"),
+                    NEW.replace("https://nas.example.ts.net/secret-deck/", "http://evil.example.com/dashboard")):
             with self.assertRaises(ValueError):
                 entries(bad)
+
+    def test_tailscale_http_port_portal_supported(self):
+        row = f"| Agent-Deck | {repo('ZhongZheng782/Llm-Cli-APIServer')} | DevOps | Central Hub | [NAS](http://llm-cli-api.tail28f10.ts.net:5001/dashboard) |"
+        parsed = entries(table(COMPACT_HEADER, row))
+        self.assertEqual(len(parsed), 1)
+        self.assertEqual(parsed[0]["name"], "Agent-Deck")
+        self.assertEqual(parsed[0]["icon"], "🤖")
+        self.assertEqual(parsed[0]["status"], "live")
+        self.assertEqual(parsed[0]["url"], "http://llm-cli-api.tail28f10.ts.net:5001/dashboard")
 
     def test_full_list_refused_inside_public_site(self):
         with tempfile.TemporaryDirectory() as tmp:

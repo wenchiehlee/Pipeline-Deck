@@ -52,7 +52,9 @@
   }
 
   function link(label, url, deck, className) {
-    if (typeof url !== "string" || url.indexOf("https://") !== 0) return null;
+    if (typeof url !== "string" ||
+      (url.indexOf("https://") !== 0 &&
+        !/^http:\/\/[a-z0-9.-]+\.ts\.net(?::\d{1,5})?\//.test(url))) return null;
     var a = el("a", className, label);
     a.href = url;
     a.setAttribute("aria-label", deck + " " + label);
