@@ -1,15 +1,48 @@
 {
-  "generated_at": "2027-01-02T09:28:52.469104+00:00",
+  "generated_at": "2027-01-02T09:43:12.937574+00:00",
   "total_repos": 121,
   "total_repos_with_actions": 82,
   "total_workflows": 268,
   "scheduled_telemetry": {
     "total_monitored_schedules": 78,
     "critical_consecutive_4_count": 0,
-    "warning_consecutive_1_to_3_count": 0,
-    "healthy_count": 78,
+    "warning_consecutive_1_to_3_count": 1,
+    "healthy_count": 77,
     "critical_alerts": [],
-    "warning_alerts": [],
+    "warning_alerts": [
+      {
+        "repo": "wenchiehlee-money/My-TW-Coverage",
+        "workflow_name": "Daily Update Financials & Valuation",
+        "file": "daily_update.yml",
+        "path": ".github/workflows/daily_update.yml",
+        "consecutive_failures": 1,
+        "recent_4_icons": "❌✅✅✅",
+        "latest_conclusion": "failure",
+        "latest_event": "schedule",
+        "latest_run_at": "2027-01-02T08:43:54Z",
+        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/53273874506",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "update"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "update"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "update"
+          }
+        ]
+      }
+    ],
     "healthy_workflows": [
       {
         "repo": "WJLEE1020/GoogleSheet.Banks",
@@ -745,26 +778,6 @@
         "annotations": []
       },
       {
-        "repo": "wenchiehlee-money/My-TW-Coverage",
-        "workflow_name": "Daily Update Financials & Valuation",
-        "file": "daily_update.yml",
-        "path": ".github/workflows/daily_update.yml",
-        "consecutive_failures": 0,
-        "recent_4_icons": "✅✅✅❌",
-        "latest_conclusion": "success",
-        "latest_event": "schedule",
-        "latest_run_at": "2027-01-02T03:01:13Z",
-        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/53239261635",
-        "annotations": [
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Process completed with exit code 1.",
-            "job_name": "update"
-          }
-        ]
-      },
-      {
         "repo": "wenchiehlee-money/TAIEX.TW",
         "workflow_name": "Daily Data Gap Scan",
         "file": "daily-gap-scan.yml",
@@ -921,9 +934,9 @@
         "consecutive_failures": 0,
         "recent_4_icons": "✅✅✅✅",
         "latest_conclusion": "success",
-        "latest_event": "push",
-        "latest_run_at": "2027-01-02T09:13:14Z",
-        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53276884301",
+        "latest_event": "workflow_dispatch",
+        "latest_run_at": "2027-01-02T09:28:27Z",
+        "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53278476867",
         "annotations": []
       },
       {
@@ -1402,10 +1415,10 @@
     "private_repo_count": 46,
     "secret_scanning_enabled_count": 75,
     "push_protection_enabled_count": 75,
-    "dependabot_updates_enabled_count": 112,
+    "dependabot_updates_enabled_count": 121,
     "public_secret_scanning_enabled_count": 75,
     "public_push_protection_enabled_count": 75,
-    "public_dependabot_updates_enabled_count": 74,
+    "public_dependabot_updates_enabled_count": 75,
     "total_open_dependabot_alerts": 37,
     "dependabot_breakdown": {
       "critical": 0,
@@ -1413,11 +1426,11 @@
       "medium": 19,
       "low": 6
     },
-    "total_open_codeql_alerts": 5,
+    "total_open_codeql_alerts": 138,
     "codeql_breakdown": {
-      "critical": 0,
-      "high": 5,
-      "medium": 0,
+      "critical": 3,
+      "high": 35,
+      "medium": 100,
       "low": 0
     },
     "total_malware_alerts": 0,
@@ -1573,6 +1586,166 @@
         "malware_items": []
       },
       {
+        "repo": "ZhongZheng782/Synology-Photo-Tagger",
+        "org": "ZhongZheng782",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 17,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 3,
+          "medium": 14,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 17,
+            "rule_id": "py/weak-sensitive-data-hashing",
+            "description": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/17"
+          },
+          {
+            "number": 16,
+            "rule_id": "py/weak-sensitive-data-hashing",
+            "description": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/16"
+          },
+          {
+            "number": 15,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/15"
+          },
+          {
+            "number": 14,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/14"
+          },
+          {
+            "number": 13,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/13"
+          },
+          {
+            "number": 12,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/12"
+          },
+          {
+            "number": 11,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/11"
+          },
+          {
+            "number": 10,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/10"
+          },
+          {
+            "number": 9,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/9"
+          },
+          {
+            "number": 8,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/8"
+          },
+          {
+            "number": 7,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/7"
+          },
+          {
+            "number": 6,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/6"
+          },
+          {
+            "number": 5,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/5"
+          },
+          {
+            "number": 4,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/4"
+          },
+          {
+            "number": 3,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "py/stack-trace-exposure",
+            "description": "Information exposure through an exception",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
         "repo": "ZhongZheng782/TravelAPP",
         "org": "ZhongZheng782",
         "is_private": true,
@@ -1702,6 +1875,334 @@
         "malware_items": []
       },
       {
+        "repo": "wenchiehlee/GoogleSearch.Factset",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 11,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 4,
+          "medium": 7,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 11,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/11"
+          },
+          {
+            "number": 10,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/10"
+          },
+          {
+            "number": 9,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/9"
+          },
+          {
+            "number": 8,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/8"
+          },
+          {
+            "number": 7,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/7"
+          },
+          {
+            "number": 6,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/6"
+          },
+          {
+            "number": 5,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/5"
+          },
+          {
+            "number": 4,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/4"
+          },
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/mcp-cli",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 7,
+        "codeql_breakdown": {
+          "critical": 3,
+          "high": 0,
+          "medium": 4,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 7,
+            "rule_id": "actions/untrusted-checkout/critical",
+            "description": "Checkout of untrusted code in a privileged context",
+            "severity": "critical",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/7"
+          },
+          {
+            "number": 6,
+            "rule_id": "actions/code-injection/critical",
+            "description": "Code injection",
+            "severity": "critical",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/6"
+          },
+          {
+            "number": 5,
+            "rule_id": "actions/code-injection/critical",
+            "description": "Code injection",
+            "severity": "critical",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/5"
+          },
+          {
+            "number": 4,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/4"
+          },
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/InvestorConference",
+        "org": "wenchiehlee-money",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 6,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 4,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 6,
+            "rule_id": "js/incomplete-multi-character-sanitization",
+            "description": "Incomplete multi-character sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/6"
+          },
+          {
+            "number": 5,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/5"
+          },
+          {
+            "number": 4,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/4"
+          },
+          {
+            "number": 3,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/Facebook.Fetch",
+        "org": "wenchiehlee-money",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 5,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 4,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 5,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/5"
+          },
+          {
+            "number": 4,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/4"
+          },
+          {
+            "number": 3,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
         "repo": "wenchiehlee/Pipeline-Deck",
         "org": "wenchiehlee",
         "is_private": false,
@@ -1766,6 +2267,1566 @@
         "malware_items": []
       },
       {
+        "repo": "wenchiehlee/wenchiehlee.github.io",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 5,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 5,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 5,
+            "rule_id": "js/html-constructed-from-input",
+            "description": "Unsafe HTML constructed from library input",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/wenchiehlee.github.io/security/code-scanning/5"
+          },
+          {
+            "number": 4,
+            "rule_id": "js/html-constructed-from-input",
+            "description": "Unsafe HTML constructed from library input",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/wenchiehlee.github.io/security/code-scanning/4"
+          },
+          {
+            "number": 3,
+            "rule_id": "js/html-constructed-from-input",
+            "description": "Unsafe HTML constructed from library input",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/wenchiehlee.github.io/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "js/prototype-pollution-utility",
+            "description": "Prototype-polluting function",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/wenchiehlee.github.io/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/wenchiehlee.github.io/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/GoodInfo.Test",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 4,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 1,
+          "medium": 3,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 4,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/GoodInfo.Test/security/code-scanning/4"
+          },
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/GoodInfo.Test/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/GoodInfo.Test/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/GoodInfo.Test/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/diagram-design",
+        "org": "wenchiehlee-money",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 4,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 4,
+          "medium": 0,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 4,
+            "rule_id": "py/bad-tag-filter",
+            "description": "Bad HTML filtering regexp",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/4"
+          },
+          {
+            "number": 3,
+            "rule_id": "py/bad-tag-filter",
+            "description": "Bad HTML filtering regexp",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "py/bad-tag-filter",
+            "description": "Bad HTML filtering regexp",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "py/bad-tag-filter",
+            "description": "Bad HTML filtering regexp",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/ConceptStocks",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 1,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/ic.tpex.org.tw",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 1,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/InvestorEvents",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 1,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 1,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/GoogleAlertManager",
+        "org": "wenchiehlee-money",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 1,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/mkdocs-investment",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 3,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mkdocs-investment/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mkdocs-investment/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mkdocs-investment/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/mkdocs-life",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 3,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mkdocs-life/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mkdocs-life/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mkdocs-life/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/Python-Actions.OpenAI",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 3,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAI/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAI/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAI/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/Python-Actions.OpenAPI",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 3,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/Python-Actions.PER",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 3,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.PER/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.PER/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.PER/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/rss2md",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 3,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/rss2md/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/rss2md/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/rss2md/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/Selenium-Actions.Auction",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 3,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/Selenium-Actions.IPO",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 3,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/twstock",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 3,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 3,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 3,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/twstock/security/code-scanning/3"
+          },
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/twstock/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/twstock/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "ZhongZheng782/YoutubeAudio.Fetch",
+        "org": "ZhongZheng782",
+        "is_private": false,
+        "dependabot_total": 1,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "dependabot_items": [
+          {
+            "number": 49,
+            "package": "pillow",
+            "severity": "medium",
+            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+            "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/dependabot/49"
+          }
+        ],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 1,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/MarketCostDistribution",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/MarketCostDistribution/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/MarketCostDistribution/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/MOPS",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 1,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "py/clear-text-logging-sensitive-data",
+            "description": "Clear-text logging of sensitive information",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/MOPS/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/MOPS/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/AI-Benchmark",
+        "org": "wenchiehlee-money",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/AI-Benchmark/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/AI-Benchmark/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/skills",
+        "org": "wenchiehlee-money",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 2,
+          "medium": 0,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/skills/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "py/incomplete-url-substring-sanitization",
+            "description": "Incomplete URL substring sanitization",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/skills/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/AI-Benchmark",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/AI-Benchmark/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/AI-Benchmark/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/GoPublic",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoPublic/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/GoPublic/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/mkdocs",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mkdocs/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/mkdocs/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/Python-Actions.FinMind",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/wjlee-barco",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/wjlee-barco/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/wjlee-barco/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "ZhongZheng782/Win11",
+        "org": "ZhongZheng782",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Win11/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Win11/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "ZhongZheng782/Yahoo.Finance",
+        "org": "ZhongZheng782",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 2,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 2,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Yahoo.Finance/security/code-scanning/2"
+          },
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/Yahoo.Finance/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/poorstock",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/poorstock/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/TaiwanHouse",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/TaiwanHouse/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-investment/TaiwanLoanInterest",
+        "org": "wenchiehlee-investment",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 1,
+          "medium": 0,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "py/bad-tag-filter",
+            "description": "Bad HTML filtering regexp",
+            "severity": "high",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-investment/TaiwanLoanInterest/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/TaiwanLifeInsurance",
+        "org": "wenchiehlee-money",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/TaiwanLifeInsurance/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee-money/VIX",
+        "org": "wenchiehlee-money",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee-money/VIX/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/Python-Actions.ChatGPTAutomation",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python-Actions.ChatGPTAutomation/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "wenchiehlee/Python.TWSE-History",
+        "org": "wenchiehlee",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/wenchiehlee/Python.TWSE-History/security/code-scanning/1"
+          }
+        ],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
         "repo": "wenchiehlee/skills",
         "org": "wenchiehlee",
         "is_private": false,
@@ -1793,6 +3854,38 @@
           "low": 0
         },
         "codeql_items": [],
+        "malware_total": 0,
+        "malware_items": []
+      },
+      {
+        "repo": "ZhongZheng782/GoPublic",
+        "org": "ZhongZheng782",
+        "is_private": false,
+        "dependabot_total": 0,
+        "dependabot_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "dependabot_items": [],
+        "codeql_total": 1,
+        "codeql_breakdown": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "codeql_items": [
+          {
+            "number": 1,
+            "rule_id": "actions/missing-workflow-permissions",
+            "description": "Workflow does not contain permissions",
+            "severity": "medium",
+            "tool": "CodeQL",
+            "html_url": "https://github.com/ZhongZheng782/GoPublic/security/code-scanning/1"
+          }
+        ],
         "malware_total": 0,
         "malware_items": []
       },
@@ -1857,37 +3950,6 @@
         "codeql_items": [],
         "malware_total": 0,
         "malware_items": []
-      },
-      {
-        "repo": "ZhongZheng782/YoutubeAudio.Fetch",
-        "org": "ZhongZheng782",
-        "is_private": false,
-        "dependabot_total": 1,
-        "dependabot_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 1,
-          "low": 0
-        },
-        "dependabot_items": [
-          {
-            "number": 49,
-            "package": "pillow",
-            "severity": "medium",
-            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
-            "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/dependabot/49"
-          }
-        ],
-        "codeql_total": 0,
-        "codeql_breakdown": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 0
-        },
-        "codeql_items": [],
-        "malware_total": 0,
-        "malware_items": []
       }
     ],
     "repos_without_secret_scanning": [
@@ -1898,7 +3960,7 @@
         "html_url": "https://github.com/wenchiehlee-life/Plant-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled",
+        "dependabot_updates": "enabled",
         "self_hosted_scan": {
           "org": "wenchiehlee-life",
           "status": "clean",
@@ -2003,7 +4065,7 @@
         "html_url": "https://github.com/wenchiehlee-money/Company-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled",
+        "dependabot_updates": "enabled",
         "self_hosted_scan": {
           "org": "wenchiehlee-money",
           "status": "clean",
@@ -2108,7 +4170,7 @@
         "html_url": "https://github.com/wenchiehlee-money/Theme-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled",
+        "dependabot_updates": "enabled",
         "self_hosted_scan": {
           "org": "wenchiehlee-money",
           "status": "clean",
@@ -2143,7 +4205,7 @@
         "html_url": "https://github.com/wenchiehlee-money/TW-Margin-Monitor",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled",
+        "dependabot_updates": "enabled",
         "self_hosted_scan": {
           "org": "wenchiehlee-money",
           "status": "clean",
@@ -2178,7 +4240,7 @@
         "html_url": "https://github.com/wenchiehlee/KOL-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled",
+        "dependabot_updates": "enabled",
         "self_hosted_scan": {
           "org": "wenchiehlee",
           "status": "clean",
@@ -2213,7 +4275,7 @@
         "html_url": "https://github.com/wenchiehlee/Map-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled",
+        "dependabot_updates": "enabled",
         "self_hosted_scan": {
           "org": "wenchiehlee",
           "status": "clean",
@@ -3080,7 +5142,7 @@
         "html_url": "https://github.com/ZhongZheng782/Secret-Deck",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled",
+        "dependabot_updates": "enabled",
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "findings",
@@ -3115,7 +5177,7 @@
         "html_url": "https://github.com/ZhongZheng782/Synology-DSM-SDK",
         "secret_scanning": "disabled",
         "push_protection": "disabled",
-        "dependabot_updates": "disabled",
+        "dependabot_updates": "enabled",
         "self_hosted_scan": {
           "org": "ZhongZheng782",
           "status": "clean",
@@ -3424,13 +5486,7 @@
         }
       }
     ],
-    "public_repos_without_dependabot_updates": [
-      {
-        "repo": "wenchiehlee/RSNA-Pneumonia-Detection-Challenge",
-        "org": "wenchiehlee",
-        "html_url": "https://github.com/wenchiehlee/RSNA-Pneumonia-Detection-Challenge"
-      }
-    ],
+    "public_repos_without_dependabot_updates": [],
     "private_self_hosted_scan": {
       "generated_at": "2027-01-02T03:37:49.643637+00:00",
       "scanners": [
@@ -4570,13 +6626,13 @@
     }
   },
   "runner_telemetry": {
-    "total_annotation_count": 14,
+    "total_annotation_count": 16,
     "affected_schedule_count": 6,
     "affected_repo_count": 6,
     "runner_env_annotation_count": 0,
     "runner_env_schedule_count": 0,
     "runner_env_repo_count": 0,
-    "workflow_runtime_annotation_count": 14,
+    "workflow_runtime_annotation_count": 16,
     "workflow_runtime_schedule_count": 6,
     "workflow_runtime_repo_count": 6,
     "message_groups": [
@@ -4584,7 +6640,7 @@
         "level": "failure",
         "category": "workflow_runtime",
         "message": "Process completed with exit code 1.",
-        "count": 4,
+        "count": 6,
         "repos": [
           "wenchiehlee-money/GoogleAlertManager",
           "wenchiehlee-money/My-TW-Coverage",
@@ -4680,7 +6736,7 @@
         "level": "failure",
         "category": "workflow_runtime",
         "message": "Process completed with exit code 1.",
-        "count": 4,
+        "count": 6,
         "repos": [
           "wenchiehlee-money/GoogleAlertManager",
           "wenchiehlee-money/My-TW-Coverage",
@@ -4772,6 +6828,35 @@
     ],
     "affected_schedules": [
       {
+        "repo": "wenchiehlee-money/My-TW-Coverage",
+        "workflow_name": "Daily Update Financials & Valuation",
+        "file": "daily_update.yml",
+        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/53273874506",
+        "annotations": [
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "update",
+            "category": "workflow_runtime"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "update",
+            "category": "workflow_runtime"
+          },
+          {
+            "level": "failure",
+            "title": "",
+            "message": "Process completed with exit code 1.",
+            "job_name": "update",
+            "category": "workflow_runtime"
+          }
+        ]
+      },
+      {
         "repo": "ZhongZheng782/Yahoo.Finance",
         "workflow_name": "Daily Yahoo Finance Fetch",
         "file": "Actions-fetch.yaml",
@@ -4854,21 +6939,6 @@
             "title": "",
             "message": "Process completed with exit code 1.",
             "job_name": "fetch",
-            "category": "workflow_runtime"
-          }
-        ]
-      },
-      {
-        "repo": "wenchiehlee-money/My-TW-Coverage",
-        "workflow_name": "Daily Update Financials & Valuation",
-        "file": "daily_update.yml",
-        "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/53239261635",
-        "annotations": [
-          {
-            "level": "failure",
-            "title": "",
-            "message": "Process completed with exit code 1.",
-            "job_name": "update",
             "category": "workflow_runtime"
           }
         ]
@@ -5702,12 +7772,149 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 17,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 3,
+              "medium": 14,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 17,
+                  "rule_id": "py/weak-sensitive-data-hashing",
+                  "description": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/17"
+                },
+                {
+                  "number": 16,
+                  "rule_id": "py/weak-sensitive-data-hashing",
+                  "description": "Use of a broken or weak cryptographic hashing algorithm on sensitive data",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/16"
+                },
+                {
+                  "number": 15,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/15"
+                },
+                {
+                  "number": 14,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/14"
+                },
+                {
+                  "number": 13,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/13"
+                },
+                {
+                  "number": 12,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/12"
+                },
+                {
+                  "number": 11,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/11"
+                },
+                {
+                  "number": 10,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/10"
+                },
+                {
+                  "number": 9,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/9"
+                },
+                {
+                  "number": 8,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/8"
+                },
+                {
+                  "number": 7,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/7"
+                },
+                {
+                  "number": 6,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/6"
+                },
+                {
+                  "number": 5,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/5"
+                },
+                {
+                  "number": 4,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/4"
+                },
+                {
+                  "number": 3,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "py/stack-trace-exposure",
+                  "description": "Information exposure through an exception",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Synology-Photo-Tagger/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -5811,12 +8018,29 @@
               ]
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 1,
+              "medium": 1,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/YoutubeAudio.Fetch/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -5995,12 +8219,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Yahoo.Finance/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Yahoo.Finance/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -6751,12 +8992,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Win11/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/Win11/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -6966,12 +9224,21 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 1,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 1,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/ZhongZheng782/GoPublic/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -6999,7 +9266,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -7821,7 +10088,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -8082,9 +10349,9 @@
       ],
       "actions_quota": {
         "month": "2027-01",
-        "used_minutes": 170,
+        "used_minutes": 172,
         "included_minutes": 2000,
-        "usage_pct": 8.5,
+        "usage_pct": 8.6,
         "source": "billing_api",
         "source_label": "官方帳單",
         "plan": "free",
@@ -8176,12 +10443,101 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 11,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 4,
+              "medium": 7,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 11,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/11"
+                },
+                {
+                  "number": 10,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/10"
+                },
+                {
+                  "number": 9,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/9"
+                },
+                {
+                  "number": 8,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/8"
+                },
+                {
+                  "number": 7,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/7"
+                },
+                {
+                  "number": 6,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/6"
+                },
+                {
+                  "number": 5,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/5"
+                },
+                {
+                  "number": 4,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/4"
+                },
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoogleSearch.Factset/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8224,12 +10580,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 3,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mkdocs-investment/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mkdocs-investment/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mkdocs-investment/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8272,12 +10653,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 3,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mkdocs-life/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mkdocs-life/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mkdocs-life/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8319,12 +10725,69 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
-              "critical": 0,
+              "total": 7,
+              "critical": 3,
               "high": 0,
-              "medium": 0,
+              "medium": 4,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 7,
+                  "rule_id": "actions/untrusted-checkout/critical",
+                  "description": "Checkout of untrusted code in a privileged context",
+                  "severity": "critical",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/7"
+                },
+                {
+                  "number": 6,
+                  "rule_id": "actions/code-injection/critical",
+                  "description": "Code injection",
+                  "severity": "critical",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/6"
+                },
+                {
+                  "number": 5,
+                  "rule_id": "actions/code-injection/critical",
+                  "description": "Code injection",
+                  "severity": "critical",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/5"
+                },
+                {
+                  "number": 4,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/4"
+                },
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mcp-cli/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8366,12 +10829,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mkdocs/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/mkdocs/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8440,12 +10920,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.FinMind/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8501,12 +10998,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 3,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAI/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAI/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAI/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8562,12 +11084,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 3,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.OpenAPI/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8623,12 +11170,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 3,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.PER/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.PER/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.PER/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8684,12 +11256,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 3,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/rss2md/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/rss2md/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/rss2md/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8752,12 +11349,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 3,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Selenium-Actions.Auction/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8813,12 +11435,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 3,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Selenium-Actions.IPO/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8929,12 +11576,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 3,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/twstock/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/twstock/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/twstock/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -8975,12 +11647,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoPublic/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/GoPublic/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -9068,9 +11757,9 @@
               "consecutive_failures": 0,
               "recent_4_icons": "✅✅✅✅",
               "latest_conclusion": "success",
-              "latest_event": "push",
-              "latest_run_at": "2027-01-02T09:13:14Z",
-              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53276884301",
+              "latest_event": "workflow_dispatch",
+              "latest_run_at": "2027-01-02T09:28:27Z",
+              "latest_run_url": "https://github.com/wenchiehlee/Pipeline-Deck/actions/runs/53278476867",
               "annotations": []
             }
           ],
@@ -9182,12 +11871,53 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 5,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 5,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 5,
+                  "rule_id": "js/html-constructed-from-input",
+                  "description": "Unsafe HTML constructed from library input",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/wenchiehlee.github.io/security/code-scanning/5"
+                },
+                {
+                  "number": 4,
+                  "rule_id": "js/html-constructed-from-input",
+                  "description": "Unsafe HTML constructed from library input",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/wenchiehlee.github.io/security/code-scanning/4"
+                },
+                {
+                  "number": 3,
+                  "rule_id": "js/html-constructed-from-input",
+                  "description": "Unsafe HTML constructed from library input",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/wenchiehlee.github.io/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "js/prototype-pollution-utility",
+                  "description": "Prototype-polluting function",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/wenchiehlee.github.io/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/wenchiehlee.github.io/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -9301,12 +12031,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/wjlee-barco/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/wjlee-barco/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -9346,12 +12093,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/AI-Benchmark/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/AI-Benchmark/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -9599,12 +12363,21 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 1,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 1,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python-Actions.ChatGPTAutomation/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -9644,12 +12417,21 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 1,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 1,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee/Python.TWSE-History/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -9874,7 +12656,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -9943,7 +12725,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -10012,7 +12794,7 @@
           "security": {
             "secret_scanning": "enabled",
             "push_protection": "enabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -10262,12 +13044,61 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 6,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 4,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 6,
+                  "rule_id": "js/incomplete-multi-character-sanitization",
+                  "description": "Incomplete multi-character sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/6"
+                },
+                {
+                  "number": 5,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/5"
+                },
+                {
+                  "number": 4,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/4"
+                },
+                {
+                  "number": 3,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/InvestorConference/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -10351,12 +13182,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 1,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/GoogleAlertManager/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -10515,12 +13371,53 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 5,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 4,
+              "medium": 1,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 5,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/5"
+                },
+                {
+                  "number": 4,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/4"
+                },
+                {
+                  "number": 3,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/Facebook.Fetch/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -10562,12 +13459,45 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 4,
               "critical": 0,
-              "high": 0,
+              "high": 4,
               "medium": 0,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 4,
+                  "rule_id": "py/bad-tag-filter",
+                  "description": "Bad HTML filtering regexp",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/4"
+                },
+                {
+                  "number": 3,
+                  "rule_id": "py/bad-tag-filter",
+                  "description": "Bad HTML filtering regexp",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "py/bad-tag-filter",
+                  "description": "Bad HTML filtering regexp",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "py/bad-tag-filter",
+                  "description": "Bad HTML filtering regexp",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/diagram-design/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -10593,13 +13523,25 @@
               "workflow_name": "Daily Update Financials & Valuation",
               "file": "daily_update.yml",
               "path": ".github/workflows/daily_update.yml",
-              "consecutive_failures": 0,
-              "recent_4_icons": "✅✅✅❌",
-              "latest_conclusion": "success",
+              "consecutive_failures": 1,
+              "recent_4_icons": "❌✅✅✅",
+              "latest_conclusion": "failure",
               "latest_event": "schedule",
-              "latest_run_at": "2027-01-02T03:01:13Z",
-              "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/53239261635",
+              "latest_run_at": "2027-01-02T08:43:54Z",
+              "latest_run_url": "https://github.com/wenchiehlee-money/My-TW-Coverage/actions/runs/53273874506",
               "annotations": [
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Process completed with exit code 1.",
+                  "job_name": "update"
+                },
+                {
+                  "level": "failure",
+                  "title": "",
+                  "message": "Process completed with exit code 1.",
+                  "job_name": "update"
+                },
                 {
                   "level": "failure",
                   "title": "",
@@ -10776,12 +13718,21 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 1,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 1,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/VIX/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -10821,12 +13772,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/AI-Benchmark/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/AI-Benchmark/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -10866,12 +13834,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
-              "high": 0,
+              "high": 2,
               "medium": 0,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/skills/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/skills/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -10911,12 +13896,21 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 1,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 1,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-money/TaiwanLifeInsurance/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -10958,7 +13952,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -11371,7 +14365,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -11638,7 +14632,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -11926,12 +14920,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 1,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/InvestorEvents/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -12001,12 +15020,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 1,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/ConceptStocks/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -12136,12 +15180,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 1,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/ic.tpex.org.tw/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -12223,12 +15292,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 1,
+              "medium": 1,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/MOPS/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/MOPS/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -12297,12 +15383,37 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 3,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 1,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "py/clear-text-logging-sensitive-data",
+                  "description": "Clear-text logging of sensitive information",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/Python-Actions.GoodInfo.CompanyInfo/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -12343,12 +15454,45 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 4,
               "critical": 0,
-              "high": 0,
-              "medium": 0,
+              "high": 1,
+              "medium": 3,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 4,
+                  "rule_id": "py/incomplete-url-substring-sanitization",
+                  "description": "Incomplete URL substring sanitization",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/GoodInfo.Test/security/code-scanning/4"
+                },
+                {
+                  "number": 3,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/GoodInfo.Test/security/code-scanning/3"
+                },
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/GoodInfo.Test/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/GoodInfo.Test/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -12403,12 +15547,21 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 1,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 1,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/TaiwanHouse/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -12448,12 +15601,29 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 2,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 2,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 2,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/MarketCostDistribution/security/code-scanning/2"
+                },
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/MarketCostDistribution/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -12507,12 +15677,21 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 1,
               "critical": 0,
               "high": 0,
-              "medium": 0,
+              "medium": 1,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 1,
+                  "rule_id": "actions/missing-workflow-permissions",
+                  "description": "Workflow does not contain permissions",
+                  "severity": "medium",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/poorstock/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -12625,12 +15804,21 @@
               "items": []
             },
             "code_scanning": {
-              "total": 0,
+              "total": 1,
               "critical": 0,
-              "high": 0,
+              "high": 1,
               "medium": 0,
               "low": 0,
-              "items": []
+              "items": [
+                {
+                  "number": 1,
+                  "rule_id": "py/bad-tag-filter",
+                  "description": "Bad HTML filtering regexp",
+                  "severity": "high",
+                  "tool": "CodeQL",
+                  "html_url": "https://github.com/wenchiehlee-investment/TaiwanLoanInterest/security/code-scanning/1"
+                }
+              ]
             },
             "malware": {
               "total": 0,
@@ -12931,7 +16119,7 @@
           "security": {
             "secret_scanning": "disabled",
             "push_protection": "disabled",
-            "dependabot_updates": "disabled"
+            "dependabot_updates": "enabled"
           },
           "alerts": {
             "dependabot": {
@@ -13242,7 +16430,7 @@
   },
   "quota_telemetry": {
     "month": "2027-01",
-    "total_used_minutes": 261,
+    "total_used_minutes": 263,
     "accounts_over_warn": 0,
     "accounts_over_crit": 0
   },
@@ -14853,10 +18041,10 @@
       "kdf": "PBKDF2-SHA256",
       "iterations": 210000,
       "cipher": "AES-256-GCM",
-      "salt": "aNRKpTq+UY8L0Ntf5LpW5Q==",
-      "iv": "y6WKWqgd085LBJC4",
-      "ciphertext": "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",
-      "encrypted_at": "2027-01-02T09:30:41.192967+00:00"
+      "salt": "7IPoaTyIBs9VVYCClFrBRg==",
+      "iv": "s1Snzd2Vg6xuSAgK",
+      "ciphertext": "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",
+      "encrypted_at": "2027-01-02T09:44:44.625818+00:00"
     }
   }
 }
